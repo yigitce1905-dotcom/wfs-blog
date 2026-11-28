@@ -3,6 +3,36 @@
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
+   "slug": "futbolda-roller-sozlugu",
+   "tarih": "2026-11-28",
+   "okuma": 9,
+   "en": true,
+   "renk": [
+    "#c4b5fd",
+    "#f472b6"
+   ],
+   "kick": {
+    "tr": "SCOUTING SÖZLÜĞÜ",
+    "en": "SCOUTING DICTIONARY"
+   },
+   "baslik": {
+    "tr": "Roller Sözlüğü: Volante'den Raumdeuter'e 34 Rol ve Örnek Oyuncuları",
+    "en": "The Role Dictionary: 34 Roles from Volante to Raumdeuter, with Example Players"
+   },
+   "ozet": {
+    "tr": "Futbolda roller sözlüğü: Volante, Mezzala, Raumdeuter, Sahte 9, Derin Oyun Kurucu, Libero Kaleci ve diğerleri. 34 rolün tanımı, öne çıkan nitelikleri ve kadın futbolundan örnek oyuncular; dünyadan ve Kadın Futbol Süper Ligi'nden.",
+    "en": "A dictionary of football roles: Volante, Mezzala, Raumdeuter, False 9, Deep Lying Playmaker, Libero Keeper and more. 34 roles with definitions, key attributes and example players from women's football, worldwide and in the Turkish Women's Super League."
+   },
+   "kart": {
+    "tr": "34 rol, tek tek: tanımı, öne çıkan nitelikleri ve örnek oyuncular. Volante nedir, Mezzala kimdir?",
+    "en": "34 roles, one by one: definition, key attributes and example players. What is a Volante, who is a Mezzala?"
+   },
+   "ek": {
+    "tr": "tanımlar ve örnek oyuncularla",
+    "en": "with definitions and example players"
+   }
+  },
+  {
    "slug": "avrupa-kupalari-2026-27-rakamlarla",
    "tarih": "2026-11-28",
    "okuma": 6,
