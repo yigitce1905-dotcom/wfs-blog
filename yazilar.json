@@ -3,6 +3,36 @@
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
+   "slug": "avrupa-kupalari-2026-27-rakamlarla",
+   "tarih": "2026-11-28",
+   "okuma": 6,
+   "en": true,
+   "renk": [
+    "#38bdf8",
+    "#3ddc97"
+   ],
+   "kick": {
+    "tr": "AVRUPA DOSYASI",
+    "en": "EUROPE FILE"
+   },
+   "baslik": {
+    "tr": "Avrupa Kupaları Rakamlarla: Şampiyonlar Ligi'nde 5 Hafta, Avrupa Kupası'nda Son 8",
+    "en": "Europe in Numbers: Five Matchdays of the Champions League and the Europa Cup's Last Eight"
+   },
+   "ozet": {
+    "tr": "UEFA Kadınlar Şampiyonlar Ligi 2026-27 lig aşaması 5 hafta sonra: puan durumu ve garantilenen yerler, 153 gol, golcüler, ilk 11 yaş ortalamaları, 21 yaş altı dakika payı ve seyirci sayıları. Avrupa Kupası çeyrek finalistleri ve Fenerbahçe yolu.",
+    "en": "UEFA Women's Champions League 2026-27 league phase after five matchdays: the table and what is already secured, 153 goals, top scorers, average age of the starting elevens, under-21 minutes and attendances. Plus the Women's Europa Cup quarter-finalists."
+   },
+   "kart": {
+    "tr": "45 maç, 153 gol: Şampiyonlar Ligi'nde son hafta öncesi tablo, gençler, seyirci ve Avrupa Kupası'nda son 8.",
+    "en": "45 matches, 153 goals: the Champions League table before the final matchday, youth, crowds and the Europa Cup's last eight."
+   },
+   "ek": {
+    "tr": "puan tablosu, grafik ve listelerle",
+    "en": "with the table, a chart and lists"
+   }
+  },
+  {
    "slug": "super-lig-yabanci-siniri-2027-28",
    "tarih": "2026-11-28",
    "okuma": 4,
