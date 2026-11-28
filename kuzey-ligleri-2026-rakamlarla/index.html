@@ -378,7 +378,7 @@ footer a{color:var(--soluk)}
   .macbilgi{grid-template-columns:1fr 1fr}.macbilgi div:nth-child(3){border-left:0}
   .macbilgi div:nth-child(n+3){border-top:1px solid var(--cizgi)}
   .u3 b{font-size:30px}.u3 div{padding:9px 10px}
-  .ly{grid-template-columns:1fr}.ly .son{max-width:260px}
+  .ly{grid-template-columns:minmax(0,1fr)}.ly>div{min-width:0;overflow-x:auto}.ly .son{max-width:260px}
   .ol{grid-template-columns:1fr}
   .ky{grid-template-columns:1fr}.ky > div{max-width:300px}.ky h5{min-height:0}
   .ky2{grid-template-columns:1fr}.ky2 > div{max-width:360px}
