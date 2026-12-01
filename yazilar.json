@@ -1,7 +1,37 @@
 {
- "guncelleme": "2026-11-28",
+ "guncelleme": "2026-12-01",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "bonservissiz-11-aralik-2026",
+   "tarih": "2026-12-01",
+   "okuma": 4,
+   "en": true,
+   "renk": [
+    "#fbbf24",
+    "#3ddc97"
+   ],
+   "kick": {
+    "tr": "BONSERVİSSİZ 11",
+    "en": "FREE AGENT XI"
+   },
+   "baslik": {
+    "tr": "Bonservissiz 11 · Aralık 2026",
+    "en": "Free Agent XI · December 2026"
+   },
+   "ozet": {
+    "tr": "Bonservissiz 11, Aralık 2026: on bir kulüpsüz oyuncudan kurulan takım. Öne çıkan oyuncu Agueissa Diarra; diğer on oyuncu için mevki, yaş, son kulübünün lig seviyesi ve scout notu bandı.",
+    "en": "Free Agent XI, December 2026: a team of eleven clubless players. Featured player: Agueissa Diarra; for the other ten, position, age, last club's league level and scout grade band."
+   },
+   "kart": {
+    "tr": "Kulüpsüz on bir oyuncudan kurulan takım; öne çıkan isim Agueissa Diarra",
+    "en": "A team of eleven clubless players; featured name Agueissa Diarra"
+   },
+   "ek": {
+    "tr": "diziliş ve oyuncu kartıyla",
+    "en": "with the formation and a player card"
+   }
+  },
   {
    "slug": "futbolda-roller-sozlugu",
    "tarih": "2026-11-28",
