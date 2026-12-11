@@ -1,7 +1,37 @@
 {
- "guncelleme": "2026-12-01",
+ "guncelleme": "2026-12-11",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "u20-kadinlar-dunya-kupasi-2026-rakamlarla",
+   "tarih": "2026-12-11",
+   "okuma": 9,
+   "en": true,
+   "renk": [
+    "#3ddc97",
+    "#f87171"
+   ],
+   "kick": {
+    "tr": "U-20 KADINLAR DÜNYA KUPASI 2026",
+    "en": "U-20 WOMEN'S WORLD CUP 2026"
+   },
+   "baslik": {
+    "tr": "Golün dört yolu vardı, finale kalesini kapatan ikisi çıktı",
+    "en": "Four routes to goal. The two who shut the door reached the final"
+   },
+   "ozet": {
+    "tr": "24 takım, 52 maç, 181 gol. FIFA'nın turnuva analizindeki sayılarla Polonya 2026 ve yan yana dört yarı finalist: İspanya, Kuzey Kore, Kolombiya, İtalya.",
+    "en": "24 teams, 52 matches, 181 goals. Poland 2026 in FIFA's numbers, and the four semi-finalists side by side: Spain, DPR Korea, Colombia and Italy."
+   },
+   "kart": {
+    "tr": "52 maç, 181 gol: Polonya 2026 rakamlarla ve yan yana dört yarı finalist.",
+    "en": "52 matches, 181 goals: Poland 2026 in numbers and the four semi-finalists side by side."
+   },
+   "ek": {
+    "tr": "karşılaştırma tabloları ve grafikle",
+    "en": "with comparison tables and a chart"
+   }
+  },
   {
    "slug": "bonservissiz-11-aralik-2026",
    "tarih": "2026-12-01",
