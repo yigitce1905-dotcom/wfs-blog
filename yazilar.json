@@ -1,7 +1,37 @@
 {
- "guncelleme": "2026-12-11",
+ "guncelleme": "2026-12-13",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "avrupa-alti-lig-2026-27-rakamlarla",
+   "tarih": "2026-12-14",
+   "okuma": 7,
+   "en": true,
+   "renk": [
+    "#38bdf8",
+    "#f472b6"
+   ],
+   "kick": {
+    "tr": "SEZON DOSYASI",
+    "en": "SEASON FILE"
+   },
+   "baslik": {
+    "tr": "Altı Lig Rakamlarla: İsviçre, Avusturya, Belçika, İskoçya, Çekya ve Sırbistan 2026-27",
+    "en": "Six Leagues in Numbers: Switzerland, Austria, Belgium, Scotland, Czechia and Serbia 2026-27"
+   },
+   "ozet": {
+    "tr": "İsviçre, Avusturya, Belçika, İskoçya, Çekya ve Sırbistan kadın ligleri 2026-27 rakamlarla: 324 maç, 1.215 gol, puan durumları ve liderlerin sezonu, maç başına gol, farklı biten maçlar ve ev sahibi galibiyetleri; İsviçre, Avusturya ve Sırbistan'da gol krallığı.",
+    "en": "The women's leagues of Switzerland, Austria, Belgium, Scotland, Czechia and Serbia in 2026-27 numbers: 324 matches, 1,215 goals, the tables and the leaders' seasons, goals per match, lopsided results and home wins; top scorers in Switzerland, Austria and Serbia."
+   },
+   "kart": {
+    "tr": "324 maç, 1.215 gol: altı ligin liderleri, tabloları ve yan yana dört ölçü.",
+    "en": "324 matches, 1,215 goals: six leagues' leaders and tables, and four measures side by side."
+   },
+   "ek": {
+    "tr": "puan tabloları ve grafiklerle",
+    "en": "with tables and charts"
+   }
+  },
   {
    "slug": "u20-kadinlar-dunya-kupasi-2026-rakamlarla",
    "tarih": "2026-12-11",
