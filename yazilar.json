@@ -3,6 +3,36 @@
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
+   "slug": "kadinlar-dunya-kupasi-2027-onizleme",
+   "tarih": "2026-12-14",
+   "okuma": 11,
+   "en": true,
+   "renk": [
+    "#3ddc97",
+    "#fbbf24"
+   ],
+   "kick": {
+    "tr": "DÜNYA KUPASI ÖNİZLEME",
+    "en": "WORLD CUP PREVIEW"
+   },
+   "baslik": {
+    "tr": "Brezilya 2027: Kadınlar Dünya Kupası'na Altı Ay Kala",
+    "en": "Brazil 2027: Six Months Out from the Women's World Cup"
+   },
+   "ozet": {
+    "tr": "Kadınlar Dünya Kupası 2027 önizlemesi: Opta verisiyle kupanın rekorları ve finalleri, Brezilya'daki gruplar, ülkesi turnuvada olan Süper Lig oyuncuları ve bu sezonun verimli golcüleri.",
+    "en": "Women's World Cup 2027 preview: the tournament's records and finals according to Opta, the groups in Brazil, Turkish Super League players whose country is at the tournament and this season's most efficient scorers."
+   },
+   "kart": {
+    "tr": "Kura sonrası gruplar, ülkesi turnuvada olan Süper Lig oyuncuları ve Opta'nın sayılarıyla kupanın hafızası",
+    "en": "The groups after the draw, the Super League players whose country is at the World Cup and the tournament's memory in Opta numbers"
+   },
+   "ek": {
+    "tr": "gruplar, tablolar ve listelerle",
+    "en": "with groups, tables and lists"
+   }
+  },
+  {
    "slug": "kadin-futbolu-kulup-elo-siralamasi-aralik-2026",
    "tarih": "2026-12-14",
    "okuma": 8,
