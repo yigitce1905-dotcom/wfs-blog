@@ -1,7 +1,97 @@
 {
- "guncelleme": "2026-12-13",
+ "guncelleme": "2026-12-14",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "kadin-futbolu-kulup-elo-siralamasi-aralik-2026",
+   "tarih": "2026-12-14",
+   "okuma": 8,
+   "en": true,
+   "renk": [
+    "#60a5fa",
+    "#fbbf24"
+   ],
+   "kick": {
+    "tr": "KULÜP ELO · ARALIK 2026",
+    "en": "CLUB ELO · DECEMBER 2026"
+   },
+   "baslik": {
+    "tr": "Kadın futbolunda kulüp Elo sıralaması: Aralık 2026",
+    "en": "Women's football club Elo rankings: December 2026"
+   },
+   "ozet": {
+    "tr": "Aralık 2026 kulüp Elo sıralaması: Avrupa kupalarıyla birbirine bağlı 20 ligin ilk 25 kulübü, zirve yarışı, her ligin en güçlü kulübü, kupa maçlarının liglere etkisi, son 30 günün yükselenleri ve Kadın Futbol Süper Ligi.",
+    "en": "December 2026 club Elo rankings: the top 25 clubs from 20 leagues linked by European cup matches, the race for first place, the strongest club in each league, how cup results moved whole leagues, the last 30 days and the Turkish Women's Super League."
+   },
+   "kart": {
+    "tr": "2.462 maç, 353 kulüp: Avrupa'nın ilk 25 kulübü, zirve yarışı ve Süper Lig'in yeri.",
+    "en": "2,462 matches, 353 clubs: Europe's top 25, the race for first place and the Turkish league."
+   },
+   "ek": {
+    "tr": "sıralama grafiği, zirve çizelgesi ve tablolarla",
+    "en": "with a ranking chart, a race chart and tables"
+   }
+  },
+  {
+   "slug": "kadin-futbolunda-ev-sahibi-avantaji-ve-rekabet-dengesi-2026",
+   "tarih": "2026-12-14",
+   "okuma": 9,
+   "en": true,
+   "renk": [
+    "#60a5fa",
+    "#fb923c"
+   ],
+   "kick": {
+    "tr": "VERİ DOSYASI",
+    "en": "DATA FILE"
+   },
+   "baslik": {
+    "tr": "Kadın Futbolunda Ev Sahibi Avantajı ve Rekabet Dengesi: 28 Lig, 2.279 Maç",
+    "en": "Home Advantage and Competitive Balance in Women's Football: 28 Leagues, 2,279 Matches"
+   },
+   "ozet": {
+    "tr": "Kadın futbolunda ev sahibi avantajı ve rekabet dengesi: 28 lig, 2.279 maç. Ev sahibi ve deplasman galibiyeti, beraberlik, evde ve deplasmanda gol, en az 3 farkla biten maçlar, zirve ile dip arasındaki fark ve Süper Lig'in yeri.",
+    "en": "Home advantage and competitive balance in women's football: 28 leagues, 2,279 matches. Home and away wins, draws, goals at home and away, matches decided by 3 or more goals, the gap between top and bottom, and where the Turkish Women's Super League stands."
+   },
+   "kart": {
+    "tr": "28 lig, 2.279 maç: ev sahibi avantajı nerede büyük, nerede yok; en dengeli ve en tek taraflı ligler",
+    "en": "28 leagues, 2,279 matches: where home advantage is biggest, where it disappears, and the most and least balanced leagues"
+   },
+   "ek": {
+    "tr": "tablolar ve grafiklerle",
+    "en": "with charts and tables"
+   }
+  },
+  {
+   "slug": "90-dakikada-en-verimli-golculer-2026-27",
+   "tarih": "2026-12-14",
+   "okuma": 8,
+   "en": true,
+   "renk": [
+    "#f97316",
+    "#38bdf8"
+   ],
+   "kick": {
+    "tr": "GOL ORANI",
+    "en": "SCORING RATE"
+   },
+   "baslik": {
+    "tr": "90 Dakikada En Verimli Golcüler: 23 Lig, Tek Liste",
+    "en": "The Most Efficient Scorers per 90 Minutes: 23 Leagues, One List"
+   },
+   "ozet": {
+    "tr": "23 kadın futbolu liginde en az 600 dakika oynayan 2.824 oyuncu arasında 90 dakikada en çok gol atanlar: genel ilk 15, lig lig en verimli golcüler, gol + asist listesi ve 21 yaş ve altı kutusu.",
+    "en": "Goals per 90 minutes for the 2,824 players with at least 600 minutes in 23 women's football leagues: the overall top 15, the most efficient scorer in each league, a goals + assists list and a box for players aged 21 and under."
+   },
+   "kart": {
+    "tr": "23 lig, 2.824 oyuncu: 90 dakikada en çok gol atanlar, gol + asist ve 21 yaş ve altı",
+    "en": "23 leagues, 2,824 players: the best scorers per 90 minutes, goals + assists and players aged 21 and under"
+   },
+   "ek": {
+    "tr": "tablolar ve grafiklerle",
+    "en": "with tables and charts"
+   }
+  },
   {
    "slug": "avrupa-alti-lig-2026-27-rakamlarla",
    "tarih": "2026-12-14",
