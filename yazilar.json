@@ -1,7 +1,37 @@
 {
- "guncelleme": "2026-12-14",
+ "guncelleme": "2026-12-19",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "uefa-on-capraz-bag-rehberi-kadin-futbolu",
+   "tarih": "2026-12-19",
+   "okuma": 9,
+   "en": true,
+   "renk": [
+    "#3ddc97",
+    "#60a5fa"
+   ],
+   "kick": {
+    "tr": "OYUNCU SAĞLIĞI",
+    "en": "PLAYER HEALTH"
+   },
+   "baslik": {
+    "tr": "Salgın Yok, Yapılacak İş Var: UEFA'nın Ön Çapraz Bağ Rehberi",
+    "en": "No Epidemic, Plenty to Do: UEFA's ACL Guidelines for Women's Football"
+   },
+   "ozet": {
+    "tr": "UEFA, kadın futbolunda ön çapraz bağ sakatlıkları için iki bölümlük bir rehber yayımladı. Haftada 2-3 kez yapılan 15-20 dakikalık bir program riski yarıdan fazla azaltabiliyor. Sahaya dönüşte ise takvim değil ölçüt belirliyor.",
+    "en": "UEFA has published a two-part guide to ACL injuries in women's football. A 15-20 minute programme done 2-3 times a week can cut the risk by more than half. After an injury, criteria decide the return, not the calendar."
+   },
+   "kart": {
+    "tr": "Haftada 2-3 seans, 15-20 dakika: riski yarıdan fazla azaltan program ve sahaya dönüşün ölçütleri",
+    "en": "2-3 sessions a week, 15-20 minutes: the programme that cuts the risk by more than half, and the criteria for coming back"
+   },
+   "ek": {
+    "tr": "şemalar ve tabloyla",
+    "en": "with diagrams and a table"
+   }
+  },
   {
    "slug": "kadinlar-dunya-kupasi-2027-onizleme",
    "tarih": "2026-12-14",
