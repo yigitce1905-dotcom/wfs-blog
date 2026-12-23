@@ -3,6 +3,66 @@
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
+   "slug": "kadin-futbolunda-en-cok-hangi-yasta-oynaniyor",
+   "tarih": "2026-12-23",
+   "okuma": 8,
+   "en": true,
+   "renk": [
+    "#fb923c",
+    "#60a5fa"
+   ],
+   "kick": {
+    "tr": "YAŞ EĞRİSİ",
+    "en": "THE AGE CURVE"
+   },
+   "baslik": {
+    "tr": "Kadın futbolunda en çok hangi yaşta oynanıyor?",
+    "en": "At what age do women footballers play the most?"
+   },
+   "ozet": {
+    "tr": "25 kadın futbolu liginde 2.035 maçın raporunu taradık. En çok süreyi 23 ve 24 yaşındaki oyuncular alıyor. Mevkilere göre yaş eğrileri ve lig lig yaş tablosu.",
+    "en": "We went through 2,035 match reports from 25 women's leagues. Players aged 23 and 24 get the most minutes. Age curves by position and a league-by-league age table."
+   },
+   "kart": {
+    "tr": "En çok süreyi 23 ve 24 yaşındaki oyuncular alıyor. Mevkilere göre yaş eğrileri ve 25 ligin yaş tablosu.",
+    "en": "Players aged 23 and 24 get the most minutes. Age curves by position and an age table for 25 leagues."
+   },
+   "ek": {
+    "tr": "yaş eğrileri ve lig tablosuyla",
+    "en": "with age curves and a league table"
+   }
+  },
+  {
+   "slug": "oyuncu-tarifi-nasil-yazilir",
+   "tarih": "2026-12-23",
+   "okuma": 8,
+   "en": true,
+   "renk": [
+    "#60a5fa",
+    "#fb923c"
+   ],
+   "kick": {
+    "tr": "KADRO KURMAK",
+    "en": "SQUAD BUILDING"
+   },
+   "baslik": {
+    "tr": "Oyuncu tarifi nasıl yazılır, her satır kaç adayı eliyor?",
+    "en": "How to write a player brief, and what every line costs you"
+   },
+   "ozet": {
+    "tr": "Santrfor arayan bir kulübün tarifini satır satır denedik. 336 notlanmış aday altı satırda bire indi. En pahalı satır hangisi, iyi bir tarif nasıl yazılır? Kopyalanabilir şablonu da var.",
+    "en": "A club's brief for a striker, tested line by line. Six lines took 336 graded candidates down to one. Which line costs the most, and what does a good brief look like? With a template to copy."
+   },
+   "kart": {
+    "tr": "Altı makul satır, 336 notlanmış santrfordan geriye bir aday. Hangi satır kaç kişiye mal oluyor, iyi bir tarif nasıl yazılır?",
+    "en": "Six sensible lines, and 336 graded strikers become one. What does each line cost, and how do you write a brief that works?"
+   },
+   "ek": {
+    "tr": "huni grafiği, tablolar ve kopyalanabilir şablonla",
+    "en": "with a funnel chart, tables and a template to copy"
+   }
+  },
+  {
    "slug": "solak-stoper-neden-zor-bulunuyor",
    "tarih": "2026-12-23",
    "okuma": 8,
