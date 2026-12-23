@@ -4,7 +4,7 @@ PRODID:-//Women's Football Scouting//Winter windows 2027//TR
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Kış transfer dönemleri 2027 · son günler (WFS)
 BEGIN:VEVENT
-UID:wfs-kis2027-NGA-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-NGA-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -16,7 +16,7 @@ DESCRIPTION:Son gün: 30 Ocak 2027 Cumartesi.\nKaynak: yalnız FIFA takvimi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-MAR-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-MAR-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -28,7 +28,7 @@ DESCRIPTION:Son gün: 31 Ocak 2027 Pazar.\nKaynak: yalnız FIFA takvimi.\nS
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-KSA-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-KSA-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -41,7 +41,7 @@ DESCRIPTION:Son gün: 31 Ocak 2027 Pazar.\nKaynak: yalnız FIFA takvimi.\nS
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-GER-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-GER-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -53,7 +53,7 @@ DESCRIPTION:Son gün: 1 Şubat 2027 Pazartesi.\nKaynak: yalnız FIFA takvim
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-DEN-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-DEN-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -66,7 +66,7 @@ DESCRIPTION:Son gün: 1 Şubat 2027 Pazartesi.\nTarihler Danimarka Futbol F
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-ITA-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-ITA-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -79,7 +79,7 @@ DESCRIPTION:Son gün: 1 Şubat 2027 Pazartesi. Kapanış saati 20:00 (İtal
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-ESP-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-ESP-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
@@ -92,7 +92,7 @@ DESCRIPTION:Son gün: 2 Şubat 2027 Salı. Kapanış saati 23:59 (İspany
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-BEL-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-BEL-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
@@ -104,7 +104,7 @@ DESCRIPTION:Son gün: 3 Şubat 2027 Çarşamba.\nKaynak: yalnız FIFA takvi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-JPN-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-JPN-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
@@ -116,7 +116,7 @@ DESCRIPTION:Son gün: 3 Şubat 2027 Çarşamba.\nKaynak: yalnız FIFA takvi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-FRA-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-FRA-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
@@ -128,7 +128,7 @@ DESCRIPTION:Son gün: 4 Şubat 2027 Perşembe.\nKaynak: yalnız FIFA takvim
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-NED-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-NED-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
@@ -142,7 +142,7 @@ DESCRIPTION:Son gün: 4 Şubat 2027 Perşembe. Kapanış saati 23:59 (Holla
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-ENG-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-ENG-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
@@ -155,7 +155,7 @@ DESCRIPTION:Son gün: 4 Şubat 2027 Perşembe. Kapanış saati 23:00 (Birle
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-SCO-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-SCO-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -167,7 +167,7 @@ DESCRIPTION:Son gün: 5 Şubat 2027 Cuma.\nKaynak: yalnız FIFA takvimi.\nS
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-POR-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-POR-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -179,7 +179,7 @@ DESCRIPTION:Son gün: 6 Şubat 2027 Cumartesi.\nKaynak: yalnız FIFA takvim
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-AUT-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-AUT-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
@@ -191,7 +191,7 @@ DESCRIPTION:Son gün: 8 Şubat 2027 Pazartesi.\nKaynak: yalnız FIFA takvim
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-WAL-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-WAL-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
@@ -205,7 +205,7 @@ DESCRIPTION:Son gün: 8 Şubat 2027 Pazartesi. Kapanış saati 17:00 (Birle
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-MEX-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-MEX-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
@@ -217,7 +217,7 @@ DESCRIPTION:Son gün: 9 Şubat 2027 Salı.\nKaynak: yalnız FIFA takvimi.\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-CZE-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-CZE-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -229,7 +229,7 @@ DESCRIPTION:Son gün: 12 Şubat 2027 Cuma.\nKaynak: yalnız FIFA takvimi.\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-SRB-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-SRB-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -241,7 +241,7 @@ DESCRIPTION:Son gün: 12 Şubat 2027 Cuma.\nKaynak: yalnız FIFA takvimi.\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-HUN-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-HUN-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -253,7 +253,7 @@ DESCRIPTION:Son gün: 14 Şubat 2027 Pazar.\nKaynak: yalnız FIFA takvimi.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-SUI-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-SUI-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
@@ -265,7 +265,7 @@ DESCRIPTION:Son gün: 15 Şubat 2027 Pazartesi.\nKaynak: yalnız FIFA takvi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-SVN-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-SVN-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
@@ -277,7 +277,7 @@ DESCRIPTION:Son gün: 15 Şubat 2027 Pazartesi.\nKaynak: yalnız FIFA takvi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-CRO-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-CRO-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
@@ -289,7 +289,7 @@ DESCRIPTION:Son gün: 17 Şubat 2027 Çarşamba.\nKaynak: yalnız FIFA takv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-POL-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-POL-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
@@ -301,7 +301,7 @@ DESCRIPTION:Son gün: 1 Mart 2027 Pazartesi.\nKaynak: yalnız FIFA takvimi.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-UKR-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-UKR-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
@@ -313,7 +313,7 @@ DESCRIPTION:Son gün: 2 Mart 2027 Salı.\nKaynak: yalnız FIFA takvimi.\nSo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-TUR-kapanis@womenfootballscouting.com
+UID:wfs-kis2027-hepsi-TUR-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
