@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Nijerya · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-NGA-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Nijerya · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 1–30 Ocak 2027.\nKaynak: yalnız FIFA takvimi.\nSon g
+ ünü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bonser
+ vissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&dil=TR
+ &ulke=NGA&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-NGA-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Nijerya · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 30 Ocak 2027 Cumartesi.\nKaynak: yalnız FIFA takvimi
+ .\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevk
+ i bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=
+ 1&dil=TR&ulke=NGA&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Nijerya · kış transfer dönemi kapanıyor (kadın futbolu)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:İspanya · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-ESP-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:İspanya · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 2 Ocak – 2 Şubat 2027. Kapanış saati 23:59 (İspan
+ ya saatiyle).\nKaynak: FIFA takvimi. İspanya Futbol Federasyonu'nun 2026-
+ 27 lig kurallarındaki tarihler de aynı.\nSon günü federasyonunuzla tey
+ it edin.\nGüncel tarihler ve mevki mevki bonservissiz oyuncu sayıları
+ : https://womenfootballscouting.com/?ocak=1&dil=TR&ulke=ESP&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-ESP-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:İspanya · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 2 Şubat 2027 Salı. Kapanış saati 23:59 (İspany
+ a saatiyle).\nKaynak: FIFA takvimi. İspanya Futbol Federasyonu'nun 2026-2
+ 7 lig kurallarındaki tarihler de aynı.\nSon günü federasyonunuzla teyi
+ t edin.\nGüncel tarihler ve mevki mevki bonservissiz oyuncu sayıları: h
+ ttps://womenfootballscouting.com/?ocak=1&dil=TR&ulke=ESP&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:İspanya · kış transfer dönemi kapanıyor (kadın futbolu)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

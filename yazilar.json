@@ -1,7 +1,127 @@
 {
- "guncelleme": "2026-12-19",
+ "guncelleme": "2026-12-23",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "solak-stoper-neden-zor-bulunuyor",
+   "tarih": "2026-12-23",
+   "okuma": 8,
+   "en": true,
+   "renk": [
+    "#fb923c",
+    "#3ddc97"
+   ],
+   "kick": {
+    "tr": "KADRO KURMAK",
+    "en": "SQUAD BUILDING"
+   },
+   "baslik": {
+    "tr": "Solak stoper neden zor bulunuyor?",
+    "en": "Why are left-footed centre-backs so hard to find?"
+   },
+   "ozet": {
+    "tr": "Havuzumuzdaki 1.690 oyuncunun güçlü ayağına baktık. Stoperlerde solak oranı %18,5, bütün oyuncularda %15,8. Zorluk sahadan geliyor, iki stoperden biri hep solda oynuyor.",
+    "en": "We checked the stronger foot of 1,690 players in our pool. 18.5% of centre-backs are left-footed, against 15.8% of all players. The trouble is that one of the two centre-backs always plays on the left."
+   },
+   "kart": {
+    "tr": "Stoperlerde solak oranı %18,5, bütün oyuncularda %15,8. O kadar az değiller ama iki stoperden biri hep solda oynuyor.",
+    "en": "18.5% of centre-backs are left-footed, against 15.8% of all players. Not that rare, but one of the two centre-backs always plays on the left."
+   },
+   "ek": {
+    "tr": "grafikler, saha çizimleri ve tabloyla",
+    "en": "with charts, pitch diagrams and a table"
+   }
+  },
+  {
+   "slug": "fifa-yuzde-5-kurali-kadin-futbolu-2027",
+   "tarih": "2026-12-23",
+   "okuma": 9,
+   "en": true,
+   "renk": [
+    "#c4b5fd",
+    "#3ddc97"
+   ],
+   "kick": {
+    "tr": "TRANSFER KURALLARI",
+    "en": "TRANSFER RULES"
+   },
+   "baslik": {
+    "tr": "FIFA'nın %5 kuralı 1 Ocak'ta başlıyor. Kadın futbolunda kimi ilgilendiriyor?",
+    "en": "FIFA's 5% rule starts on 1 January. Who will it affect in women's football?"
+   },
+   "ozet": {
+    "tr": "FIFA'nın %5 kuralı 1 Ocak 2027 tarihinde yürürlüğe giriyor. Yurt dışına satılan oyuncunun sabit bonservis bedelinden alacağı payı örneklerle hesapladık, kadın futbolundaki 2.440 uluslararası transferin kaç tanesinde bedel olduğuna baktık.",
+    "en": "FIFA's 5% rule comes into force on 1 January 2027. We work out what a player sold abroad would get from the fixed fee, and how many of the 2,440 international transfers in women's football involved a fee at all."
+   },
+   "kart": {
+    "tr": "Yurt dışına satılan oyuncuya sabit bonservis bedelinden %5 pay. Hangi sözleşmeler sayılıyor, oyuncunun eline ne geçiyor?",
+    "en": "A player sold abroad gets 5% of the fixed fee. Which contracts count, and what ends up in her pocket?"
+   },
+   "ek": {
+    "tr": "grafikler ve tabloyla",
+    "en": "with charts and a table"
+   }
+  },
+  {
+   "slug": "ilk-golu-atan-kazaniyor-mu",
+   "tarih": "2026-12-23",
+   "okuma": 8,
+   "en": true,
+   "renk": [
+    "#60a5fa",
+    "#e24d8b"
+   ],
+   "kick": {
+    "tr": "VERİ DOSYASI",
+    "en": "DATA FILE"
+   },
+   "baslik": {
+    "tr": "İlk golü atan kazanıyor mu?",
+    "en": "Does scoring first win the match?"
+   },
+   "ozet": {
+    "tr": "28 kadın futbolu liginin 2.202 maçını inceledik. İlk golü atan takımın kazanma oranı %75,3. Peki 2-0 gerçekten tehlikeli mi, üç farktan dönen oldu mu?",
+    "en": "We looked at 2,202 matches in 28 women's leagues. The team that scored first won 75.3% of the time. Is 2-0 really a dangerous lead, and did anyone come back from three down?"
+   },
+   "kart": {
+    "tr": "28 ligde ilk golü atan takım her dört maçın üçünü kazandı. Lig lig tablo ve üç farktan dönen iki takım",
+    "en": "Across 28 leagues, the team that scored first won three matches in every four. A league table and two comebacks from three down"
+   },
+   "ek": {
+    "tr": "grafikler ve lig tablosuyla",
+    "en": "with charts and a league table"
+   }
+  },
+  {
+   "slug": "kis-arasindan-sonra-ilk-kez-oynayanlar",
+   "tarih": "2026-12-23",
+   "okuma": 8,
+   "en": true,
+   "renk": [
+    "#38bdf8",
+    "#c4b5fd"
+   ],
+   "kick": {
+    "tr": "VERİ DOSYASI",
+    "en": "DATA FILE"
+   },
+   "baslik": {
+    "tr": "Kış arasından sonra ilk kez oynayanlar ne kadar süre alıyor?",
+    "en": "How much do players who debut after the winter break actually play?"
+   },
+   "ozet": {
+    "tr": "Kadın Futbol Süper Ligi'nin son üç sezonunda 216 yeni yüz ilk maçına kış arasından sonra çıktı. Kim çok oynuyor, kim ertesi sezon da kalıyor?",
+    "en": "In the last three Turkish Women's Super League seasons, 216 new faces made their club debut after the winter break. Who plays a lot, and who is still there next season?"
+   },
+   "kart": {
+    "tr": "Üç sezonda 216 yeni yüz sahaya çıktı. Üçte birinden fazlası en az 500 dakika oynadı, beşte birinden fazlası ise 90 dakikayı aşamadı.",
+    "en": "216 new faces got on the pitch in three seasons. More than a third played at least 500 minutes, while more than a fifth never got past 90."
+   },
+   "ek": {
+    "tr": "grafikler ve sezon tablosuyla",
+    "en": "with charts and a season table"
+   }
+  },
   {
    "slug": "uefa-on-capraz-bag-rehberi-kadin-futbolu",
    "tarih": "2026-12-19",

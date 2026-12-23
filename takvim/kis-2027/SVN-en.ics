@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Slovenia · winter transfer window 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-SVN-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Slovenia · winter transfer window opens (women's football)
+DESCRIPTION:Window: 16 January – 15 February 2027.\nSource: FIFA's calend
+ ar only.\nConfirm the last day with your own association.\nUp-to-date wind
+ ows and how many players are available on a free transfer in each position
+ : https://womenfootballscouting.com/?ocak=1&dil=EN&ulke=SVN&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-SVN-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Slovenia · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Monday 15 February 2027.\nSource: FIFA's calendar onl
+ y.\nConfirm the last day with your own association.\nUp-to-date windows an
+ d how many players are available on a free transfer in each position: http
+ s://womenfootballscouting.com/?ocak=1&dil=EN&ulke=SVN&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Slovenia · winter transfer window closes (women's football)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

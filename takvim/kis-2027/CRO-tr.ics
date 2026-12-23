@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Hırvatistan · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-CRO-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Hırvatistan · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 10 Ocak – 17 Şubat 2027.\nKaynak: yalnız FIFA takvi
+ mi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki me
+ vki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oca
+ k=1&dil=TR&ulke=CRO&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-CRO-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Hırvatistan · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 17 Şubat 2027 Çarşamba.\nKaynak: yalnız FIFA takv
+ imi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki m
+ evki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oc
+ ak=1&dil=TR&ulke=CRO&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Hırvatistan · kış transfer dönemi kapanıyor (kadın futbo
+ lu)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

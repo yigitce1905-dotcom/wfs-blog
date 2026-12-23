@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Wales · winter transfer window 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-WAL-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Wales · winter transfer window opens (women's football)
+DESCRIPTION:Window: 12 January – 8 February 2027. Closes at 17:00\, UK ti
+ me.\nSource: FIFA's calendar. The FA of Wales gives the same dates for wom
+ en's professional registrations.\nConfirm the last day with your own assoc
+ iation.\nUp-to-date windows and how many players are available on a free t
+ ransfer in each position: https://womenfootballscouting.com/?ocak=1&dil=EN
+ &ulke=WAL&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-WAL-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Wales · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Monday 8 February 2027. Closes at 17:00\, UK time.\nS
+ ource: FIFA's calendar. The FA of Wales gives the same dates for women's p
+ rofessional registrations.\nConfirm the last day with your own association
+ .\nUp-to-date windows and how many players are available on a free transfe
+ r in each position: https://womenfootballscouting.com/?ocak=1&dil=EN&ulke=
+ WAL&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Wales · winter transfer window closes (women's football)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

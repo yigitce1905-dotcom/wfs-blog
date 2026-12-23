@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Çekya · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-CZE-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Çekya · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 16 Ocak – 12 Şubat 2027.\nKaynak: yalnız FIFA takvi
+ mi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki me
+ vki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oca
+ k=1&dil=TR&ulke=CZE&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-CZE-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Çekya · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 12 Şubat 2027 Cuma.\nKaynak: yalnız FIFA takvimi.\n
+ Son günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki b
+ onservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&d
+ il=TR&ulke=CZE&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Çekya · kış transfer dönemi kapanıyor (kadın futbolu)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

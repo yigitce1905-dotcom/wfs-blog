@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Austria · winter transfer window 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-AUT-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Austria · winter transfer window opens (women's football)
+DESCRIPTION:Window: 3 January – 8 February 2027.\nSource: FIFA's calenda
+ r only.\nConfirm the last day with your own association.\nUp-to-date windo
+ ws and how many players are available on a free transfer in each position
+ : https://womenfootballscouting.com/?ocak=1&dil=EN&ulke=AUT&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-AUT-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Austria · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Monday 8 February 2027.\nSource: FIFA's calendar only
+ .\nConfirm the last day with your own association.\nUp-to-date windows an
+ d how many players are available on a free transfer in each position: http
+ s://womenfootballscouting.com/?ocak=1&dil=EN&ulke=AUT&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Austria · winter transfer window closes (women's football)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

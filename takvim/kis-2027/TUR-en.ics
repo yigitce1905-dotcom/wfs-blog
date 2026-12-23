@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Türkiye · winter transfer window 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-TUR-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Türkiye · winter transfer window opens (women's football)
+DESCRIPTION:Window: 4 January – 26 March 2027.\nThis is the Turkish FA'
+ s amateur registration period (board decision of 30 July 2026).\nConfirm t
+ he last day with your own association.\nUp-to-date windows and how many pl
+ ayers are available on a free transfer in each position: https://womenfoot
+ ballscouting.com/?ocak=1&dil=EN&ulke=TUR&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-TUR-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Türkiye · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Friday 26 March 2027.\nThis is the Turkish FA's amate
+ ur registration period (board decision of 30 July 2026).\nConfirm the las
+ t day with your own association.\nUp-to-date windows and how many player
+ s are available on a free transfer in each position: https://womenfootball
+ scouting.com/?ocak=1&dil=EN&ulke=TUR&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Türkiye · winter transfer window closes (women's football)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

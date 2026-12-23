@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Netherlands · winter transfer window 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-NED-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Netherlands · winter transfer window opens (women's football)
+DESCRIPTION:Window: 4 January – 4 February 2027. Closes at 23:59\, Dutc
+ h time.\nSource: FIFA's calendar. The Dutch FA gives the same dates for in
+ ternational transfers.\nConfirm the last day with your own association.\nU
+ p-to-date windows and how many players are available on a free transfer i
+ n each position: https://womenfootballscouting.com/?ocak=1&dil=EN&ulke=NED
+ &ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-NED-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Netherlands · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Thursday 4 February 2027. Closes at 23:59\, Dutch tim
+ e.\nSource: FIFA's calendar. The Dutch FA gives the same dates for interna
+ tional transfers.\nConfirm the last day with your own association.\nUp-to-
+ date windows and how many players are available on a free transfer in eac
+ h position: https://womenfootballscouting.com/?ocak=1&dil=EN&ulke=NED&ref=
+ ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Netherlands · winter transfer window closes (women's football)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

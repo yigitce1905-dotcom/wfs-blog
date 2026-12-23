@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Galler · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-WAL-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Galler · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 12 Ocak – 8 Şubat 2027. Kapanış saati 17:00 (Birle
+ şik Krallık saatiyle).\nKaynak: FIFA takvimi. Galler Futbol Federasyonu'
+ nun kadınlarda profesyonel tescil dönemi de aynı.\nSon günü federasyo
+ nunuzla teyit edin.\nGüncel tarihler ve mevki mevki bonservissiz oyuncu s
+ ayıları: https://womenfootballscouting.com/?ocak=1&dil=TR&ulke=WAL&ref=i
+ cs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-WAL-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Galler · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 8 Şubat 2027 Pazartesi. Kapanış saati 17:00 (Birle
+ şik Krallık saatiyle).\nKaynak: FIFA takvimi. Galler Futbol Federasyonu'
+ nun kadınlarda profesyonel tescil dönemi de aynı.\nSon günü federasyo
+ nunuzla teyit edin.\nGüncel tarihler ve mevki mevki bonservissiz oyuncu s
+ ayıları: https://womenfootballscouting.com/?ocak=1&dil=TR&ulke=WAL&ref=i
+ cs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Galler · kış transfer dönemi kapanıyor (kadın futbolu)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

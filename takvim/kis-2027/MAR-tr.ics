@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Fas · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-MAR-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Fas · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 1–31 Ocak 2027.\nKaynak: yalnız FIFA takvimi.\nSon g
+ ünü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bonser
+ vissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&dil=TR
+ &ulke=MAR&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-MAR-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Fas · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 31 Ocak 2027 Pazar.\nKaynak: yalnız FIFA takvimi.\nS
+ on günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bo
+ nservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&di
+ l=TR&ulke=MAR&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Fas · kış transfer dönemi kapanıyor (kadın futbolu)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
