@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Malta · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-MLT-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Malta · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 6 Ocak – 5 Şubat 2027.\nKaynak: yalnız FIFA takvimi
+ .\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevk
+ i bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=
+ 1&dil=TR&ulke=MLT&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-MLT-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Malta · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 5 Şubat 2027 Cuma.\nKaynak: yalnız FIFA takvimi.\nS
+ on günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bo
+ nservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&di
+ l=TR&ulke=MLT&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Malta · kış transfer dönemi kapanıyor (kadın futbolu)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

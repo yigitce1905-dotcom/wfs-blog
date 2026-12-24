@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Lüksemburg · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-LUX-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Lüksemburg · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 5 Ocak – 1 Şubat 2027.\nKaynak: yalnız FIFA takvimi
+ .\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevk
+ i bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=
+ 1&dil=TR&ulke=LUX&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-LUX-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Lüksemburg · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 1 Şubat 2027 Pazartesi.\nKaynak: yalnız FIFA takvim
+ i.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mev
+ ki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak
+ =1&dil=TR&ulke=LUX&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Lüksemburg · kış transfer dönemi kapanıyor (kadın futbol
+ u)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

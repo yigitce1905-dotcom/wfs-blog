@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Bulgaristan · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-BUL-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Bulgaristan · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 10 Şubat – 18 Mart 2027.\nKaynak: yalnız FIFA takvi
+ mi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki me
+ vki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oca
+ k=1&dil=TR&ulke=BUL&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-BUL-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Bulgaristan · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 18 Mart 2027 Perşembe.\nKaynak: yalnız FIFA takvimi
+ .\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevk
+ i bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=
+ 1&dil=TR&ulke=BUL&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Bulgaristan · kış transfer dönemi kapanıyor (kadın futbol
+ u)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

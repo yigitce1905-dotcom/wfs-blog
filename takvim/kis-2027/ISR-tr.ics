@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:İsrail · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-ISR-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:İsrail · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 11 Ocak – 10 Şubat 2027.\nKaynak: yalnız FIFA takvi
+ mi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki me
+ vki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oca
+ k=1&dil=TR&ulke=ISR&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-ISR-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:İsrail · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 10 Şubat 2027 Çarşamba.\nKaynak: yalnız FIFA takv
+ imi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki m
+ evki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oc
+ ak=1&dil=TR&ulke=ISR&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:İsrail · kış transfer dönemi kapanıyor (kadın futbolu)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

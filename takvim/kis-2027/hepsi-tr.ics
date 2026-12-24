@@ -28,6 +28,18 @@ DESCRIPTION:Son gün: 31 Ocak 2027 Pazar.\nKaynak: yalnız FIFA takvimi.\nS
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-CYP-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Kıbrıs · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 31 Ocak 2027 Pazar.\nKaynak: yalnız FIFA takvimi.\nS
+ on günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bo
+ nservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&di
+ l=TR&ulke=CYP&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-KSA-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -76,6 +88,18 @@ DESCRIPTION:Son gün: 1 Şubat 2027 Pazartesi. Kapanış saati 20:00 (İtal
  A sayılı bildirisindeki tarihler de aynı.\nSon günü federasyonunuzl
  a teyit edin.\nGüncel tarihler ve mevki mevki bonservissiz oyuncu sayıla
  rı: https://womenfootballscouting.com/?ocak=1&dil=TR&ulke=ITA&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-LUX-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Lüksemburg · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 1 Şubat 2027 Pazartesi.\nKaynak: yalnız FIFA takvim
+ i.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mev
+ ki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak
+ =1&dil=TR&ulke=LUX&ref=ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -155,6 +179,18 @@ DESCRIPTION:Son gün: 4 Şubat 2027 Perşembe. Kapanış saati 23:00 (Birle
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-BIH-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Bosna Hersek · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 5 Şubat 2027 Cuma.\nKaynak: yalnız FIFA takvimi.\nS
+ on günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bo
+ nservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&di
+ l=TR&ulke=BIH&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-SCO-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -164,6 +200,18 @@ DESCRIPTION:Son gün: 5 Şubat 2027 Cuma.\nKaynak: yalnız FIFA takvimi.\nS
  on günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bo
  nservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&di
  l=TR&ulke=SCO&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-MLT-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Malta · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 5 Şubat 2027 Cuma.\nKaynak: yalnız FIFA takvimi.\nS
+ on günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bo
+ nservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&di
+ l=TR&ulke=MLT&ref=ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -205,6 +253,18 @@ DESCRIPTION:Son gün: 8 Şubat 2027 Pazartesi. Kapanış saati 17:00 (Birle
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-ROU-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Romanya · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 8 Şubat 2027 Pazartesi.\nKaynak: yalnız FIFA takvim
+ i.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mev
+ ki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak
+ =1&dil=TR&ulke=ROU&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MEX-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270209
@@ -214,6 +274,43 @@ DESCRIPTION:Son gün: 9 Şubat 2027 Salı.\nKaynak: yalnız FIFA takvimi.\n
  Son günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki b
  onservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&d
  il=TR&ulke=MEX&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-ALB-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Arnavutluk · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 10 Şubat 2027 Çarşamba.\nKaynak: yalnız FIFA takv
+ imi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki m
+ evki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oc
+ ak=1&dil=TR&ulke=ALB&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-ISR-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:İsrail · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 10 Şubat 2027 Çarşamba.\nKaynak: yalnız FIFA takv
+ imi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki m
+ evki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oc
+ ak=1&dil=TR&ulke=ISR&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-MKD-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Kuzey Makedonya · kış transfer dönemi kapanıyor (kadın futbol
+ u)
+DESCRIPTION:Son gün: 11 Şubat 2027 Perşembe.\nKaynak: yalnız FIFA takvi
+ mi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki me
+ vki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oca
+ k=1&dil=TR&ulke=MKD&ref=ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -277,6 +374,18 @@ DESCRIPTION:Son gün: 15 Şubat 2027 Pazartesi.\nKaynak: yalnız FIFA takvi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-MNE-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Karadağ · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 16 Şubat 2027 Salı.\nKaynak: yalnız FIFA takvimi.
+ \nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevk
+ i bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=
+ 1&dil=TR&ulke=MNE&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-CRO-kapanis@womenfootballscouting.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270217
@@ -286,6 +395,18 @@ DESCRIPTION:Son gün: 17 Şubat 2027 Çarşamba.\nKaynak: yalnız FIFA takv
  imi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki m
  evki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oc
  ak=1&dil=TR&ulke=CRO&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-ARM-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ermenistan · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 28 Şubat 2027 Pazar.\nKaynak: yalnız FIFA takvimi.
+ \nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevk
+ i bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=
+ 1&dil=TR&ulke=ARM&ref=ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -310,6 +431,30 @@ DESCRIPTION:Son gün: 2 Mart 2027 Salı.\nKaynak: yalnız FIFA takvimi.\nSo
  n günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bon
  servissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&dil
  =TR&ulke=UKR&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-MDA-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Moldova · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 15 Mart 2027 Pazartesi.\nKaynak: yalnız FIFA takvimi
+ .\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevk
+ i bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=
+ 1&dil=TR&ulke=MDA&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-BUL-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Bulgaristan · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 18 Mart 2027 Perşembe.\nKaynak: yalnız FIFA takvimi
+ .\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevk
+ i bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak=
+ 1&dil=TR&ulke=BUL&ref=ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -27,6 +27,18 @@
    "not_tr": "Kaynak: yalnız FIFA takvimi.",
    "not_en": "Source: FIFA's calendar only."
   },
+  "CYP": {
+   "ulke": "Kıbrıs",
+   "ulke_en": "Cyprus",
+   "acilis": "2027-01-01",
+   "kapanis": "2027-01-31",
+   "takvim_acilis": "2027-01-01",
+   "takvim_kapanis": "2027-01-31",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
   "GER": {
    "ulke": "Almanya",
    "ulke_en": "Germany",
@@ -201,6 +213,18 @@
    "not_en": "The dates come from the Danish FA's circular 133; FIFA's calendar says 2 January – 2 February.",
    "link": "https://www.dbu.dk/media/103dlaor/cirkulaere-nr-133-regler-om-overgangsperioder-og-tredjemandsrettigheder.pdf"
   },
+  "LUX": {
+   "ulke": "Lüksemburg",
+   "ulke_en": "Luxembourg",
+   "acilis": "2027-01-05",
+   "kapanis": "2027-02-01",
+   "takvim_acilis": "2027-01-05",
+   "takvim_kapanis": "2027-02-01",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
   "JPN": {
    "ulke": "Japonya",
    "ulke_en": "Japan",
@@ -208,6 +232,42 @@
    "kapanis": "2027-02-03",
    "takvim_acilis": "2027-01-05",
    "takvim_kapanis": "2027-02-03",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
+  "ALB": {
+   "ulke": "Arnavutluk",
+   "ulke_en": "Albania",
+   "acilis": "2027-01-05",
+   "kapanis": "2027-02-10",
+   "takvim_acilis": "2027-01-05",
+   "takvim_kapanis": "2027-02-10",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
+  "MLT": {
+   "ulke": "Malta",
+   "ulke_en": "Malta",
+   "acilis": "2027-01-06",
+   "kapanis": "2027-02-05",
+   "takvim_acilis": "2027-01-06",
+   "takvim_kapanis": "2027-02-05",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
+  "BIH": {
+   "ulke": "Bosna Hersek",
+   "ulke_en": "Bosnia and Herzegovina",
+   "acilis": "2027-01-09",
+   "kapanis": "2027-02-05",
+   "takvim_acilis": "2027-01-09",
+   "takvim_kapanis": "2027-02-05",
    "kaynak": "FIFA takvimi",
    "kaynak2": false,
    "not_tr": "Kaynak: yalnız FIFA takvimi.",
@@ -225,6 +285,18 @@
    "not_tr": "Kaynak: yalnız FIFA takvimi.",
    "not_en": "Source: FIFA's calendar only."
   },
+  "ISR": {
+   "ulke": "İsrail",
+   "ulke_en": "Israel",
+   "acilis": "2027-01-11",
+   "kapanis": "2027-02-10",
+   "takvim_acilis": "2027-01-11",
+   "takvim_kapanis": "2027-02-10",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
   "WAL": {
    "ulke": "Galler",
    "ulke_en": "Wales",
@@ -237,6 +309,30 @@
    "not_tr": "Kaynak: FIFA takvimi. Galler Futbol Federasyonu'nun kadınlarda profesyonel tescil dönemi de aynı. Kapanış saati 17:00 (Birleşik Krallık saatiyle).",
    "not_en": "Source: FIFA's calendar. The FA of Wales gives the same dates for women's professional registrations. Closes at 17:00, UK time.",
    "link": "https://faw.cymru/player-registrations/"
+  },
+  "ROU": {
+   "ulke": "Romanya",
+   "ulke_en": "Romania",
+   "acilis": "2027-01-12",
+   "kapanis": "2027-02-08",
+   "takvim_acilis": "2027-01-12",
+   "takvim_kapanis": "2027-02-08",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
+  "MKD": {
+   "ulke": "Kuzey Makedonya",
+   "ulke_en": "North Macedonia",
+   "acilis": "2027-01-15",
+   "kapanis": "2027-02-11",
+   "takvim_acilis": "2027-01-15",
+   "takvim_kapanis": "2027-02-11",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
   },
   "SRB": {
    "ulke": "Sırbistan",
@@ -298,6 +394,30 @@
    "not_tr": "Kaynak: yalnız FIFA takvimi.",
    "not_en": "Source: FIFA's calendar only."
   },
+  "MNE": {
+   "ulke": "Karadağ",
+   "ulke_en": "Montenegro",
+   "acilis": "2027-01-18",
+   "kapanis": "2027-02-16",
+   "takvim_acilis": "2027-01-18",
+   "takvim_kapanis": "2027-02-16",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
+  "ARM": {
+   "ulke": "Ermenistan",
+   "ulke_en": "Armenia",
+   "acilis": "2027-02-01",
+   "kapanis": "2027-02-28",
+   "takvim_acilis": "2027-02-01",
+   "takvim_kapanis": "2027-02-28",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
   "POL": {
    "ulke": "Polonya",
    "ulke_en": "Poland",
@@ -317,6 +437,30 @@
    "kapanis": "2027-03-02",
    "takvim_acilis": "2027-02-01",
    "takvim_kapanis": "2027-03-02",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
+  "MDA": {
+   "ulke": "Moldova",
+   "ulke_en": "Moldova",
+   "acilis": "2027-02-01",
+   "kapanis": "2027-03-15",
+   "takvim_acilis": "2027-02-01",
+   "takvim_kapanis": "2027-03-15",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": false,
+   "not_tr": "Kaynak: yalnız FIFA takvimi.",
+   "not_en": "Source: FIFA's calendar only."
+  },
+  "BUL": {
+   "ulke": "Bulgaristan",
+   "ulke_en": "Bulgaria",
+   "acilis": "2027-02-10",
+   "kapanis": "2027-03-18",
+   "takvim_acilis": "2027-02-10",
+   "takvim_kapanis": "2027-03-18",
    "kaynak": "FIFA takvimi",
    "kaynak2": false,
    "not_tr": "Kaynak: yalnız FIFA takvimi.",

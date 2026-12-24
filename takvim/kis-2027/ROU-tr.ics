@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Romanya · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-ROU-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Romanya · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 12 Ocak – 8 Şubat 2027.\nKaynak: yalnız FIFA takvim
+ i.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mev
+ ki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak
+ =1&dil=TR&ulke=ROU&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-ROU-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Romanya · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 8 Şubat 2027 Pazartesi.\nKaynak: yalnız FIFA takvim
+ i.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mev
+ ki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak
+ =1&dil=TR&ulke=ROU&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Romanya · kış transfer dönemi kapanıyor (kadın futbolu)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

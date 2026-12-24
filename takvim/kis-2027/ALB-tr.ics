@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Arnavutluk · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-ALB-acilis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Arnavutluk · kış transfer dönemi açılıyor (kadın futbolu)
+DESCRIPTION:Dönem: 5 Ocak – 10 Şubat 2027.\nKaynak: yalnız FIFA takvim
+ i.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mev
+ ki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak
+ =1&dil=TR&ulke=ALB&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-ALB-kapanis@womenfootballscouting.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Arnavutluk · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 10 Şubat 2027 Çarşamba.\nKaynak: yalnız FIFA takv
+ imi.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki m
+ evki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?oc
+ ak=1&dil=TR&ulke=ALB&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Arnavutluk · kış transfer dönemi kapanıyor (kadın futbolu
+ )
+END:VALARM
+END:VEVENT
+END:VCALENDAR
