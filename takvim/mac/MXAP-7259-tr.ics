@@ -1,0 +1,301 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Xolos Tijuana maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-rayados-de-monterrey-xolos-tijuana@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Rayados de Monterrey - Xolos Tijuana · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Rayados de Monterrey:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=Xolos%
+ 20Tijuana&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Rayados%2
+ 0de%20Monterrey&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rayados de Monterrey - Xolos Tijuana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-xolos-tijuana-tigres-de-la-uanl@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Xolos Tijuana - Tigres de la UANL · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Tigres de la UANL:\nhttps://womenfootballscoutin
+ g.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Xolos%20Ti
+ juana&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20
+ de%20la%20UANL&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Xolos Tijuana - Tigres de la UANL
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-club-necaxa-xolos-tijuana@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Club Necaxa - Xolos Tijuana · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club Necaxa:\nhttps://womenfootballscouting.com/
+ ?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Xolos%20Tijuana&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Ne
+ caxa&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Necaxa - Xolos Tijuana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-xolos-tijuana-club-puebla@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Xolos Tijuana - Club Puebla · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club Puebla:\nhttps://womenfootballscouting.com/
+ ?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Xolos%20Tijuana&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Pu
+ ebla&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Xolos Tijuana - Club Puebla
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-pumas-unam-xolos-tijuana@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Pumas UNAM - Xolos Tijuana · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Pumas UNAM:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Xolos%20Tijuana&dil=TR&ref=t
+ akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Pumas%20U
+ NAM&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Pumas UNAM - Xolos Tijuana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-club-deportivo-guadalajara-xolos-tijuana@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Club Deportivo Guadalajara - Xolos Tijuana · Liga MX Femenil (Clau
+ sura)
+DESCRIPTION:Rakip raporu\, Club Deportivo Guadalajara:\nhttps://womenfootba
+ llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalajara&
+ karsi=Xolos%20Tijuana&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, ra
+ por son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scou
+ ting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Guadalajara&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Guadalajara - Xolos Tijuana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-xolos-tijuana-club-atletico-de-san-luis@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Xolos Tijuana - Club Atlético de San Luis · Liga MX Femenil (Clau
+ sura)
+DESCRIPTION:Rakip raporu\, Club Atlético de San Luis:\nhttps://womenfootba
+ llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20San
+ %20Luis&karsi=Xolos%20Tijuana&dil=TR&ref=takvim\n\nLinki maçtan önce aç
+ ın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footb
+ all Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20San%20Luis&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Xolos Tijuana - Club Atlético de San Luis
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-cf-pachuca-xolos-tijuana@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:CF Pachuca - Xolos Tijuana · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, CF Pachuca:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=Xolos%20Tijuana&dil=TR&ref=t
+ akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=CF%20Pach
+ uca&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - Xolos Tijuana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-xolos-tijuana-fc-juarez@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Xolos Tijuana - FC Juárez · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, FC Juárez:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Xolos%20Tijuana&dil=TR&r
+ ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C
+ 3%A1rez&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Xolos Tijuana - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-club-leon-xolos-tijuana@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Club Leon - Xolos Tijuana · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club Leon:\nhttps://womenfootballscouting.com/?l
+ ig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Xolos%20Tijuana&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
+ on&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Leon - Xolos Tijuana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-xolos-tijuana-atlas-guadalajara@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Xolos Tijuana - Atlas Guadalajara · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Atlas Guadalajara:\nhttps://womenfootballscoutin
+ g.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Xolos%20Tijuan
+ a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20G
+ uadalajara&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Xolos Tijuana - Atlas Guadalajara
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-xolos-tijuana-gallos-blancos-de-queretaro@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Xolos Tijuana - Gallos Blancos de Querétaro · Liga MX Femenil (Cl
+ ausura)
+DESCRIPTION:Rakip raporu\, Gallos Blancos de Querétaro:\nhttps://womenfoot
+ ballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Quer%
+ C3%A9taro&karsi=Xolos%20Tijuana&dil=TR&ref=takvim\n\nLinki maçtan önce a
+ çın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Foo
+ tball Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20
+ Blancos%20de%20Quer%C3%A9taro&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Xolos Tijuana - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-atlante-fc-xolos-tijuana@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Atlante FC - Xolos Tijuana · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Atlante FC:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Xolos%20Tijuana&dil=TR&ref=t
+ akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlante%2
+ 0FC&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlante FC - Xolos Tijuana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7259-xolos-tijuana-club-america@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Xolos Tijuana - Club América · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club América:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Xolos%20Tijuana&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Am
+ %C3%A9rica&karsi=Xolos%20Tijuana&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Xolos Tijuana - Club América
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oud-Heverlee Leuven maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-slv-2311-oud-heverlee-leuven-rsca-women@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Oud-Heverlee Leuven - RSCA Women · Women's Pro League
+DESCRIPTION:Rakip raporu\, RSCA Women:\nhttps://womenfootballscouting.com/?
+ lig=SLV&bolum=rakip&takim=RSCA%20Women&karsi=Oud-Heverlee%20Leuven&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLV&bolum=rakip&takim=RSCA%20Wom
+ en&karsi=Oud-Heverlee%20Leuven&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Oud-Heverlee Leuven - RSCA Women
+END:VALARM
+END:VEVENT
+END:VCALENDAR

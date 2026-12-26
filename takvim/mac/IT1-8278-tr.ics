@@ -1,0 +1,269 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Parma maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-parma-juventus-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Parma - Juventus FC · Serie A Women
+DESCRIPTION:Rakip raporu\, Juventus FC:\nhttps://womenfootballscouting.com/
+ ?lig=IT1&bolum=rakip&takim=Juventus%20FC&karsi=Parma&dil=TR&ref=takvim\n\n
+ Linki maçtan önce açın\, rapor son verilerle gelir. Maç günü deği
+ şebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Juventus%2
+ 0FC&karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Parma - Juventus FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-ac-milan-parma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:AC Milan - Parma · Serie A Women
+DESCRIPTION:Rakip raporu\, AC Milan:\nhttps://womenfootballscouting.com/?li
+ g=IT1&bolum=rakip&takim=AC%20Milan&karsi=Parma&dil=TR&ref=takvim\n\nLink
+ i maçtan önce açın\, rapor son verilerle gelir. Maç günü değişebi
+ lir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AC%20Milan
+ &karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AC Milan - Parma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-parma-lazio-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Parma - Lazio Women · Serie A Women
+DESCRIPTION:Rakip raporu\, Lazio Women:\nhttps://womenfootballscouting.com/
+ ?lig=IT1&bolum=rakip&takim=Lazio%20Women&karsi=Parma&dil=TR&ref=takvim\n\n
+ Linki maçtan önce açın\, rapor son verilerle gelir. Kesin günü henü
+ z belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Lazio%20Wo
+ men&karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Parma - Lazio Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-ternana-women-parma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Ternana Women - Parma · Serie A Women
+DESCRIPTION:Rakip raporu\, Ternana Women:\nhttps://womenfootballscouting.co
+ m/?lig=IT1&bolum=rakip&takim=Ternana%20Women&karsi=Parma&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin günü h
+ enüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Ternana%20
+ Women&karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ternana Women - Parma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-parma-inter-milano@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:Parma - Inter Milano · Serie A Women
+DESCRIPTION:Rakip raporu\, Inter Milano:\nhttps://womenfootballscouting.com
+ /?lig=IT1&bolum=rakip&takim=Inter%20Milano&karsi=Parma&dil=TR&ref=takvim\n
+ \nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin günü hen
+ üz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Inter%20Mi
+ lano&karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Parma - Inter Milano
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-acf-fiorentina-parma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:ACF Fiorentina - Parma · Serie A Women
+DESCRIPTION:Rakip raporu\, ACF Fiorentina:\nhttps://womenfootballscouting.c
+ om/?lig=IT1&bolum=rakip&takim=ACF%20Fiorentina&karsi=Parma&dil=TR&ref=takv
+ im\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin gün
+ ü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=ACF%20Fior
+ entina&karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ACF Fiorentina - Parma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-parma-us-sassuolo-calcio@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Parma - US Sassuolo Calcio · Serie A Women
+DESCRIPTION:Rakip raporu\, US Sassuolo Calcio:\nhttps://womenfootballscouti
+ ng.com/?lig=IT1&bolum=rakip&takim=US%20Sassuolo%20Calcio&karsi=Parma&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ke
+ sin günü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=US%20Sassu
+ olo%20Calcio&karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Parma - US Sassuolo Calcio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-fc-como-women-parma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:FC Como Women - Parma · Serie A Women
+DESCRIPTION:Rakip raporu\, FC Como Women:\nhttps://womenfootballscouting.co
+ m/?lig=IT1&bolum=rakip&takim=FC%20Como%20Women&karsi=Parma&dil=TR&ref=takv
+ im\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin gün
+ ü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=FC%20Como%
+ 20Women&karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Como Women - Parma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-parma-as-roma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Parma - AS Roma · Serie A Women
+DESCRIPTION:Rakip raporu\, AS Roma:\nhttps://womenfootballscouting.com/?lig
+ =IT1&bolum=rakip&takim=AS%20Roma&karsi=Parma&dil=TR&ref=takvim\n\nLinki ma
+ çtan önce açın\, rapor son verilerle gelir. Kesin günü henüz bell
+ i değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AS%20Roma&
+ karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Parma - AS Roma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-napoli-women-parma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:Napoli Women - Parma · Serie A Women
+DESCRIPTION:Rakip raporu\, Napoli Women:\nhttps://womenfootballscouting.com
+ /?lig=IT1&bolum=rakip&takim=Napoli%20Women&karsi=Parma&dil=TR&ref=takvim\n
+ \nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin günü hen
+ üz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Napoli%20W
+ omen&karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Napoli Women - Parma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-parma-como-1907@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:Parma - Como 1907 · Serie A Women
+DESCRIPTION:Rakip raporu\, Como 1907:\nhttps://womenfootballscouting.com/?l
+ ig=IT1&bolum=rakip&takim=Como%201907&karsi=Parma&dil=TR&ref=takvim\n\nLink
+ i maçtan önce açın\, rapor son verilerle gelir. Kesin günü henüz be
+ lli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Como%20190
+ 7&karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Parma - Como 1907
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-juventus-fc-parma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:Juventus FC - Parma · Serie A Women
+DESCRIPTION:Rakip raporu\, Juventus FC:\nhttps://womenfootballscouting.com/
+ ?lig=IT1&bolum=rakip&takim=Juventus%20FC&karsi=Parma&dil=TR&ref=takvim\n\n
+ Linki maçtan önce açın\, rapor son verilerle gelir. Kesin günü henü
+ z belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Juventus%2
+ 0FC&karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Juventus FC - Parma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8278-parma-ac-milan@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:Parma - AC Milan · Serie A Women
+DESCRIPTION:Rakip raporu\, AC Milan:\nhttps://womenfootballscouting.com/?li
+ g=IT1&bolum=rakip&takim=AC%20Milan&karsi=Parma&dil=TR&ref=takvim\n\nLink
+ i maçtan önce açın\, rapor son verilerle gelir. Kesin günü henüz be
+ lli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AC%20Milan
+ &karsi=Parma&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Parma - AC Milan
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Celtic Ladies matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-swpl-1793-celtic-ladies-glasgow-city-lfc@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Celtic Ladies - Glasgow City LFC · SWPL 1
+DESCRIPTION:Opponent report\, Glasgow City LFC:\nhttps://womenfootballscout
+ ing.com/?lig=SWPL&bolum=rakip&takim=Glasgow%20City%20LFC&karsi=Celtic%20La
+ dies&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Glasgow%2
+ 0City%20LFC&karsi=Celtic%20Ladies&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Celtic Ladies - Glasgow City LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-1793-heart-of-midlothian-ladies-celtic-ladies@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Heart of Midlothian Ladies - Celtic Ladies · SWPL 1
+DESCRIPTION:Opponent report\, Heart of Midlothian Ladies:\nhttps://womenfoo
+ tballscouting.com/?lig=SWPL&bolum=rakip&takim=Heart%20of%20Midlothian%20La
+ dies&karsi=Celtic%20Ladies&dil=EN&ref=takvim\n\nOpen the link before the m
+ atch and you get the latest data. The match day may change.\nWomen's Footb
+ all Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Heart%20o
+ f%20Midlothian%20Ladies&karsi=Celtic%20Ladies&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Heart of Midlothian Ladies - Celtic Ladies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-1793-montrose-football-club-celtic-ladies@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Montrose Football Club - Celtic Ladies · SWPL 1
+DESCRIPTION:Opponent report\, Montrose Football Club:\nhttps://womenfootbal
+ lscouting.com/?lig=SWPL&bolum=rakip&takim=Montrose%20Football%20Club&karsi
+ =Celtic%20Ladies&dil=EN&ref=takvim\n\nOpen the link before the match and y
+ ou get the latest data. The match day may change.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Montrose%
+ 20Football%20Club&karsi=Celtic%20Ladies&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Montrose Football Club - Celtic Ladies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-1793-celtic-ladies-partick-thistle-wfc@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Celtic Ladies - Partick Thistle WFC · SWPL 1
+DESCRIPTION:Opponent report\, Partick Thistle WFC:\nhttps://womenfootballsc
+ outing.com/?lig=SWPL&bolum=rakip&takim=Partick%20Thistle%20WFC&karsi=Celti
+ c%20Ladies&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Partick%2
+ 0Thistle%20WFC&karsi=Celtic%20Ladies&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Celtic Ladies - Partick Thistle WFC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spartans LFC matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2093-heart-of-midlothian-ladies-spartans-lfc@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Heart of Midlothian Ladies - Spartans LFC · SWPL 1
+DESCRIPTION:Opponent report\, Heart of Midlothian Ladies:\nhttps://womenfoo
+ tballscouting.com/?lig=SWPL&bolum=rakip&takim=Heart%20of%20Midlothian%20La
+ dies&karsi=Spartans%20LFC&dil=EN&ref=takvim\n\nOpen the link before the ma
+ tch and you get the latest data. The match day may change.\nWomen's Footba
+ ll Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Heart%20o
+ f%20Midlothian%20Ladies&karsi=Spartans%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Heart of Midlothian Ladies - Spartans LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2093-montrose-football-club-spartans-lfc@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Montrose Football Club - Spartans LFC · SWPL 1
+DESCRIPTION:Opponent report\, Montrose Football Club:\nhttps://womenfootbal
+ lscouting.com/?lig=SWPL&bolum=rakip&takim=Montrose%20Football%20Club&karsi
+ =Spartans%20LFC&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Montrose%
+ 20Football%20Club&karsi=Spartans%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Montrose Football Club - Spartans LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2093-spartans-lfc-motherwell-lfc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Spartans LFC - Motherwell LFC · SWPL 1
+DESCRIPTION:Opponent report\, Motherwell LFC:\nhttps://womenfootballscoutin
+ g.com/?lig=SWPL&bolum=rakip&takim=Motherwell%20LFC&karsi=Spartans%20LFC&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Motherwel
+ l%20LFC&karsi=Spartans%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Spartans LFC - Motherwell LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2093-hibernian-lfc-spartans-lfc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Hibernian LFC - Spartans LFC · SWPL 1
+DESCRIPTION:Opponent report\, Hibernian LFC:\nhttps://womenfootballscouting
+ .com/?lig=SWPL&bolum=rakip&takim=Hibernian%20LFC&karsi=Spartans%20LFC&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Hibernian
+ %20LFC&karsi=Spartans%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hibernian LFC - Spartans LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2093-spartans-lfc-glasgow-rangers-lfc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Spartans LFC - Glasgow Rangers LFC · SWPL 1
+DESCRIPTION:Opponent report\, Glasgow Rangers LFC:\nhttps://womenfootballsc
+ outing.com/?lig=SWPL&bolum=rakip&takim=Glasgow%20Rangers%20LFC&karsi=Spart
+ ans%20LFC&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Glasgow%2
+ 0Rangers%20LFC&karsi=Spartans%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Spartans LFC - Glasgow Rangers LFC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

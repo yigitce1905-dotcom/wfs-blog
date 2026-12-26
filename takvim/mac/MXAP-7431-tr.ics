@@ -1,0 +1,294 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Juárez maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-atlas-guadalajara-fc-juarez@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Atlas Guadalajara - FC Juárez · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Atlas Guadalajara:\nhttps://womenfootballscoutin
+ g.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=FC%20Ju%C3%A1r
+ ez&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20G
+ uadalajara&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlas Guadalajara - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-fc-juarez-pumas-unam@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:FC Juárez - Pumas UNAM · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Pumas UNAM:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Pumas%20U
+ NAM&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Juárez - Pumas UNAM
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-gallos-blancos-de-queretaro-fc-juarez@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Gallos Blancos de Querétaro - FC Juárez · Liga MX Femenil (Claus
+ ura)
+DESCRIPTION:Rakip raporu\, Gallos Blancos de Querétaro:\nhttps://womenfoot
+ ballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Quer%
+ C3%A9taro&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim\n\nLinki maçtan önc
+ e açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20
+ Blancos%20de%20Quer%C3%A9taro&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Gallos Blancos de Querétaro - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-cruz-azul-fc-juarez@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Cruz Azul - FC Juárez · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Cruz Azul:\nhttps://womenfootballscouting.com/?l
+ ig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Cruz%20Az
+ ul&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cruz Azul - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-fc-juarez-club-puebla@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:FC Juárez - Club Puebla · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club Puebla:\nhttps://womenfootballscouting.com/
+ ?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=FC%20Ju%C3%A1rez&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Pu
+ ebla&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Juárez - Club Puebla
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-fc-juarez-atlante-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:FC Juárez - Atlante FC · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Atlante FC:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlante%2
+ 0FC&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Juárez - Atlante FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-santos-laguna-fc-juarez@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Santos Laguna - FC Juárez · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Santos Laguna:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=FC%20Ju%C3%A1rez&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Santos%20
+ Laguna&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Santos Laguna - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-fc-juarez-tigres-de-la-uanl@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FC Juárez - Tigres de la UANL · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Tigres de la UANL:\nhttps://womenfootballscoutin
+ g.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=FC%20Ju%C3
+ %A1rez&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20
+ de%20la%20UANL&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Juárez - Tigres de la UANL
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-xolos-tijuana-fc-juarez@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Xolos Tijuana - FC Juárez · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Xolos Tijuana:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=FC%20Ju%C3%A1rez&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Xolos%20T
+ ijuana&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Xolos Tijuana - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-fc-juarez-club-america@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:FC Juárez - Club América · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club América:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=FC%20Ju%C3%A1rez&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Am
+ %C3%A9rica&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Juárez - Club América
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-rayados-de-monterrey-fc-juarez@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Rayados de Monterrey - FC Juárez · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Rayados de Monterrey:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=FC%20J
+ u%C3%A1rez&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Rayados%2
+ 0de%20Monterrey&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rayados de Monterrey - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-cf-pachuca-fc-juarez@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:CF Pachuca - FC Juárez · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, CF Pachuca:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=CF%20Pach
+ uca&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-fc-juarez-club-deportivo-toluca@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:FC Juárez - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club Deportivo Toluca:\nhttps://womenfootballsco
+ uting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=FC%2
+ 0Ju%C3%A1rez&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Toluca&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Juárez - Club Deportivo Toluca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7431-fc-juarez-club-leon@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:FC Juárez - Club Leon · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club Leon:\nhttps://womenfootballscouting.com/?l
+ ig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
+ on&karsi=FC%20Ju%C3%A1rez&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Juárez - Club Leon
+END:VALARM
+END:VEVENT
+END:VCALENDAR

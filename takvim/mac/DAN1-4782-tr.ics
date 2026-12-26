@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Saint-Malo maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-us-saint-malo-paris-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:US Saint-Malo - Paris FC · Première Ligue
+DESCRIPTION:Rakip raporu\, Paris FC:\nhttps://womenfootballscouting.com/?li
+ g=DAN1&bolum=rakip&takim=Paris%20FC&karsi=US%20Saint-Malo&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20F
+ C&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:US Saint-Malo - Paris FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-fc-fleury-91-us-saint-malo@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:FC Fleury 91 - US Saint-Malo · Première Ligue
+DESCRIPTION:Rakip raporu\, FC Fleury 91:\nhttps://womenfootballscouting.com
+ /?lig=DAN1&bolum=rakip&takim=FC%20Fleury%2091&karsi=US%20Saint-Malo&dil=TR
+ &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=FC%20Fleu
+ ry%2091&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Fleury 91 - US Saint-Malo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-us-saint-malo-toulouse-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:US Saint-Malo - Toulouse FC · Première Ligue
+DESCRIPTION:Rakip raporu\, Toulouse FC:\nhttps://womenfootballscouting.com/
+ ?lig=DAN1&bolum=rakip&takim=Toulouse%20FC&karsi=US%20Saint-Malo&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Toulouse%
+ 20FC&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:US Saint-Malo - Toulouse FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-montpellier-fc-us-saint-malo@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Montpellier FC - US Saint-Malo · Première Ligue
+DESCRIPTION:Rakip raporu\, Montpellier FC:\nhttps://womenfootballscouting.c
+ om/?lig=DAN1&bolum=rakip&takim=Montpellier%20FC&karsi=US%20Saint-Malo&dil=
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Montpelli
+ er%20FC&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Montpellier FC - US Saint-Malo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-us-saint-malo-le-havre-ac@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:US Saint-Malo - Le Havre AC · Première Ligue
+DESCRIPTION:Rakip raporu\, Le Havre AC:\nhttps://womenfootballscouting.com/
+ ?lig=DAN1&bolum=rakip&takim=Le%20Havre%20AC&karsi=US%20Saint-Malo&dil=TR&r
+ ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Le%20Havr
+ e%20AC&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:US Saint-Malo - Le Havre AC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-us-saint-malo-rc-strasbourg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:US Saint-Malo - RC Strasbourg · Première Ligue
+DESCRIPTION:Rakip raporu\, RC Strasbourg:\nhttps://womenfootballscouting.co
+ m/?lig=DAN1&bolum=rakip&takim=RC%20Strasbourg&karsi=US%20Saint-Malo&dil=TR
+ &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Stra
+ sbourg&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:US Saint-Malo - RC Strasbourg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-olympique-de-marseille-us-saint-malo@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Olympique de Marseille - US Saint-Malo · Première Ligue
+DESCRIPTION:Rakip raporu\, Olympique de Marseille:\nhttps://womenfootballsc
+ outing.com/?lig=DAN1&bolum=rakip&takim=Olympique%20de%20Marseille&karsi=US
+ %20Saint-Malo&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Olympique
+ %20de%20Marseille&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Olympique de Marseille - US Saint-Malo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-rc-lens-us-saint-malo@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:RC Lens - US Saint-Malo · Première Ligue
+DESCRIPTION:Rakip raporu\, RC Lens:\nhttps://womenfootballscouting.com/?lig
+ =DAN1&bolum=rakip&takim=RC%20Lens&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Lens
+ &karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Lens - US Saint-Malo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-us-saint-malo-paris-saint-germain@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:US Saint-Malo - Paris Saint-Germain · Première Ligue
+DESCRIPTION:Rakip raporu\, Paris Saint-Germain:\nhttps://womenfootballscout
+ ing.com/?lig=DAN1&bolum=rakip&takim=Paris%20Saint-Germain&karsi=US%20Saint
+ -Malo&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20S
+ aint-Germain&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:US Saint-Malo - Paris Saint-Germain
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-us-saint-malo-ol-lyonnes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:US Saint-Malo - OL Lyonnes · Première Ligue
+DESCRIPTION:Rakip raporu\, OL Lyonnes:\nhttps://womenfootballscouting.com/?
+ lig=DAN1&bolum=rakip&takim=OL%20Lyonnes&karsi=US%20Saint-Malo&dil=TR&ref=t
+ akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=OL%20Lyon
+ nes&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:US Saint-Malo - OL Lyonnes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4782-paris-fc-us-saint-malo@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Paris FC - US Saint-Malo · Première Ligue
+DESCRIPTION:Rakip raporu\, Paris FC:\nhttps://womenfootballscouting.com/?li
+ g=DAN1&bolum=rakip&takim=Paris%20FC&karsi=US%20Saint-Malo&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20F
+ C&karsi=US%20Saint-Malo&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Paris FC - US Saint-Malo
+END:VALARM
+END:VEVENT
+END:VCALENDAR

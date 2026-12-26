@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Montrose Football Club maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-swpl-11116-montrose-football-club-spartans-lfc@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Montrose Football Club - Spartans LFC · SWPL 1
+DESCRIPTION:Rakip raporu\, Spartans LFC:\nhttps://womenfootballscouting.com
+ /?lig=SWPL&bolum=rakip&takim=Spartans%20LFC&karsi=Montrose%20Football%20Cl
+ ub&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Spartans%
+ 20LFC&karsi=Montrose%20Football%20Club&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Montrose Football Club - Spartans LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-11116-glasgow-rangers-lfc-montrose-football-club@womenfoot
+ ballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Glasgow Rangers LFC - Montrose Football Club · SWPL 1
+DESCRIPTION:Rakip raporu\, Glasgow Rangers LFC:\nhttps://womenfootballscout
+ ing.com/?lig=SWPL&bolum=rakip&takim=Glasgow%20Rangers%20LFC&karsi=Montrose
+ %20Football%20Club&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Glasgow%2
+ 0Rangers%20LFC&karsi=Montrose%20Football%20Club&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Glasgow Rangers LFC - Montrose Football Club
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-11116-montrose-football-club-celtic-ladies@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Montrose Football Club - Celtic Ladies · SWPL 1
+DESCRIPTION:Rakip raporu\, Celtic Ladies:\nhttps://womenfootballscouting.co
+ m/?lig=SWPL&bolum=rakip&takim=Celtic%20Ladies&karsi=Montrose%20Football%20
+ Club&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Celtic%20
+ Ladies&karsi=Montrose%20Football%20Club&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Montrose Football Club - Celtic Ladies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-11116-motherwell-lfc-montrose-football-club@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Motherwell LFC - Montrose Football Club · SWPL 1
+DESCRIPTION:Rakip raporu\, Motherwell LFC:\nhttps://womenfootballscouting.c
+ om/?lig=SWPL&bolum=rakip&takim=Motherwell%20LFC&karsi=Montrose%20Football%
+ 20Club&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Motherwel
+ l%20LFC&karsi=Montrose%20Football%20Club&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Motherwell LFC - Montrose Football Club
+END:VALARM
+END:VEVENT
+END:VCALENDAR

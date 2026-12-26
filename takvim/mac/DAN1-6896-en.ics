@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Le Havre AC matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6896-le-havre-ac-olympique-de-marseille@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Le Havre AC - Olympique de Marseille · Première Ligue
+DESCRIPTION:Opponent report\, Olympique de Marseille:\nhttps://womenfootbal
+ lscouting.com/?lig=DAN1&bolum=rakip&takim=Olympique%20de%20Marseille&karsi
+ =Le%20Havre%20AC&dil=EN&ref=takvim\n\nOpen the link before the match and y
+ ou get the latest data. The match day may change.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Olympique
+ %20de%20Marseille&karsi=Le%20Havre%20AC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Le Havre AC - Olympique de Marseille
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6896-ol-lyonnes-le-havre-ac@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:OL Lyonnes - Le Havre AC · Première Ligue
+DESCRIPTION:Opponent report\, OL Lyonnes:\nhttps://womenfootballscouting.co
+ m/?lig=DAN1&bolum=rakip&takim=OL%20Lyonnes&karsi=Le%20Havre%20AC&dil=EN&re
+ f=takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=OL%20Lyon
+ nes&karsi=Le%20Havre%20AC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:OL Lyonnes - Le Havre AC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6896-le-havre-ac-rc-strasbourg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Le Havre AC - RC Strasbourg · Première Ligue
+DESCRIPTION:Opponent report\, RC Strasbourg:\nhttps://womenfootballscouting
+ .com/?lig=DAN1&bolum=rakip&takim=RC%20Strasbourg&karsi=Le%20Havre%20AC&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Stra
+ sbourg&karsi=Le%20Havre%20AC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Le Havre AC - RC Strasbourg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6896-us-saint-malo-le-havre-ac@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:US Saint-Malo - Le Havre AC · Première Ligue
+DESCRIPTION:Opponent report\, US Saint-Malo:\nhttps://womenfootballscouting
+ .com/?lig=DAN1&bolum=rakip&takim=US%20Saint-Malo&karsi=Le%20Havre%20AC&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=US%20Sain
+ t-Malo&karsi=Le%20Havre%20AC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:US Saint-Malo - Le Havre AC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6896-rc-lens-le-havre-ac@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:RC Lens - Le Havre AC · Première Ligue
+DESCRIPTION:Opponent report\, RC Lens:\nhttps://womenfootballscouting.com/?
+ lig=DAN1&bolum=rakip&takim=RC%20Lens&karsi=Le%20Havre%20AC&dil=EN&ref=takv
+ im\n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Lens
+ &karsi=Le%20Havre%20AC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Lens - Le Havre AC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6896-le-havre-ac-montpellier-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Le Havre AC - Montpellier FC · Première Ligue
+DESCRIPTION:Opponent report\, Montpellier FC:\nhttps://womenfootballscoutin
+ g.com/?lig=DAN1&bolum=rakip&takim=Montpellier%20FC&karsi=Le%20Havre%20AC&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Montpelli
+ er%20FC&karsi=Le%20Havre%20AC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Le Havre AC - Montpellier FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6896-le-havre-ac-fc-fleury-91@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Le Havre AC - FC Fleury 91 · Première Ligue
+DESCRIPTION:Opponent report\, FC Fleury 91:\nhttps://womenfootballscouting.
+ com/?lig=DAN1&bolum=rakip&takim=FC%20Fleury%2091&karsi=Le%20Havre%20AC&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=FC%20Fleu
+ ry%2091&karsi=Le%20Havre%20AC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Le Havre AC - FC Fleury 91
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6896-paris-fc-le-havre-ac@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Paris FC - Le Havre AC · Première Ligue
+DESCRIPTION:Opponent report\, Paris FC:\nhttps://womenfootballscouting.com/
+ ?lig=DAN1&bolum=rakip&takim=Paris%20FC&karsi=Le%20Havre%20AC&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20F
+ C&karsi=Le%20Havre%20AC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Paris FC - Le Havre AC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6896-fc-nantes-le-havre-ac@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:FC Nantes - Le Havre AC · Première Ligue
+DESCRIPTION:Opponent report\, FC Nantes:\nhttps://womenfootballscouting.com
+ /?lig=DAN1&bolum=rakip&takim=FC%20Nantes&karsi=Le%20Havre%20AC&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=FC%20Nant
+ es&karsi=Le%20Havre%20AC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Nantes - Le Havre AC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6896-le-havre-ac-paris-saint-germain@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Le Havre AC - Paris Saint-Germain · Première Ligue
+DESCRIPTION:Opponent report\, Paris Saint-Germain:\nhttps://womenfootballsc
+ outing.com/?lig=DAN1&bolum=rakip&takim=Paris%20Saint-Germain&karsi=Le%20Ha
+ vre%20AC&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20S
+ aint-Germain&karsi=Le%20Havre%20AC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Le Havre AC - Paris Saint-Germain
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,270 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACF Fiorentina maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-acf-fiorentina-napoli-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:ACF Fiorentina - Napoli Women · Serie A Women
+DESCRIPTION:Rakip raporu\, Napoli Women:\nhttps://womenfootballscouting.com
+ /?lig=IT1&bolum=rakip&takim=Napoli%20Women&karsi=ACF%20Fiorentina&dil=TR&r
+ ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Napoli%20W
+ omen&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ACF Fiorentina - Napoli Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-as-roma-acf-fiorentina@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:AS Roma - ACF Fiorentina · Serie A Women
+DESCRIPTION:Rakip raporu\, AS Roma:\nhttps://womenfootballscouting.com/?lig
+ =IT1&bolum=rakip&takim=AS%20Roma&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AS%20Roma&
+ karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Roma - ACF Fiorentina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-acf-fiorentina-inter-milano@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:ACF Fiorentina - Inter Milano · Serie A Women
+DESCRIPTION:Rakip raporu\, Inter Milano:\nhttps://womenfootballscouting.com
+ /?lig=IT1&bolum=rakip&takim=Inter%20Milano&karsi=ACF%20Fiorentina&dil=TR&r
+ ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesi
+ n günü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Inter%20Mi
+ lano&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ACF Fiorentina - Inter Milano
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-us-sassuolo-calcio-acf-fiorentina@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:US Sassuolo Calcio - ACF Fiorentina · Serie A Women
+DESCRIPTION:Rakip raporu\, US Sassuolo Calcio:\nhttps://womenfootballscouti
+ ng.com/?lig=IT1&bolum=rakip&takim=US%20Sassuolo%20Calcio&karsi=ACF%20Fiore
+ ntina&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Kesin günü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=US%20Sassu
+ olo%20Calcio&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:US Sassuolo Calcio - ACF Fiorentina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-acf-fiorentina-fc-como-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:ACF Fiorentina - FC Como Women · Serie A Women
+DESCRIPTION:Rakip raporu\, FC Como Women:\nhttps://womenfootballscouting.co
+ m/?lig=IT1&bolum=rakip&takim=FC%20Como%20Women&karsi=ACF%20Fiorentina&dil=
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. K
+ esin günü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=FC%20Como%
+ 20Women&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ACF Fiorentina - FC Como Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-acf-fiorentina-parma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:ACF Fiorentina - Parma · Serie A Women
+DESCRIPTION:Rakip raporu\, Parma:\nhttps://womenfootballscouting.com/?lig=I
+ T1&bolum=rakip&takim=Parma&karsi=ACF%20Fiorentina&dil=TR&ref=takvim\n\nLin
+ ki maçtan önce açın\, rapor son verilerle gelir. Kesin günü henüz b
+ elli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Parma&kars
+ i=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ACF Fiorentina - Parma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-juventus-fc-acf-fiorentina@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Juventus FC - ACF Fiorentina · Serie A Women
+DESCRIPTION:Rakip raporu\, Juventus FC:\nhttps://womenfootballscouting.com/
+ ?lig=IT1&bolum=rakip&takim=Juventus%20FC&karsi=ACF%20Fiorentina&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin g
+ ünü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Juventus%2
+ 0FC&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Juventus FC - ACF Fiorentina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-acf-fiorentina-ternana-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:ACF Fiorentina - Ternana Women · Serie A Women
+DESCRIPTION:Rakip raporu\, Ternana Women:\nhttps://womenfootballscouting.co
+ m/?lig=IT1&bolum=rakip&takim=Ternana%20Women&karsi=ACF%20Fiorentina&dil=TR
+ &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kes
+ in günü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Ternana%20
+ Women&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ACF Fiorentina - Ternana Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-lazio-women-acf-fiorentina@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Lazio Women - ACF Fiorentina · Serie A Women
+DESCRIPTION:Rakip raporu\, Lazio Women:\nhttps://womenfootballscouting.com/
+ ?lig=IT1&bolum=rakip&takim=Lazio%20Women&karsi=ACF%20Fiorentina&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin g
+ ünü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Lazio%20Wo
+ men&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Lazio Women - ACF Fiorentina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-como-1907-acf-fiorentina@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:Como 1907 - ACF Fiorentina · Serie A Women
+DESCRIPTION:Rakip raporu\, Como 1907:\nhttps://womenfootballscouting.com/?l
+ ig=IT1&bolum=rakip&takim=Como%201907&karsi=ACF%20Fiorentina&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin gün
+ ü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Como%20190
+ 7&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Como 1907 - ACF Fiorentina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-acf-fiorentina-ac-milan@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:ACF Fiorentina - AC Milan · Serie A Women
+DESCRIPTION:Rakip raporu\, AC Milan:\nhttps://womenfootballscouting.com/?li
+ g=IT1&bolum=rakip&takim=AC%20Milan&karsi=ACF%20Fiorentina&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin gün
+ ü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AC%20Milan
+ &karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ACF Fiorentina - AC Milan
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-napoli-women-acf-fiorentina@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:Napoli Women - ACF Fiorentina · Serie A Women
+DESCRIPTION:Rakip raporu\, Napoli Women:\nhttps://womenfootballscouting.com
+ /?lig=IT1&bolum=rakip&takim=Napoli%20Women&karsi=ACF%20Fiorentina&dil=TR&r
+ ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesi
+ n günü henüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Napoli%20W
+ omen&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Napoli Women - ACF Fiorentina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6940-acf-fiorentina-as-roma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:ACF Fiorentina - AS Roma · Serie A Women
+DESCRIPTION:Rakip raporu\, AS Roma:\nhttps://womenfootballscouting.com/?lig
+ =IT1&bolum=rakip&takim=AS%20Roma&karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin günü h
+ enüz belli değil.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AS%20Roma&
+ karsi=ACF%20Fiorentina&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ACF Fiorentina - AS Roma
+END:VALARM
+END:VEVENT
+END:VCALENDAR

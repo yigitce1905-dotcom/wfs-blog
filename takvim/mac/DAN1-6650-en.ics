@@ -1,0 +1,211 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Nantes matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6650-rc-strasbourg-fc-nantes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:RC Strasbourg - FC Nantes · Première Ligue
+DESCRIPTION:Opponent report\, RC Strasbourg:\nhttps://womenfootballscouting
+ .com/?lig=DAN1&bolum=rakip&takim=RC%20Strasbourg&karsi=FC%20Nantes&dil=EN&
+ ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Stra
+ sbourg&karsi=FC%20Nantes&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Strasbourg - FC Nantes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6650-fc-nantes-paris-saint-germain@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:FC Nantes - Paris Saint-Germain · Première Ligue
+DESCRIPTION:Opponent report\, Paris Saint-Germain:\nhttps://womenfootballsc
+ outing.com/?lig=DAN1&bolum=rakip&takim=Paris%20Saint-Germain&karsi=FC%20Na
+ ntes&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20S
+ aint-Germain&karsi=FC%20Nantes&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Nantes - Paris Saint-Germain
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6650-rc-lens-fc-nantes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:RC Lens - FC Nantes · Première Ligue
+DESCRIPTION:Opponent report\, RC Lens:\nhttps://womenfootballscouting.com/?
+ lig=DAN1&bolum=rakip&takim=RC%20Lens&karsi=FC%20Nantes&dil=EN&ref=takvim\n
+ \nOpen the link before the match and you get the latest data. The match da
+ y may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Lens
+ &karsi=FC%20Nantes&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Lens - FC Nantes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6650-fc-nantes-olympique-de-marseille@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FC Nantes - Olympique de Marseille · Première Ligue
+DESCRIPTION:Opponent report\, Olympique de Marseille:\nhttps://womenfootbal
+ lscouting.com/?lig=DAN1&bolum=rakip&takim=Olympique%20de%20Marseille&karsi
+ =FC%20Nantes&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Olympique
+ %20de%20Marseille&karsi=FC%20Nantes&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Nantes - Olympique de Marseille
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6650-montpellier-fc-fc-nantes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Montpellier FC - FC Nantes · Première Ligue
+DESCRIPTION:Opponent report\, Montpellier FC:\nhttps://womenfootballscoutin
+ g.com/?lig=DAN1&bolum=rakip&takim=Montpellier%20FC&karsi=FC%20Nantes&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Montpelli
+ er%20FC&karsi=FC%20Nantes&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Montpellier FC - FC Nantes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6650-fc-nantes-paris-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:FC Nantes - Paris FC · Première Ligue
+DESCRIPTION:Opponent report\, Paris FC:\nhttps://womenfootballscouting.com/
+ ?lig=DAN1&bolum=rakip&takim=Paris%20FC&karsi=FC%20Nantes&dil=EN&ref=takvim
+ \n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20F
+ C&karsi=FC%20Nantes&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Nantes - Paris FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6650-ol-lyonnes-fc-nantes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:OL Lyonnes - FC Nantes · Première Ligue
+DESCRIPTION:Opponent report\, OL Lyonnes:\nhttps://womenfootballscouting.co
+ m/?lig=DAN1&bolum=rakip&takim=OL%20Lyonnes&karsi=FC%20Nantes&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=OL%20Lyon
+ nes&karsi=FC%20Nantes&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:OL Lyonnes - FC Nantes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6650-toulouse-fc-fc-nantes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Toulouse FC - FC Nantes · Première Ligue
+DESCRIPTION:Opponent report\, Toulouse FC:\nhttps://womenfootballscouting.c
+ om/?lig=DAN1&bolum=rakip&takim=Toulouse%20FC&karsi=FC%20Nantes&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Toulouse%
+ 20FC&karsi=FC%20Nantes&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Toulouse FC - FC Nantes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6650-fc-nantes-le-havre-ac@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:FC Nantes - Le Havre AC · Première Ligue
+DESCRIPTION:Opponent report\, Le Havre AC:\nhttps://womenfootballscouting.c
+ om/?lig=DAN1&bolum=rakip&takim=Le%20Havre%20AC&karsi=FC%20Nantes&dil=EN&re
+ f=takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Le%20Havr
+ e%20AC&karsi=FC%20Nantes&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Nantes - Le Havre AC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6650-fc-fleury-91-fc-nantes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:FC Fleury 91 - FC Nantes · Première Ligue
+DESCRIPTION:Opponent report\, FC Fleury 91:\nhttps://womenfootballscouting.
+ com/?lig=DAN1&bolum=rakip&takim=FC%20Fleury%2091&karsi=FC%20Nantes&dil=EN&
+ ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=FC%20Fleu
+ ry%2091&karsi=FC%20Nantes&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Fleury 91 - FC Nantes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

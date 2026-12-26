@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RSCA Women matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-slv-2287-oud-heverlee-leuven-rsca-women@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Oud-Heverlee Leuven - RSCA Women · Women's Pro League
+DESCRIPTION:Opponent report\, Oud-Heverlee Leuven:\nhttps://womenfootballsc
+ outing.com/?lig=SLV&bolum=rakip&takim=Oud-Heverlee%20Leuven&karsi=RSCA%20W
+ omen&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLV&bolum=rakip&takim=Oud-Heverl
+ ee%20Leuven&karsi=RSCA%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Oud-Heverlee Leuven - RSCA Women
+END:VALARM
+END:VEVENT
+END:VCALENDAR

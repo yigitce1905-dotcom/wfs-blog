@@ -1,0 +1,303 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Club América matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-club-deportivo-toluca-club-america@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Club Deportivo Toluca - Club América · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Deportivo Toluca:\nhttps://womenfootball
+ scouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=C
+ lub%20Am%C3%A9rica&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Toluca&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Toluca - Club América
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-gallos-blancos-de-queretaro-club-america@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Gallos Blancos de Querétaro - Club América · Liga MX Femenil (Cl
+ ausura)
+DESCRIPTION:Opponent report\, Gallos Blancos de Querétaro:\nhttps://womenf
+ ootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Qu
+ er%C3%A9taro&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim\n\nOpen the lin
+ k before the match and you get the latest data. The match day may change.
+ \nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20
+ Blancos%20de%20Quer%C3%A9taro&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Gallos Blancos de Querétaro - Club América
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-club-america-pumas-unam@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Club América - Pumas UNAM · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Pumas UNAM:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Club%20Am%C3%A9rica&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Pumas%20U
+ NAM&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club América - Pumas UNAM
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-atlas-guadalajara-club-america@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Atlas Guadalajara - Club América · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Atlas Guadalajara:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Club%20Am%C
+ 3%A9rica&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20G
+ uadalajara&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlas Guadalajara - Club América
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-club-america-club-necaxa@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Club América - Club Necaxa · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Necaxa:\nhttps://womenfootballscouting.c
+ om/?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Club%20Am%C3%A9rica&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Ne
+ caxa&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club América - Club Necaxa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-club-puebla-club-america@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Club Puebla - Club América · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Puebla:\nhttps://womenfootballscouting.c
+ om/?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Club%20Am%C3%A9rica&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Pu
+ ebla&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Puebla - Club América
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-club-america-rayados-de-monterrey@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Club América - Rayados de Monterrey · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Rayados de Monterrey:\nhttps://womenfootballs
+ couting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=Clu
+ b%20Am%C3%A9rica&dil=EN&ref=takvim\n\nOpen the link before the match and y
+ ou get the latest data. The match day may change.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Rayados%2
+ 0de%20Monterrey&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club América - Rayados de Monterrey
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-club-america-club-leon@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Club América - Club Leon · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Leon:\nhttps://womenfootballscouting.com
+ /?lig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Club%20Am%C3%A9rica&dil=EN&
+ ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
+ on&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club América - Club Leon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-fc-juarez-club-america@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:FC Juárez - Club América · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, FC Juárez:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Club%20Am%C3%A9rica&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C
+ 3%A1rez&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Juárez - Club América
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-club-america-club-atletico-de-san-luis@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Club América - Club Atlético de San Luis · Liga MX Femenil (Clau
+ sura)
+DESCRIPTION:Opponent report\, Club Atlético de San Luis:\nhttps://womenfoo
+ tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20
+ San%20Luis&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim\n\nOpen the link be
+ fore the match and you get the latest data. The match day may change.\nWom
+ en's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20San%20Luis&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club América - Club Atlético de San Luis
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-cf-pachuca-club-america@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:CF Pachuca - Club América · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, CF Pachuca:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=Club%20Am%C3%A9rica&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=CF%20Pach
+ uca&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - Club América
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-club-america-santos-laguna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Club América - Santos Laguna · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Santos Laguna:\nhttps://womenfootballscouting
+ .com/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Club%20Am%C3%A9rica
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Santos%20
+ Laguna&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club América - Santos Laguna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-club-america-club-deportivo-guadalajara@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Club América - Club Deportivo Guadalajara · Liga MX Femenil (Clau
+ sura)
+DESCRIPTION:Opponent report\, Club Deportivo Guadalajara:\nhttps://womenfoo
+ tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalaja
+ ra&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Guadalajara&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club América - Club Deportivo Guadalajara
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7108-xolos-tijuana-club-america@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Xolos Tijuana - Club América · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Xolos Tijuana:\nhttps://womenfootballscouting
+ .com/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Club%20Am%C3%A9rica
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Xolos%20T
+ ijuana&karsi=Club%20Am%C3%A9rica&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Xolos Tijuana - Club América
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,211 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OL Lyonnes maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-dan1-16742-paris-fc-ol-lyonnes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Paris FC - OL Lyonnes · Première Ligue
+DESCRIPTION:Rakip raporu\, Paris FC:\nhttps://womenfootballscouting.com/?li
+ g=DAN1&bolum=rakip&takim=Paris%20FC&karsi=OL%20Lyonnes&dil=TR&ref=takvim\n
+ \nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü değ
+ işebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20F
+ C&karsi=OL%20Lyonnes&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Paris FC - OL Lyonnes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-16742-ol-lyonnes-le-havre-ac@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:OL Lyonnes - Le Havre AC · Première Ligue
+DESCRIPTION:Rakip raporu\, Le Havre AC:\nhttps://womenfootballscouting.com/
+ ?lig=DAN1&bolum=rakip&takim=Le%20Havre%20AC&karsi=OL%20Lyonnes&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Le%20Havr
+ e%20AC&karsi=OL%20Lyonnes&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:OL Lyonnes - Le Havre AC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-16742-olympique-de-marseille-ol-lyonnes@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Olympique de Marseille - OL Lyonnes · Première Ligue
+DESCRIPTION:Rakip raporu\, Olympique de Marseille:\nhttps://womenfootballsc
+ outing.com/?lig=DAN1&bolum=rakip&takim=Olympique%20de%20Marseille&karsi=OL
+ %20Lyonnes&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Olympique
+ %20de%20Marseille&karsi=OL%20Lyonnes&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Olympique de Marseille - OL Lyonnes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-16742-ol-lyonnes-paris-saint-germain@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:OL Lyonnes - Paris Saint-Germain · Première Ligue
+DESCRIPTION:Rakip raporu\, Paris Saint-Germain:\nhttps://womenfootballscout
+ ing.com/?lig=DAN1&bolum=rakip&takim=Paris%20Saint-Germain&karsi=OL%20Lyonn
+ es&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20S
+ aint-Germain&karsi=OL%20Lyonnes&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:OL Lyonnes - Paris Saint-Germain
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-16742-toulouse-fc-ol-lyonnes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Toulouse FC - OL Lyonnes · Première Ligue
+DESCRIPTION:Rakip raporu\, Toulouse FC:\nhttps://womenfootballscouting.com/
+ ?lig=DAN1&bolum=rakip&takim=Toulouse%20FC&karsi=OL%20Lyonnes&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Toulouse%
+ 20FC&karsi=OL%20Lyonnes&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Toulouse FC - OL Lyonnes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-16742-rc-strasbourg-ol-lyonnes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:RC Strasbourg - OL Lyonnes · Première Ligue
+DESCRIPTION:Rakip raporu\, RC Strasbourg:\nhttps://womenfootballscouting.co
+ m/?lig=DAN1&bolum=rakip&takim=RC%20Strasbourg&karsi=OL%20Lyonnes&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Stra
+ sbourg&karsi=OL%20Lyonnes&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Strasbourg - OL Lyonnes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-16742-ol-lyonnes-fc-nantes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:OL Lyonnes - FC Nantes · Première Ligue
+DESCRIPTION:Rakip raporu\, FC Nantes:\nhttps://womenfootballscouting.com/?l
+ ig=DAN1&bolum=rakip&takim=FC%20Nantes&karsi=OL%20Lyonnes&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=FC%20Nant
+ es&karsi=OL%20Lyonnes&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:OL Lyonnes - FC Nantes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-16742-ol-lyonnes-rc-lens@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:OL Lyonnes - RC Lens · Première Ligue
+DESCRIPTION:Rakip raporu\, RC Lens:\nhttps://womenfootballscouting.com/?lig
+ =DAN1&bolum=rakip&takim=RC%20Lens&karsi=OL%20Lyonnes&dil=TR&ref=takvim\n\n
+ Linki maçtan önce açın\, rapor son verilerle gelir. Maç günü deği
+ şebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Lens
+ &karsi=OL%20Lyonnes&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:OL Lyonnes - RC Lens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-16742-us-saint-malo-ol-lyonnes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:US Saint-Malo - OL Lyonnes · Première Ligue
+DESCRIPTION:Rakip raporu\, US Saint-Malo:\nhttps://womenfootballscouting.co
+ m/?lig=DAN1&bolum=rakip&takim=US%20Saint-Malo&karsi=OL%20Lyonnes&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=US%20Sain
+ t-Malo&karsi=OL%20Lyonnes&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:US Saint-Malo - OL Lyonnes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-16742-ol-lyonnes-montpellier-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:OL Lyonnes - Montpellier FC · Première Ligue
+DESCRIPTION:Rakip raporu\, Montpellier FC:\nhttps://womenfootballscouting.c
+ om/?lig=DAN1&bolum=rakip&takim=Montpellier%20FC&karsi=OL%20Lyonnes&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Montpelli
+ er%20FC&karsi=OL%20Lyonnes&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:OL Lyonnes - Montpellier FC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Club Deportivo Toluca maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-club-deportivo-toluca-club-america@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Club Deportivo Toluca - Club América · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club América:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Club%20Deportivo%2
+ 0Toluca&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Am
+ %C3%A9rica&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Toluca - Club América
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-club-deportivo-guadalajara-club-deportivo-toluca@wome
+ nfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Club Deportivo Guadalajara - Club Deportivo Toluca · Liga MX Femen
+ il (Clausura)
+DESCRIPTION:Rakip raporu\, Club Deportivo Guadalajara:\nhttps://womenfootba
+ llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalajara&
+ karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim\n\nLinki maçtan önce a
+ çın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Foo
+ tball Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Guadalajara&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Guadalajara - Club Deportivo Toluca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-club-deportivo-toluca-atlante-fc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Club Deportivo Toluca - Atlante FC · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Atlante FC:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Club%20Deportivo%20Toluca&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlante%2
+ 0FC&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Toluca - Atlante FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-pumas-unam-club-deportivo-toluca@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Pumas UNAM - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Pumas UNAM:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Club%20Deportivo%20Toluca&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Pumas%20U
+ NAM&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Pumas UNAM - Club Deportivo Toluca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-club-leon-club-deportivo-toluca@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Club Leon - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club Leon:\nhttps://womenfootballscouting.com/?l
+ ig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Club%20Deportivo%20Toluca&dil=
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
+ on&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Leon - Club Deportivo Toluca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-club-deportivo-toluca-cruz-azul@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Club Deportivo Toluca - Cruz Azul · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Cruz Azul:\nhttps://womenfootballscouting.com/?l
+ ig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Club%20Deportivo%20Toluca&dil=
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Cruz%20Az
+ ul&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Toluca - Cruz Azul
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-tigres-de-la-uanl-club-deportivo-toluca@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Tigres de la UANL - Club Deportivo Toluca · Liga MX Femenil (Claus
+ ura)
+DESCRIPTION:Rakip raporu\, Tigres de la UANL:\nhttps://womenfootballscoutin
+ g.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Club%20Dep
+ ortivo%20Toluca&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20
+ de%20la%20UANL&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Tigres de la UANL - Club Deportivo Toluca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-club-deportivo-toluca-gallos-blancos-de-queretaro@wom
+ enfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Club Deportivo Toluca - Gallos Blancos de Querétaro · Liga MX Fem
+ enil (Clausura)
+DESCRIPTION:Rakip raporu\, Gallos Blancos de Querétaro:\nhttps://womenfoot
+ ballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Quer%
+ C3%A9taro&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim\n\nLinki maçt
+ an önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nW
+ omen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20
+ Blancos%20de%20Quer%C3%A9taro&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=t
+ akvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Toluca - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-club-deportivo-toluca-club-necaxa@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Club Deportivo Toluca - Club Necaxa · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club Necaxa:\nhttps://womenfootballscouting.com/
+ ?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Club%20Deportivo%20Toluca&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Ne
+ caxa&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Toluca - Club Necaxa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-club-puebla-club-deportivo-toluca@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Club Puebla - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Club Puebla:\nhttps://womenfootballscouting.com/
+ ?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Club%20Deportivo%20Toluca&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Pu
+ ebla&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Puebla - Club Deportivo Toluca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-santos-laguna-club-deportivo-toluca@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Santos Laguna - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, Santos Laguna:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Club%20Deportivo%20Tol
+ uca&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Santos%20
+ Laguna&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Santos Laguna - Club Deportivo Toluca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-club-deportivo-toluca-club-atletico-de-san-luis@women
+ footballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Club Deportivo Toluca - Club Atlético de San Luis · Liga MX Femen
+ il (Clausura)
+DESCRIPTION:Rakip raporu\, Club Atlético de San Luis:\nhttps://womenfootba
+ llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20San
+ %20Luis&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim\n\nLinki maçta
+ n önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWo
+ men's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20San%20Luis&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=t
+ akvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Toluca - Club Atlético de San Luis
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-fc-juarez-club-deportivo-toluca@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:FC Juárez - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+DESCRIPTION:Rakip raporu\, FC Juárez:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Club%20Deportivo%20Toluc
+ a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C
+ 3%A1rez&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Juárez - Club Deportivo Toluca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7429-club-deportivo-toluca-rayados-de-monterrey@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Club Deportivo Toluca - Rayados de Monterrey · Liga MX Femenil (Cl
+ ausura)
+DESCRIPTION:Rakip raporu\, Rayados de Monterrey:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=Club%2
+ 0Deportivo%20Toluca&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Rayados%2
+ 0de%20Monterrey&karsi=Club%20Deportivo%20Toluca&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Toluca - Rayados de Monterrey
+END:VALARM
+END:VEVENT
+END:VCALENDAR

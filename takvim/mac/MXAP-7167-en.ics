@@ -1,0 +1,301 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CF Pachuca matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-cf-pachuca-gallos-blancos-de-queretaro@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:CF Pachuca - Gallos Blancos de Querétaro · Liga MX Femenil (Claus
+ ura)
+DESCRIPTION:Opponent report\, Gallos Blancos de Querétaro:\nhttps://womenf
+ ootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Qu
+ er%C3%A9taro&karsi=CF%20Pachuca&dil=EN&ref=takvim\n\nOpen the link befor
+ e the match and you get the latest data. The match day may change.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20
+ Blancos%20de%20Quer%C3%A9taro&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-atlante-fc-cf-pachuca@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Atlante FC - CF Pachuca · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Atlante FC:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=CF%20Pachuca&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlante%2
+ 0FC&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlante FC - CF Pachuca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-club-puebla-cf-pachuca@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Club Puebla - CF Pachuca · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Puebla:\nhttps://womenfootballscouting.c
+ om/?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=CF%20Pachuca&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Pu
+ ebla&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Puebla - CF Pachuca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-cf-pachuca-atlas-guadalajara@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:CF Pachuca - Atlas Guadalajara · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Atlas Guadalajara:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=CF%20Pachuc
+ a&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20G
+ uadalajara&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - Atlas Guadalajara
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-club-deportivo-guadalajara-cf-pachuca@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Club Deportivo Guadalajara - CF Pachuca · Liga MX Femenil (Clausur
+ a)
+DESCRIPTION:Opponent report\, Club Deportivo Guadalajara:\nhttps://womenfoo
+ tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalaja
+ ra&karsi=CF%20Pachuca&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Guadalajara&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Guadalajara - CF Pachuca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-cf-pachuca-tigres-de-la-uanl@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:CF Pachuca - Tigres de la UANL · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Tigres de la UANL:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=CF%20Pa
+ chuca&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20
+ de%20la%20UANL&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - Tigres de la UANL
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-club-necaxa-cf-pachuca@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Club Necaxa - CF Pachuca · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Necaxa:\nhttps://womenfootballscouting.c
+ om/?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=CF%20Pachuca&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Ne
+ caxa&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Necaxa - CF Pachuca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-cf-pachuca-xolos-tijuana@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:CF Pachuca - Xolos Tijuana · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Xolos Tijuana:\nhttps://womenfootballscouting
+ .com/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=CF%20Pachuca&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Xolos%20T
+ ijuana&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - Xolos Tijuana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-rayados-de-monterrey-cf-pachuca@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Rayados de Monterrey - CF Pachuca · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Rayados de Monterrey:\nhttps://womenfootballs
+ couting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=CF%
+ 20Pachuca&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Rayados%2
+ 0de%20Monterrey&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rayados de Monterrey - CF Pachuca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-cruz-azul-cf-pachuca@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Cruz Azul - CF Pachuca · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Cruz Azul:\nhttps://womenfootballscouting.com
+ /?lig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=CF%20Pachuca&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The mat
+ ch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Cruz%20Az
+ ul&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cruz Azul - CF Pachuca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-cf-pachuca-club-america@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:CF Pachuca - Club América · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club América:\nhttps://womenfootballscouting
+ .com/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=CF%20Pachuca&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Am
+ %C3%A9rica&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - Club América
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-cf-pachuca-fc-juarez@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:CF Pachuca - FC Juárez · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, FC Juárez:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=CF%20Pachuca&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C
+ 3%A1rez&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-pumas-unam-cf-pachuca@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Pumas UNAM - CF Pachuca · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Pumas UNAM:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=CF%20Pachuca&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Pumas%20U
+ NAM&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Pumas UNAM - CF Pachuca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7167-cf-pachuca-club-atletico-de-san-luis@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:CF Pachuca - Club Atlético de San Luis · Liga MX Femenil (Clausur
+ a)
+DESCRIPTION:Opponent report\, Club Atlético de San Luis:\nhttps://womenfoo
+ tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20
+ San%20Luis&karsi=CF%20Pachuca&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20San%20Luis&karsi=CF%20Pachuca&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - Club Atlético de San Luis
+END:VALARM
+END:VEVENT
+END:VCALENDAR

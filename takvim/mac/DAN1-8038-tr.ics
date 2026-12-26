@@ -1,0 +1,210 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RC Lens maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-dan1-8038-paris-saint-germain-rc-lens@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Paris Saint-Germain - RC Lens · Première Ligue
+DESCRIPTION:Rakip raporu\, Paris Saint-Germain:\nhttps://womenfootballscout
+ ing.com/?lig=DAN1&bolum=rakip&takim=Paris%20Saint-Germain&karsi=RC%20Lens&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20S
+ aint-Germain&karsi=RC%20Lens&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Paris Saint-Germain - RC Lens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-8038-fc-fleury-91-rc-lens@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:FC Fleury 91 - RC Lens · Première Ligue
+DESCRIPTION:Rakip raporu\, FC Fleury 91:\nhttps://womenfootballscouting.com
+ /?lig=DAN1&bolum=rakip&takim=FC%20Fleury%2091&karsi=RC%20Lens&dil=TR&ref=t
+ akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=FC%20Fleu
+ ry%2091&karsi=RC%20Lens&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Fleury 91 - RC Lens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-8038-rc-lens-fc-nantes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:RC Lens - FC Nantes · Première Ligue
+DESCRIPTION:Rakip raporu\, FC Nantes:\nhttps://womenfootballscouting.com/?l
+ ig=DAN1&bolum=rakip&takim=FC%20Nantes&karsi=RC%20Lens&dil=TR&ref=takvim\n
+ \nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü değ
+ işebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=FC%20Nant
+ es&karsi=RC%20Lens&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Lens - FC Nantes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-8038-rc-strasbourg-rc-lens@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:RC Strasbourg - RC Lens · Première Ligue
+DESCRIPTION:Rakip raporu\, RC Strasbourg:\nhttps://womenfootballscouting.co
+ m/?lig=DAN1&bolum=rakip&takim=RC%20Strasbourg&karsi=RC%20Lens&dil=TR&ref=t
+ akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Stra
+ sbourg&karsi=RC%20Lens&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Strasbourg - RC Lens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-8038-rc-lens-le-havre-ac@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:RC Lens - Le Havre AC · Première Ligue
+DESCRIPTION:Rakip raporu\, Le Havre AC:\nhttps://womenfootballscouting.com/
+ ?lig=DAN1&bolum=rakip&takim=Le%20Havre%20AC&karsi=RC%20Lens&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Le%20Havr
+ e%20AC&karsi=RC%20Lens&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Lens - Le Havre AC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-8038-toulouse-fc-rc-lens@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Toulouse FC - RC Lens · Première Ligue
+DESCRIPTION:Rakip raporu\, Toulouse FC:\nhttps://womenfootballscouting.com/
+ ?lig=DAN1&bolum=rakip&takim=Toulouse%20FC&karsi=RC%20Lens&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Toulouse%
+ 20FC&karsi=RC%20Lens&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Toulouse FC - RC Lens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-8038-rc-lens-us-saint-malo@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:RC Lens - US Saint-Malo · Première Ligue
+DESCRIPTION:Rakip raporu\, US Saint-Malo:\nhttps://womenfootballscouting.co
+ m/?lig=DAN1&bolum=rakip&takim=US%20Saint-Malo&karsi=RC%20Lens&dil=TR&ref=t
+ akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=US%20Sain
+ t-Malo&karsi=RC%20Lens&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Lens - US Saint-Malo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-8038-ol-lyonnes-rc-lens@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:OL Lyonnes - RC Lens · Première Ligue
+DESCRIPTION:Rakip raporu\, OL Lyonnes:\nhttps://womenfootballscouting.com/?
+ lig=DAN1&bolum=rakip&takim=OL%20Lyonnes&karsi=RC%20Lens&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=OL%20Lyon
+ nes&karsi=RC%20Lens&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:OL Lyonnes - RC Lens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-8038-montpellier-fc-rc-lens@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Montpellier FC - RC Lens · Première Ligue
+DESCRIPTION:Rakip raporu\, Montpellier FC:\nhttps://womenfootballscouting.c
+ om/?lig=DAN1&bolum=rakip&takim=Montpellier%20FC&karsi=RC%20Lens&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Montpelli
+ er%20FC&karsi=RC%20Lens&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Montpellier FC - RC Lens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-8038-rc-lens-olympique-de-marseille@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:RC Lens - Olympique de Marseille · Première Ligue
+DESCRIPTION:Rakip raporu\, Olympique de Marseille:\nhttps://womenfootballsc
+ outing.com/?lig=DAN1&bolum=rakip&takim=Olympique%20de%20Marseille&karsi=RC
+ %20Lens&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Olympique
+ %20de%20Marseille&karsi=RC%20Lens&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Lens - Olympique de Marseille
+END:VALARM
+END:VEVENT
+END:VCALENDAR

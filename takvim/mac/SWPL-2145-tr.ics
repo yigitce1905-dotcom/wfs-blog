@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aberdeen LFC maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2145-aberdeen-lfc-glasgow-rangers-lfc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Aberdeen LFC - Glasgow Rangers LFC · SWPL 1
+DESCRIPTION:Rakip raporu\, Glasgow Rangers LFC:\nhttps://womenfootballscout
+ ing.com/?lig=SWPL&bolum=rakip&takim=Glasgow%20Rangers%20LFC&karsi=Aberdeen
+ %20LFC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Glasgow%2
+ 0Rangers%20LFC&karsi=Aberdeen%20LFC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aberdeen LFC - Glasgow Rangers LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2145-glasgow-city-lfc-aberdeen-lfc@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Glasgow City LFC - Aberdeen LFC · SWPL 1
+DESCRIPTION:Rakip raporu\, Glasgow City LFC:\nhttps://womenfootballscouting
+ .com/?lig=SWPL&bolum=rakip&takim=Glasgow%20City%20LFC&karsi=Aberdeen%20LFC
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Glasgow%2
+ 0City%20LFC&karsi=Aberdeen%20LFC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Glasgow City LFC - Aberdeen LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2145-partick-thistle-wfc-aberdeen-lfc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Partick Thistle WFC - Aberdeen LFC · SWPL 1
+DESCRIPTION:Rakip raporu\, Partick Thistle WFC:\nhttps://womenfootballscout
+ ing.com/?lig=SWPL&bolum=rakip&takim=Partick%20Thistle%20WFC&karsi=Aberdeen
+ %20LFC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Partick%2
+ 0Thistle%20WFC&karsi=Aberdeen%20LFC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Partick Thistle WFC - Aberdeen LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2145-aberdeen-lfc-heart-of-midlothian-ladies@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Aberdeen LFC - Heart of Midlothian Ladies · SWPL 1
+DESCRIPTION:Rakip raporu\, Heart of Midlothian Ladies:\nhttps://womenfootba
+ llscouting.com/?lig=SWPL&bolum=rakip&takim=Heart%20of%20Midlothian%20Ladie
+ s&karsi=Aberdeen%20LFC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, r
+ apor son verilerle gelir. Maç günü değişebilir.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Heart%20o
+ f%20Midlothian%20Ladies&karsi=Aberdeen%20LFC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aberdeen LFC - Heart of Midlothian Ladies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

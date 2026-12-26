@@ -1,0 +1,303 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Santos Laguna matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-club-puebla-santos-laguna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Club Puebla - Santos Laguna · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Puebla:\nhttps://womenfootballscouting.c
+ om/?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Santos%20Laguna&dil=EN&
+ ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Pu
+ ebla&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Puebla - Santos Laguna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-santos-laguna-atlas-guadalajara@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Santos Laguna - Atlas Guadalajara · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Atlas Guadalajara:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Santos%20La
+ guna&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20G
+ uadalajara&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Santos Laguna - Atlas Guadalajara
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-santos-laguna-club-deportivo-guadalajara@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Santos Laguna - Club Deportivo Guadalajara · Liga MX Femenil (Clau
+ sura)
+DESCRIPTION:Opponent report\, Club Deportivo Guadalajara:\nhttps://womenfoo
+ tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalaja
+ ra&karsi=Santos%20Laguna&dil=EN&ref=takvim\n\nOpen the link before the mat
+ ch and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Guadalajara&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Santos Laguna - Club Deportivo Guadalajara
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-atlante-fc-santos-laguna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Atlante FC - Santos Laguna · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Atlante FC:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Santos%20Laguna&dil=EN&re
+ f=takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlante%2
+ 0FC&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlante FC - Santos Laguna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-santos-laguna-tigres-de-la-uanl@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Santos Laguna - Tigres de la UANL · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Tigres de la UANL:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Santos%
+ 20Laguna&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20
+ de%20la%20UANL&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Santos Laguna - Tigres de la UANL
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-rayados-de-monterrey-santos-laguna@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Rayados de Monterrey - Santos Laguna · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Rayados de Monterrey:\nhttps://womenfootballs
+ couting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=San
+ tos%20Laguna&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Rayados%2
+ 0de%20Monterrey&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rayados de Monterrey - Santos Laguna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-santos-laguna-fc-juarez@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Santos Laguna - FC Juárez · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, FC Juárez:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Santos%20Laguna&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C
+ 3%A1rez&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Santos Laguna - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-club-leon-santos-laguna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Club Leon - Santos Laguna · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Leon:\nhttps://womenfootballscouting.com
+ /?lig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Santos%20Laguna&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
+ on&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Leon - Santos Laguna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-santos-laguna-club-atletico-de-san-luis@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Santos Laguna - Club Atlético de San Luis · Liga MX Femenil (Clau
+ sura)
+DESCRIPTION:Opponent report\, Club Atlético de San Luis:\nhttps://womenfoo
+ tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20
+ San%20Luis&karsi=Santos%20Laguna&dil=EN&ref=takvim\n\nOpen the link befor
+ e the match and you get the latest data. The match day may change.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20San%20Luis&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Santos Laguna - Club Atlético de San Luis
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-pumas-unam-santos-laguna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Pumas UNAM - Santos Laguna · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Pumas UNAM:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Santos%20Laguna&dil=EN&re
+ f=takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Pumas%20U
+ NAM&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Pumas UNAM - Santos Laguna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-santos-laguna-club-deportivo-toluca@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Santos Laguna - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Deportivo Toluca:\nhttps://womenfootball
+ scouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=S
+ antos%20Laguna&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Toluca&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Santos Laguna - Club Deportivo Toluca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-club-america-santos-laguna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Club América - Santos Laguna · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club América:\nhttps://womenfootballscouting
+ .com/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Santos%20Laguna
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Am
+ %C3%A9rica&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club América - Santos Laguna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-santos-laguna-gallos-blancos-de-queretaro@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Santos Laguna - Gallos Blancos de Querétaro · Liga MX Femenil (Cl
+ ausura)
+DESCRIPTION:Opponent report\, Gallos Blancos de Querétaro:\nhttps://womenf
+ ootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Qu
+ er%C3%A9taro&karsi=Santos%20Laguna&dil=EN&ref=takvim\n\nOpen the link befo
+ re the match and you get the latest data. The match day may change.\nWomen
+ 's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20
+ Blancos%20de%20Quer%C3%A9taro&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Santos Laguna - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-1454-cruz-azul-santos-laguna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Cruz Azul - Santos Laguna · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Cruz Azul:\nhttps://womenfootballscouting.com
+ /?lig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Santos%20Laguna&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Cruz%20Az
+ ul&karsi=Santos%20Laguna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cruz Azul - Santos Laguna
+END:VALARM
+END:VEVENT
+END:VCALENDAR

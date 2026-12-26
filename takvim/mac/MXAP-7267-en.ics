@@ -1,0 +1,301 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Club Necaxa matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-club-necaxa-tigres-de-la-uanl@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Club Necaxa - Tigres de la UANL · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Tigres de la UANL:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Club%20
+ Necaxa&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20
+ de%20la%20UANL&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Necaxa - Tigres de la UANL
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-cruz-azul-club-necaxa@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Cruz Azul - Club Necaxa · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Cruz Azul:\nhttps://womenfootballscouting.com
+ /?lig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Club%20Necaxa&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Cruz%20Az
+ ul&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cruz Azul - Club Necaxa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-club-necaxa-xolos-tijuana@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Club Necaxa - Xolos Tijuana · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Xolos Tijuana:\nhttps://womenfootballscouting
+ .com/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Club%20Necaxa&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Xolos%20T
+ ijuana&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Necaxa - Xolos Tijuana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-club-necaxa-club-deportivo-guadalajara@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Club Necaxa - Club Deportivo Guadalajara · Liga MX Femenil (Clausu
+ ra)
+DESCRIPTION:Opponent report\, Club Deportivo Guadalajara:\nhttps://womenfoo
+ tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalaja
+ ra&karsi=Club%20Necaxa&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Guadalajara&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Necaxa - Club Deportivo Guadalajara
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-club-atletico-de-san-luis-club-necaxa@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Club Atlético de San Luis - Club Necaxa · Liga MX Femenil (Clausu
+ ra)
+DESCRIPTION:Opponent report\, Club Atlético de San Luis:\nhttps://womenfoo
+ tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20
+ San%20Luis&karsi=Club%20Necaxa&dil=EN&ref=takvim\n\nOpen the link before t
+ he match and you get the latest data. The match day may change.\nWomen's F
+ ootball Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20San%20Luis&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Atlético de San Luis - Club Necaxa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-club-america-club-necaxa@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Club América - Club Necaxa · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club América:\nhttps://womenfootballscouting
+ .com/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Club%20Necaxa&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Am
+ %C3%A9rica&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club América - Club Necaxa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-club-necaxa-cf-pachuca@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Club Necaxa - CF Pachuca · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, CF Pachuca:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=Club%20Necaxa&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=CF%20Pach
+ uca&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Necaxa - CF Pachuca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-club-necaxa-club-puebla@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Club Necaxa - Club Puebla · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Puebla:\nhttps://womenfootballscouting.c
+ om/?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Club%20Necaxa&dil=EN&re
+ f=takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Pu
+ ebla&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Necaxa - Club Puebla
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-club-deportivo-toluca-club-necaxa@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Club Deportivo Toluca - Club Necaxa · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Deportivo Toluca:\nhttps://womenfootball
+ scouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=C
+ lub%20Necaxa&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Toluca&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Toluca - Club Necaxa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-club-necaxa-atlante-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Club Necaxa - Atlante FC · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Atlante FC:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Club%20Necaxa&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlante%2
+ 0FC&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Necaxa - Atlante FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-pumas-unam-club-necaxa@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Pumas UNAM - Club Necaxa · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Pumas UNAM:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Club%20Necaxa&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Pumas%20U
+ NAM&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Pumas UNAM - Club Necaxa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-club-necaxa-club-leon@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Club Necaxa - Club Leon · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Club Leon:\nhttps://womenfootballscouting.com
+ /?lig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Club%20Necaxa&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
+ on&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Necaxa - Club Leon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-atlas-guadalajara-club-necaxa@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Atlas Guadalajara - Club Necaxa · Liga MX Femenil (Clausura)
+DESCRIPTION:Opponent report\, Atlas Guadalajara:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Club%20Neca
+ xa&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20G
+ uadalajara&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlas Guadalajara - Club Necaxa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7267-gallos-blancos-de-queretaro-club-necaxa@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Gallos Blancos de Querétaro - Club Necaxa · Liga MX Femenil (Clau
+ sura)
+DESCRIPTION:Opponent report\, Gallos Blancos de Querétaro:\nhttps://womenf
+ ootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Qu
+ er%C3%A9taro&karsi=Club%20Necaxa&dil=EN&ref=takvim\n\nOpen the link befor
+ e the match and you get the latest data. The match day may change.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20
+ Blancos%20de%20Quer%C3%A9taro&karsi=Club%20Necaxa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Gallos Blancos de Querétaro - Club Necaxa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

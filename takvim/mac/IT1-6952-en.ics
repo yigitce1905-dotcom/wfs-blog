@@ -1,0 +1,269 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Roma matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-ternana-women-as-roma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Ternana Women - AS Roma · Serie A Women
+DESCRIPTION:Opponent report\, Ternana Women:\nhttps://womenfootballscouting
+ .com/?lig=IT1&bolum=rakip&takim=Ternana%20Women&karsi=AS%20Roma&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Ternana%20
+ Women&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ternana Women - AS Roma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-as-roma-acf-fiorentina@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:AS Roma - ACF Fiorentina · Serie A Women
+DESCRIPTION:Opponent report\, ACF Fiorentina:\nhttps://womenfootballscoutin
+ g.com/?lig=IT1&bolum=rakip&takim=ACF%20Fiorentina&karsi=AS%20Roma&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=ACF%20Fior
+ entina&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Roma - ACF Fiorentina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-as-roma-us-sassuolo-calcio@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:AS Roma - US Sassuolo Calcio · Serie A Women
+DESCRIPTION:Opponent report\, US Sassuolo Calcio:\nhttps://womenfootballsco
+ uting.com/?lig=IT1&bolum=rakip&takim=US%20Sassuolo%20Calcio&karsi=AS%20Rom
+ a&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=US%20Sassu
+ olo%20Calcio&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Roma - US Sassuolo Calcio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-lazio-women-as-roma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Lazio Women - AS Roma · Serie A Women
+DESCRIPTION:Opponent report\, Lazio Women:\nhttps://womenfootballscouting.c
+ om/?lig=IT1&bolum=rakip&takim=Lazio%20Women&karsi=AS%20Roma&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The exa
+ ct day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Lazio%20Wo
+ men&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Lazio Women - AS Roma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-ac-milan-as-roma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:AC Milan - AS Roma · Serie A Women
+DESCRIPTION:Opponent report\, AC Milan:\nhttps://womenfootballscouting.com/
+ ?lig=IT1&bolum=rakip&takim=AC%20Milan&karsi=AS%20Roma&dil=EN&ref=takvim\n
+ \nOpen the link before the match and you get the latest data. The exact da
+ y is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AC%20Milan
+ &karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AC Milan - AS Roma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-as-roma-juventus-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:AS Roma - Juventus FC · Serie A Women
+DESCRIPTION:Opponent report\, Juventus FC:\nhttps://womenfootballscouting.c
+ om/?lig=IT1&bolum=rakip&takim=Juventus%20FC&karsi=AS%20Roma&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The exa
+ ct day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Juventus%2
+ 0FC&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Roma - Juventus FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-napoli-women-as-roma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Napoli Women - AS Roma · Serie A Women
+DESCRIPTION:Opponent report\, Napoli Women:\nhttps://womenfootballscouting.
+ com/?lig=IT1&bolum=rakip&takim=Napoli%20Women&karsi=AS%20Roma&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The e
+ xact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Napoli%20W
+ omen&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Napoli Women - AS Roma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-as-roma-como-1907@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:AS Roma - Como 1907 · Serie A Women
+DESCRIPTION:Opponent report\, Como 1907:\nhttps://womenfootballscouting.com
+ /?lig=IT1&bolum=rakip&takim=Como%201907&karsi=AS%20Roma&dil=EN&ref=takvim
+ \n\nOpen the link before the match and you get the latest data. The exac
+ t day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Como%20190
+ 7&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Roma - Como 1907
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-parma-as-roma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Parma - AS Roma · Serie A Women
+DESCRIPTION:Opponent report\, Parma:\nhttps://womenfootballscouting.com/?li
+ g=IT1&bolum=rakip&takim=Parma&karsi=AS%20Roma&dil=EN&ref=takvim\n\nOpen th
+ e link before the match and you get the latest data. The exact day is no
+ t fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Parma&kars
+ i=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Parma - AS Roma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-as-roma-fc-como-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:AS Roma - FC Como Women · Serie A Women
+DESCRIPTION:Opponent report\, FC Como Women:\nhttps://womenfootballscouting
+ .com/?lig=IT1&bolum=rakip&takim=FC%20Como%20Women&karsi=AS%20Roma&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=FC%20Como%
+ 20Women&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Roma - FC Como Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-inter-milano-as-roma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:Inter Milano - AS Roma · Serie A Women
+DESCRIPTION:Opponent report\, Inter Milano:\nhttps://womenfootballscouting.
+ com/?lig=IT1&bolum=rakip&takim=Inter%20Milano&karsi=AS%20Roma&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The e
+ xact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Inter%20Mi
+ lano&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Inter Milano - AS Roma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-as-roma-ternana-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:AS Roma - Ternana Women · Serie A Women
+DESCRIPTION:Opponent report\, Ternana Women:\nhttps://womenfootballscouting
+ .com/?lig=IT1&bolum=rakip&takim=Ternana%20Women&karsi=AS%20Roma&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Ternana%20
+ Women&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Roma - Ternana Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-6952-acf-fiorentina-as-roma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:ACF Fiorentina - AS Roma · Serie A Women
+DESCRIPTION:Opponent report\, ACF Fiorentina:\nhttps://womenfootballscoutin
+ g.com/?lig=IT1&bolum=rakip&takim=ACF%20Fiorentina&karsi=AS%20Roma&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=ACF%20Fior
+ entina&karsi=AS%20Roma&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ACF Fiorentina - AS Roma
+END:VALARM
+END:VEVENT
+END:VCALENDAR

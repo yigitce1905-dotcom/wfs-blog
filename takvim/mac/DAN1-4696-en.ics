@@ -1,0 +1,220 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olympique de Marseille matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4696-le-havre-ac-olympique-de-marseille@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Le Havre AC - Olympique de Marseille · Première Ligue
+DESCRIPTION:Opponent report\, Le Havre AC:\nhttps://womenfootballscouting.c
+ om/?lig=DAN1&bolum=rakip&takim=Le%20Havre%20AC&karsi=Olympique%20de%20Mars
+ eille&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Le%20Havr
+ e%20AC&karsi=Olympique%20de%20Marseille&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Le Havre AC - Olympique de Marseille
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4696-olympique-de-marseille-rc-strasbourg@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Olympique de Marseille - RC Strasbourg · Première Ligue
+DESCRIPTION:Opponent report\, RC Strasbourg:\nhttps://womenfootballscouting
+ .com/?lig=DAN1&bolum=rakip&takim=RC%20Strasbourg&karsi=Olympique%20de%20Ma
+ rseille&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Stra
+ sbourg&karsi=Olympique%20de%20Marseille&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Olympique de Marseille - RC Strasbourg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4696-olympique-de-marseille-ol-lyonnes@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Olympique de Marseille - OL Lyonnes · Première Ligue
+DESCRIPTION:Opponent report\, OL Lyonnes:\nhttps://womenfootballscouting.co
+ m/?lig=DAN1&bolum=rakip&takim=OL%20Lyonnes&karsi=Olympique%20de%20Marseill
+ e&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=OL%20Lyon
+ nes&karsi=Olympique%20de%20Marseille&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Olympique de Marseille - OL Lyonnes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4696-fc-nantes-olympique-de-marseille@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FC Nantes - Olympique de Marseille · Première Ligue
+DESCRIPTION:Opponent report\, FC Nantes:\nhttps://womenfootballscouting.com
+ /?lig=DAN1&bolum=rakip&takim=FC%20Nantes&karsi=Olympique%20de%20Marseille&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=FC%20Nant
+ es&karsi=Olympique%20de%20Marseille&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Nantes - Olympique de Marseille
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4696-paris-saint-germain-olympique-de-marseille@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Paris Saint-Germain - Olympique de Marseille · Première Ligue
+DESCRIPTION:Opponent report\, Paris Saint-Germain:\nhttps://womenfootballsc
+ outing.com/?lig=DAN1&bolum=rakip&takim=Paris%20Saint-Germain&karsi=Olympiq
+ ue%20de%20Marseille&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20S
+ aint-Germain&karsi=Olympique%20de%20Marseille&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Paris Saint-Germain - Olympique de Marseille
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4696-olympique-de-marseille-us-saint-malo@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Olympique de Marseille - US Saint-Malo · Première Ligue
+DESCRIPTION:Opponent report\, US Saint-Malo:\nhttps://womenfootballscouting
+ .com/?lig=DAN1&bolum=rakip&takim=US%20Saint-Malo&karsi=Olympique%20de%20Ma
+ rseille&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=US%20Sain
+ t-Malo&karsi=Olympique%20de%20Marseille&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Olympique de Marseille - US Saint-Malo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4696-olympique-de-marseille-toulouse-fc@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Olympique de Marseille - Toulouse FC · Première Ligue
+DESCRIPTION:Opponent report\, Toulouse FC:\nhttps://womenfootballscouting.c
+ om/?lig=DAN1&bolum=rakip&takim=Toulouse%20FC&karsi=Olympique%20de%20Marsei
+ lle&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Toulouse%
+ 20FC&karsi=Olympique%20de%20Marseille&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Olympique de Marseille - Toulouse FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4696-fc-fleury-91-olympique-de-marseille@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:FC Fleury 91 - Olympique de Marseille · Première Ligue
+DESCRIPTION:Opponent report\, FC Fleury 91:\nhttps://womenfootballscouting.
+ com/?lig=DAN1&bolum=rakip&takim=FC%20Fleury%2091&karsi=Olympique%20de%20Ma
+ rseille&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=FC%20Fleu
+ ry%2091&karsi=Olympique%20de%20Marseille&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Fleury 91 - Olympique de Marseille
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4696-olympique-de-marseille-paris-fc@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Olympique de Marseille - Paris FC · Première Ligue
+DESCRIPTION:Opponent report\, Paris FC:\nhttps://womenfootballscouting.com/
+ ?lig=DAN1&bolum=rakip&takim=Paris%20FC&karsi=Olympique%20de%20Marseille&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20F
+ C&karsi=Olympique%20de%20Marseille&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Olympique de Marseille - Paris FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-4696-rc-lens-olympique-de-marseille@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:RC Lens - Olympique de Marseille · Première Ligue
+DESCRIPTION:Opponent report\, RC Lens:\nhttps://womenfootballscouting.com/?
+ lig=DAN1&bolum=rakip&takim=RC%20Lens&karsi=Olympique%20de%20Marseille&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Lens
+ &karsi=Olympique%20de%20Marseille&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Lens - Olympique de Marseille
+END:VALARM
+END:VEVENT
+END:VCALENDAR

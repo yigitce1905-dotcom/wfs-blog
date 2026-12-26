@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Como Women matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-fc-como-women-us-sassuolo-calcio@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:FC Como Women - US Sassuolo Calcio · Serie A Women
+DESCRIPTION:Opponent report\, US Sassuolo Calcio:\nhttps://womenfootballsco
+ uting.com/?lig=IT1&bolum=rakip&takim=US%20Sassuolo%20Calcio&karsi=FC%20Com
+ o%20Women&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=US%20Sassu
+ olo%20Calcio&karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Como Women - US Sassuolo Calcio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-napoli-women-fc-como-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Napoli Women - FC Como Women · Serie A Women
+DESCRIPTION:Opponent report\, Napoli Women:\nhttps://womenfootballscouting.
+ com/?lig=IT1&bolum=rakip&takim=Napoli%20Women&karsi=FC%20Como%20Women&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Napoli%20W
+ omen&karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Napoli Women - FC Como Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-fc-como-women-ternana-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:FC Como Women - Ternana Women · Serie A Women
+DESCRIPTION:Opponent report\, Ternana Women:\nhttps://womenfootballscouting
+ .com/?lig=IT1&bolum=rakip&takim=Ternana%20Women&karsi=FC%20Como%20Women&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Ternana%20
+ Women&karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Como Women - Ternana Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-inter-milano-fc-como-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Inter Milano - FC Como Women · Serie A Women
+DESCRIPTION:Opponent report\, Inter Milano:\nhttps://womenfootballscouting.
+ com/?lig=IT1&bolum=rakip&takim=Inter%20Milano&karsi=FC%20Como%20Women&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Inter%20Mi
+ lano&karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Inter Milano - FC Como Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-acf-fiorentina-fc-como-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:ACF Fiorentina - FC Como Women · Serie A Women
+DESCRIPTION:Opponent report\, ACF Fiorentina:\nhttps://womenfootballscoutin
+ g.com/?lig=IT1&bolum=rakip&takim=ACF%20Fiorentina&karsi=FC%20Como%20Women&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=ACF%20Fior
+ entina&karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ACF Fiorentina - FC Como Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-fc-como-women-lazio-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:FC Como Women - Lazio Women · Serie A Women
+DESCRIPTION:Opponent report\, Lazio Women:\nhttps://womenfootballscouting.c
+ om/?lig=IT1&bolum=rakip&takim=Lazio%20Women&karsi=FC%20Como%20Women&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Lazio%20Wo
+ men&karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Como Women - Lazio Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-ac-milan-fc-como-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:AC Milan - FC Como Women · Serie A Women
+DESCRIPTION:Opponent report\, AC Milan:\nhttps://womenfootballscouting.com/
+ ?lig=IT1&bolum=rakip&takim=AC%20Milan&karsi=FC%20Como%20Women&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The e
+ xact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AC%20Milan
+ &karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AC Milan - FC Como Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-fc-como-women-parma@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:FC Como Women - Parma · Serie A Women
+DESCRIPTION:Opponent report\, Parma:\nhttps://womenfootballscouting.com/?li
+ g=IT1&bolum=rakip&takim=Parma&karsi=FC%20Como%20Women&dil=EN&ref=takvim\n
+ \nOpen the link before the match and you get the latest data. The exact da
+ y is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Parma&kars
+ i=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Como Women - Parma
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-fc-como-women-como-1907@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:FC Como Women - Como 1907 · Serie A Women
+DESCRIPTION:Opponent report\, Como 1907:\nhttps://womenfootballscouting.com
+ /?lig=IT1&bolum=rakip&takim=Como%201907&karsi=FC%20Como%20Women&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Como%20190
+ 7&karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Como Women - Como 1907
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-as-roma-fc-como-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:AS Roma - FC Como Women · Serie A Women
+DESCRIPTION:Opponent report\, AS Roma:\nhttps://womenfootballscouting.com/?
+ lig=IT1&bolum=rakip&takim=AS%20Roma&karsi=FC%20Como%20Women&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The exa
+ ct day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AS%20Roma&
+ karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Roma - FC Como Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-fc-como-women-juventus-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:FC Como Women - Juventus FC · Serie A Women
+DESCRIPTION:Opponent report\, Juventus FC:\nhttps://womenfootballscouting.c
+ om/?lig=IT1&bolum=rakip&takim=Juventus%20FC&karsi=FC%20Como%20Women&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Juventus%2
+ 0FC&karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Como Women - Juventus FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-us-sassuolo-calcio-fc-como-women@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:US Sassuolo Calcio - FC Como Women · Serie A Women
+DESCRIPTION:Opponent report\, US Sassuolo Calcio:\nhttps://womenfootballsco
+ uting.com/?lig=IT1&bolum=rakip&takim=US%20Sassuolo%20Calcio&karsi=FC%20Com
+ o%20Women&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The exact day is not fixed yet.\nWomen's Football Scout
+ ing
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=US%20Sassu
+ olo%20Calcio&karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:US Sassuolo Calcio - FC Como Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-it1-8968-fc-como-women-napoli-women@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:FC Como Women - Napoli Women · Serie A Women
+DESCRIPTION:Opponent report\, Napoli Women:\nhttps://womenfootballscouting.
+ com/?lig=IT1&bolum=rakip&takim=Napoli%20Women&karsi=FC%20Como%20Women&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The exact day is not fixed yet.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Napoli%20W
+ omen&karsi=FC%20Como%20Women&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Como Women - Napoli Women
+END:VALARM
+END:VEVENT
+END:VCALENDAR

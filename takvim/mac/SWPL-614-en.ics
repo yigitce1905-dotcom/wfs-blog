@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hibernian LFC matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-swpl-614-motherwell-lfc-hibernian-lfc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Motherwell LFC - Hibernian LFC · SWPL 1
+DESCRIPTION:Opponent report\, Motherwell LFC:\nhttps://womenfootballscoutin
+ g.com/?lig=SWPL&bolum=rakip&takim=Motherwell%20LFC&karsi=Hibernian%20LFC&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Motherwel
+ l%20LFC&karsi=Hibernian%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Motherwell LFC - Hibernian LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-614-hibernian-lfc-partick-thistle-wfc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Hibernian LFC - Partick Thistle WFC · SWPL 1
+DESCRIPTION:Opponent report\, Partick Thistle WFC:\nhttps://womenfootballsc
+ outing.com/?lig=SWPL&bolum=rakip&takim=Partick%20Thistle%20WFC&karsi=Hiber
+ nian%20LFC&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Partick%2
+ 0Thistle%20WFC&karsi=Hibernian%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hibernian LFC - Partick Thistle WFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-614-hibernian-lfc-spartans-lfc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Hibernian LFC - Spartans LFC · SWPL 1
+DESCRIPTION:Opponent report\, Spartans LFC:\nhttps://womenfootballscouting.
+ com/?lig=SWPL&bolum=rakip&takim=Spartans%20LFC&karsi=Hibernian%20LFC&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Spartans%
+ 20LFC&karsi=Hibernian%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hibernian LFC - Spartans LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-614-glasgow-city-lfc-hibernian-lfc@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Glasgow City LFC - Hibernian LFC · SWPL 1
+DESCRIPTION:Opponent report\, Glasgow City LFC:\nhttps://womenfootballscout
+ ing.com/?lig=SWPL&bolum=rakip&takim=Glasgow%20City%20LFC&karsi=Hibernian%2
+ 0LFC&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Glasgow%2
+ 0City%20LFC&karsi=Hibernian%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Glasgow City LFC - Hibernian LFC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

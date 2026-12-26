@@ -1,0 +1,212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Fleury 91 matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6327-fc-fleury-91-us-saint-malo@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:FC Fleury 91 - US Saint-Malo · Première Ligue
+DESCRIPTION:Opponent report\, US Saint-Malo:\nhttps://womenfootballscouting
+ .com/?lig=DAN1&bolum=rakip&takim=US%20Saint-Malo&karsi=FC%20Fleury%2091&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=US%20Sain
+ t-Malo&karsi=FC%20Fleury%2091&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Fleury 91 - US Saint-Malo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6327-fc-fleury-91-rc-lens@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:FC Fleury 91 - RC Lens · Première Ligue
+DESCRIPTION:Opponent report\, RC Lens:\nhttps://womenfootballscouting.com/?
+ lig=DAN1&bolum=rakip&takim=RC%20Lens&karsi=FC%20Fleury%2091&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The mat
+ ch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Lens
+ &karsi=FC%20Fleury%2091&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Fleury 91 - RC Lens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6327-toulouse-fc-fc-fleury-91@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Toulouse FC - FC Fleury 91 · Première Ligue
+DESCRIPTION:Opponent report\, Toulouse FC:\nhttps://womenfootballscouting.c
+ om/?lig=DAN1&bolum=rakip&takim=Toulouse%20FC&karsi=FC%20Fleury%2091&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Toulouse%
+ 20FC&karsi=FC%20Fleury%2091&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Toulouse FC - FC Fleury 91
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6327-fc-fleury-91-montpellier-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FC Fleury 91 - Montpellier FC · Première Ligue
+DESCRIPTION:Opponent report\, Montpellier FC:\nhttps://womenfootballscoutin
+ g.com/?lig=DAN1&bolum=rakip&takim=Montpellier%20FC&karsi=FC%20Fleury%2091&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Montpelli
+ er%20FC&karsi=FC%20Fleury%2091&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Fleury 91 - Montpellier FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6327-fc-fleury-91-paris-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:FC Fleury 91 - Paris FC · Première Ligue
+DESCRIPTION:Opponent report\, Paris FC:\nhttps://womenfootballscouting.com/
+ ?lig=DAN1&bolum=rakip&takim=Paris%20FC&karsi=FC%20Fleury%2091&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20F
+ C&karsi=FC%20Fleury%2091&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Fleury 91 - Paris FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6327-paris-saint-germain-fc-fleury-91@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Paris Saint-Germain - FC Fleury 91 · Première Ligue
+DESCRIPTION:Opponent report\, Paris Saint-Germain:\nhttps://womenfootballsc
+ outing.com/?lig=DAN1&bolum=rakip&takim=Paris%20Saint-Germain&karsi=FC%20Fl
+ eury%2091&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Paris%20S
+ aint-Germain&karsi=FC%20Fleury%2091&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Paris Saint-Germain - FC Fleury 91
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6327-le-havre-ac-fc-fleury-91@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Le Havre AC - FC Fleury 91 · Première Ligue
+DESCRIPTION:Opponent report\, Le Havre AC:\nhttps://womenfootballscouting.c
+ om/?lig=DAN1&bolum=rakip&takim=Le%20Havre%20AC&karsi=FC%20Fleury%2091&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Le%20Havr
+ e%20AC&karsi=FC%20Fleury%2091&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Le Havre AC - FC Fleury 91
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6327-fc-fleury-91-olympique-de-marseille@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:FC Fleury 91 - Olympique de Marseille · Première Ligue
+DESCRIPTION:Opponent report\, Olympique de Marseille:\nhttps://womenfootbal
+ lscouting.com/?lig=DAN1&bolum=rakip&takim=Olympique%20de%20Marseille&karsi
+ =FC%20Fleury%2091&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=Olympique
+ %20de%20Marseille&karsi=FC%20Fleury%2091&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Fleury 91 - Olympique de Marseille
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6327-rc-strasbourg-fc-fleury-91@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:RC Strasbourg - FC Fleury 91 · Première Ligue
+DESCRIPTION:Opponent report\, RC Strasbourg:\nhttps://womenfootballscouting
+ .com/?lig=DAN1&bolum=rakip&takim=RC%20Strasbourg&karsi=FC%20Fleury%2091&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=RC%20Stra
+ sbourg&karsi=FC%20Fleury%2091&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Strasbourg - FC Fleury 91
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-dan1-6327-fc-fleury-91-fc-nantes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:FC Fleury 91 - FC Nantes · Première Ligue
+DESCRIPTION:Opponent report\, FC Nantes:\nhttps://womenfootballscouting.com
+ /?lig=DAN1&bolum=rakip&takim=FC%20Nantes&karsi=FC%20Fleury%2091&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=DAN1&bolum=rakip&takim=FC%20Nant
+ es&karsi=FC%20Fleury%2091&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Fleury 91 - FC Nantes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

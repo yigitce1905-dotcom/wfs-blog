@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Glasgow City LFC matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-swpl-154-celtic-ladies-glasgow-city-lfc@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Celtic Ladies - Glasgow City LFC · SWPL 1
+DESCRIPTION:Opponent report\, Celtic Ladies:\nhttps://womenfootballscouting
+ .com/?lig=SWPL&bolum=rakip&takim=Celtic%20Ladies&karsi=Glasgow%20City%20LF
+ C&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Celtic%20
+ Ladies&karsi=Glasgow%20City%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Celtic Ladies - Glasgow City LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-154-glasgow-city-lfc-aberdeen-lfc@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Glasgow City LFC - Aberdeen LFC · SWPL 1
+DESCRIPTION:Opponent report\, Aberdeen LFC:\nhttps://womenfootballscouting.
+ com/?lig=SWPL&bolum=rakip&takim=Aberdeen%20LFC&karsi=Glasgow%20City%20LFC&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Aberdeen%
+ 20LFC&karsi=Glasgow%20City%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Glasgow City LFC - Aberdeen LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-154-motherwell-lfc-glasgow-city-lfc@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Motherwell LFC - Glasgow City LFC · SWPL 1
+DESCRIPTION:Opponent report\, Motherwell LFC:\nhttps://womenfootballscoutin
+ g.com/?lig=SWPL&bolum=rakip&takim=Motherwell%20LFC&karsi=Glasgow%20City%20
+ LFC&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Motherwel
+ l%20LFC&karsi=Glasgow%20City%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Motherwell LFC - Glasgow City LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-154-glasgow-rangers-lfc-glasgow-city-lfc@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Glasgow Rangers LFC - Glasgow City LFC · SWPL 1
+DESCRIPTION:Opponent report\, Glasgow Rangers LFC:\nhttps://womenfootballsc
+ outing.com/?lig=SWPL&bolum=rakip&takim=Glasgow%20Rangers%20LFC&karsi=Glasg
+ ow%20City%20LFC&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Glasgow%2
+ 0Rangers%20LFC&karsi=Glasgow%20City%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Glasgow Rangers LFC - Glasgow City LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-154-glasgow-city-lfc-hibernian-lfc@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Glasgow City LFC - Hibernian LFC · SWPL 1
+DESCRIPTION:Opponent report\, Hibernian LFC:\nhttps://womenfootballscouting
+ .com/?lig=SWPL&bolum=rakip&takim=Hibernian%20LFC&karsi=Glasgow%20City%20LF
+ C&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Hibernian
+ %20LFC&karsi=Glasgow%20City%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Glasgow City LFC - Hibernian LFC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

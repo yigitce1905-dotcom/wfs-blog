@@ -1,0 +1,326 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gallos Blancos de Querétaro maçları ve rakip raporları (WF
+ S)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-cf-pachuca-gallos-blancos-de-queretaro@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:CF Pachuca - Gallos Blancos de Querétaro · Liga MX Femenil (Claus
+ ura)
+DESCRIPTION:Rakip raporu\, CF Pachuca:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=Gallos%20Blancos%20de%20Quer
+ %C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=CF%20Pach
+ uca&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CF Pachuca - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-gallos-blancos-de-queretaro-club-america@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Gallos Blancos de Querétaro - Club América · Liga MX Femenil (Cl
+ ausura)
+DESCRIPTION:Rakip raporu\, Club América:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Gallos%20Blancos%2
+ 0de%20Quer%C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rap
+ or son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scout
+ ing
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Am
+ %C3%A9rica&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Gallos Blancos de Querétaro - Club América
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-gallos-blancos-de-queretaro-fc-juarez@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Gallos Blancos de Querétaro - FC Juárez · Liga MX Femenil (Claus
+ ura)
+DESCRIPTION:Rakip raporu\, FC Juárez:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Gallos%20Blancos%20de%20
+ Quer%C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C
+ 3%A1rez&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Gallos Blancos de Querétaro - FC Juárez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-rayados-de-monterrey-gallos-blancos-de-queretaro@wome
+ nfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Rayados de Monterrey - Gallos Blancos de Querétaro · Liga MX Feme
+ nil (Clausura)
+DESCRIPTION:Rakip raporu\, Rayados de Monterrey:\nhttps://womenfootballscou
+ ting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=Gallos
+ %20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önc
+ e açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Rayados%2
+ 0de%20Monterrey&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=ta
+ kvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rayados de Monterrey - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-cruz-azul-gallos-blancos-de-queretaro@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Cruz Azul - Gallos Blancos de Querétaro · Liga MX Femenil (Clausu
+ ra)
+DESCRIPTION:Rakip raporu\, Cruz Azul:\nhttps://womenfootballscouting.com/?l
+ ig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Gallos%20Blancos%20de%20Quer%C
+ 3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Cruz%20Az
+ ul&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cruz Azul - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-gallos-blancos-de-queretaro-club-leon@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Gallos Blancos de Querétaro - Club Leon · Liga MX Femenil (Clausu
+ ra)
+DESCRIPTION:Rakip raporu\, Club Leon:\nhttps://womenfootballscouting.com/?l
+ ig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Gallos%20Blancos%20de%20Quer%C
+ 3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
+ on&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Gallos Blancos de Querétaro - Club Leon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-gallos-blancos-de-queretaro-atlante-fc@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Gallos Blancos de Querétaro - Atlante FC · Liga MX Femenil (Claus
+ ura)
+DESCRIPTION:Rakip raporu\, Atlante FC:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Gallos%20Blancos%20de%20Quer
+ %C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlante%2
+ 0FC&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Gallos Blancos de Querétaro - Atlante FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-club-deportivo-toluca-gallos-blancos-de-queretaro@wom
+ enfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Club Deportivo Toluca - Gallos Blancos de Querétaro · Liga MX Fem
+ enil (Clausura)
+DESCRIPTION:Rakip raporu\, Club Deportivo Toluca:\nhttps://womenfootballsco
+ uting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=Gall
+ os%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önc
+ e açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
+ portivo%20Toluca&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=t
+ akvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Deportivo Toluca - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-gallos-blancos-de-queretaro-pumas-unam@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Gallos Blancos de Querétaro - Pumas UNAM · Liga MX Femenil (Claus
+ ura)
+DESCRIPTION:Rakip raporu\, Pumas UNAM:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Gallos%20Blancos%20de%20Quer
+ %C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Pumas%20U
+ NAM&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Gallos Blancos de Querétaro - Pumas UNAM
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-atlas-guadalajara-gallos-blancos-de-queretaro@womenfo
+ otballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Atlas Guadalajara - Gallos Blancos de Querétaro · Liga MX Femeni
+ l (Clausura)
+DESCRIPTION:Rakip raporu\, Atlas Guadalajara:\nhttps://womenfootballscoutin
+ g.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Gallos%20Blanc
+ os%20de%20Quer%C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20G
+ uadalajara&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlas Guadalajara - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-gallos-blancos-de-queretaro-tigres-de-la-uanl@womenfo
+ otballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Gallos Blancos de Querétaro - Tigres de la UANL · Liga MX Femeni
+ l (Clausura)
+DESCRIPTION:Rakip raporu\, Tigres de la UANL:\nhttps://womenfootballscoutin
+ g.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Gallos%20B
+ lancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce aç
+ ın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footb
+ all Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20
+ de%20la%20UANL&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=tak
+ vim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Gallos Blancos de Querétaro - Tigres de la UANL
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-xolos-tijuana-gallos-blancos-de-queretaro@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Xolos Tijuana - Gallos Blancos de Querétaro · Liga MX Femenil (Cl
+ ausura)
+DESCRIPTION:Rakip raporu\, Xolos Tijuana:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Gallos%20Blancos%20de%
+ 20Quer%C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
+ on verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Xolos%20T
+ ijuana&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Xolos Tijuana - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-santos-laguna-gallos-blancos-de-queretaro@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Santos Laguna - Gallos Blancos de Querétaro · Liga MX Femenil (Cl
+ ausura)
+DESCRIPTION:Rakip raporu\, Santos Laguna:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Gallos%20Blancos%20de%
+ 20Quer%C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
+ on verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Santos%20
+ Laguna&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Santos Laguna - Gallos Blancos de Querétaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-mxap-7432-gallos-blancos-de-queretaro-club-necaxa@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Gallos Blancos de Querétaro - Club Necaxa · Liga MX Femenil (Clau
+ sura)
+DESCRIPTION:Rakip raporu\, Club Necaxa:\nhttps://womenfootballscouting.com/
+ ?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Gallos%20Blancos%20de%20Qu
+ er%C3%A9taro&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Ne
+ caxa&karsi=Gallos%20Blancos%20de%20Quer%C3%A9taro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Gallos Blancos de Querétaro - Club Necaxa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

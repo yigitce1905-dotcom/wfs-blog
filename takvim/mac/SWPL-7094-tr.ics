@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Motherwell LFC maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-swpl-7094-motherwell-lfc-hibernian-lfc@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Motherwell LFC - Hibernian LFC · SWPL 1
+DESCRIPTION:Rakip raporu\, Hibernian LFC:\nhttps://womenfootballscouting.co
+ m/?lig=SWPL&bolum=rakip&takim=Hibernian%20LFC&karsi=Motherwell%20LFC&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Hibernian
+ %20LFC&karsi=Motherwell%20LFC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Motherwell LFC - Hibernian LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-7094-spartans-lfc-motherwell-lfc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Spartans LFC - Motherwell LFC · SWPL 1
+DESCRIPTION:Rakip raporu\, Spartans LFC:\nhttps://womenfootballscouting.com
+ /?lig=SWPL&bolum=rakip&takim=Spartans%20LFC&karsi=Motherwell%20LFC&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Spartans%
+ 20LFC&karsi=Motherwell%20LFC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Spartans LFC - Motherwell LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-7094-motherwell-lfc-glasgow-city-lfc@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Motherwell LFC - Glasgow City LFC · SWPL 1
+DESCRIPTION:Rakip raporu\, Glasgow City LFC:\nhttps://womenfootballscouting
+ .com/?lig=SWPL&bolum=rakip&takim=Glasgow%20City%20LFC&karsi=Motherwell%20L
+ FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Glasgow%2
+ 0City%20LFC&karsi=Motherwell%20LFC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Motherwell LFC - Glasgow City LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-7094-heart-of-midlothian-ladies-motherwell-lfc@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Heart of Midlothian Ladies - Motherwell LFC · SWPL 1
+DESCRIPTION:Rakip raporu\, Heart of Midlothian Ladies:\nhttps://womenfootba
+ llscouting.com/?lig=SWPL&bolum=rakip&takim=Heart%20of%20Midlothian%20Ladie
+ s&karsi=Motherwell%20LFC&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Heart%20o
+ f%20Midlothian%20Ladies&karsi=Motherwell%20LFC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Heart of Midlothian Ladies - Motherwell LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-7094-motherwell-lfc-montrose-football-club@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Motherwell LFC - Montrose Football Club · SWPL 1
+DESCRIPTION:Rakip raporu\, Montrose Football Club:\nhttps://womenfootballsc
+ outing.com/?lig=SWPL&bolum=rakip&takim=Montrose%20Football%20Club&karsi=Mo
+ therwell%20LFC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Montrose%
+ 20Football%20Club&karsi=Motherwell%20LFC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Motherwell LFC - Montrose Football Club
+END:VALARM
+END:VEVENT
+END:VCALENDAR

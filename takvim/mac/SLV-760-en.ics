@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Standard Femina matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-slv-760-standard-femina-kaa-gent@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Standard Femina - KAA Gent · Women's Pro League
+DESCRIPTION:Opponent report\, KAA Gent:\nhttps://womenfootballscouting.com/
+ ?lig=SLV&bolum=rakip&takim=KAA%20Gent&karsi=Standard%20Femina&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLV&bolum=rakip&takim=KAA%20Gent
+ &karsi=Standard%20Femina&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Standard Femina - KAA Gent
+END:VALARM
+END:VEVENT
+END:VCALENDAR

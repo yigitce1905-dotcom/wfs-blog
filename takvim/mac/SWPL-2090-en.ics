@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Glasgow Rangers LFC matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2090-aberdeen-lfc-glasgow-rangers-lfc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Aberdeen LFC - Glasgow Rangers LFC · SWPL 1
+DESCRIPTION:Opponent report\, Aberdeen LFC:\nhttps://womenfootballscouting.
+ com/?lig=SWPL&bolum=rakip&takim=Aberdeen%20LFC&karsi=Glasgow%20Rangers%20L
+ FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Aberdeen%
+ 20LFC&karsi=Glasgow%20Rangers%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aberdeen LFC - Glasgow Rangers LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2090-glasgow-rangers-lfc-montrose-football-club@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Glasgow Rangers LFC - Montrose Football Club · SWPL 1
+DESCRIPTION:Opponent report\, Montrose Football Club:\nhttps://womenfootbal
+ lscouting.com/?lig=SWPL&bolum=rakip&takim=Montrose%20Football%20Club&karsi
+ =Glasgow%20Rangers%20LFC&dil=EN&ref=takvim\n\nOpen the link before the mat
+ ch and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Montrose%
+ 20Football%20Club&karsi=Glasgow%20Rangers%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Glasgow Rangers LFC - Montrose Football Club
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2090-glasgow-rangers-lfc-glasgow-city-lfc@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Glasgow Rangers LFC - Glasgow City LFC · SWPL 1
+DESCRIPTION:Opponent report\, Glasgow City LFC:\nhttps://womenfootballscout
+ ing.com/?lig=SWPL&bolum=rakip&takim=Glasgow%20City%20LFC&karsi=Glasgow%20R
+ angers%20LFC&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Glasgow%2
+ 0City%20LFC&karsi=Glasgow%20Rangers%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Glasgow Rangers LFC - Glasgow City LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-2090-spartans-lfc-glasgow-rangers-lfc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Spartans LFC - Glasgow Rangers LFC · SWPL 1
+DESCRIPTION:Opponent report\, Spartans LFC:\nhttps://womenfootballscouting.
+ com/?lig=SWPL&bolum=rakip&takim=Spartans%20LFC&karsi=Glasgow%20Rangers%20L
+ FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Spartans%
+ 20LFC&karsi=Glasgow%20Rangers%20LFC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Spartans LFC - Glasgow Rangers LFC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

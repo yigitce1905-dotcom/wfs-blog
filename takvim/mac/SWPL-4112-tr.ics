@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Heart of Midlothian Ladies maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-swpl-4112-heart-of-midlothian-ladies-spartans-lfc@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Heart of Midlothian Ladies - Spartans LFC · SWPL 1
+DESCRIPTION:Rakip raporu\, Spartans LFC:\nhttps://womenfootballscouting.com
+ /?lig=SWPL&bolum=rakip&takim=Spartans%20LFC&karsi=Heart%20of%20Midlothian%
+ 20Ladies&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Spartans%
+ 20LFC&karsi=Heart%20of%20Midlothian%20Ladies&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Heart of Midlothian Ladies - Spartans LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-4112-partick-thistle-wfc-heart-of-midlothian-ladies@womenf
+ ootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Partick Thistle WFC - Heart of Midlothian Ladies · SWPL 1
+DESCRIPTION:Rakip raporu\, Partick Thistle WFC:\nhttps://womenfootballscout
+ ing.com/?lig=SWPL&bolum=rakip&takim=Partick%20Thistle%20WFC&karsi=Heart%20
+ of%20Midlothian%20Ladies&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Partick%2
+ 0Thistle%20WFC&karsi=Heart%20of%20Midlothian%20Ladies&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Partick Thistle WFC - Heart of Midlothian Ladies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-4112-heart-of-midlothian-ladies-celtic-ladies@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Heart of Midlothian Ladies - Celtic Ladies · SWPL 1
+DESCRIPTION:Rakip raporu\, Celtic Ladies:\nhttps://womenfootballscouting.co
+ m/?lig=SWPL&bolum=rakip&takim=Celtic%20Ladies&karsi=Heart%20of%20Midlothia
+ n%20Ladies&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Celtic%20
+ Ladies&karsi=Heart%20of%20Midlothian%20Ladies&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Heart of Midlothian Ladies - Celtic Ladies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-4112-heart-of-midlothian-ladies-motherwell-lfc@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Heart of Midlothian Ladies - Motherwell LFC · SWPL 1
+DESCRIPTION:Rakip raporu\, Motherwell LFC:\nhttps://womenfootballscouting.c
+ om/?lig=SWPL&bolum=rakip&takim=Motherwell%20LFC&karsi=Heart%20of%20Midloth
+ ian%20Ladies&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Motherwel
+ l%20LFC&karsi=Heart%20of%20Midlothian%20Ladies&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Heart of Midlothian Ladies - Motherwell LFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-swpl-4112-aberdeen-lfc-heart-of-midlothian-ladies@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Aberdeen LFC - Heart of Midlothian Ladies · SWPL 1
+DESCRIPTION:Rakip raporu\, Aberdeen LFC:\nhttps://womenfootballscouting.com
+ /?lig=SWPL&bolum=rakip&takim=Aberdeen%20LFC&karsi=Heart%20of%20Midlothian%
+ 20Ladies&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SWPL&bolum=rakip&takim=Aberdeen%
+ 20LFC&karsi=Heart%20of%20Midlothian%20Ladies&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aberdeen LFC - Heart of Midlothian Ladies
+END:VALARM
+END:VEVENT
+END:VCALENDAR
