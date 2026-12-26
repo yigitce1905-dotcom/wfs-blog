@@ -1,7 +1,37 @@
 {
- "guncelleme": "2026-12-24",
+ "guncelleme": "2026-12-26",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "bes-degisiklik-hakki-kac-tanesi-kullaniliyor",
+   "tarih": "2026-12-26",
+   "okuma": 8,
+   "en": true,
+   "renk": [
+    "#fb923c",
+    "#c4b5fd"
+   ],
+   "kick": {
+    "tr": "VERİ DOSYASI",
+    "en": "DATA FILE"
+   },
+   "baslik": {
+    "tr": "Beş değişiklik hakkı var, kaçı kullanılıyor?",
+    "en": "Five substitutions allowed. How many get used?"
+   },
+   "ozet": {
+    "tr": "28 kadın futbolu liginde 2.196 maçın raporuna baktık. Süper Lig'de takımlar maç başına ortalama 3,26 oyuncu değiştiriyor, en düşük ortalama bu. İlk değişiklik ne zaman geliyor, yedekler ne kadar gol atıyor?",
+    "en": "We went through 2,196 match reports from 28 women's leagues. Turkish Super League teams make 3.26 substitutions a match, the lowest average of all. When does the first change come, and how many goals do substitutes score?"
+   },
+   "kart": {
+    "tr": "Süper Lig'de bir takım maç başına ortalama 3,26 oyuncu değiştiriyor, 28 lig içindeki en düşük sayı. Kısa kulübe bunun bir kısmını açıklıyor, tamamını değil.",
+    "en": "Turkish Super League teams average 3.26 substitutions a match, the lowest of 28 leagues. Short benches explain part of that, but not all of it."
+   },
+   "ek": {
+    "tr": "grafikler ve lig tablosuyla",
+    "en": "with charts and a league table"
+   }
+  },
   {
    "slug": "kadin-futbolunda-en-cok-hangi-yasta-oynaniyor",
    "tarih": "2026-12-23",
