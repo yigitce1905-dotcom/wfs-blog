@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diósgyöri VTK maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-ung1-6357-diosgyori-vtk-puskas-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Diósgyöri VTK - Puskas FC · Női NB I
+DESCRIPTION:Rakip raporu\, Puskas FC:\nhttps://womenfootballscouting.com/?l
+ ig=UNG1&bolum=rakip&takim=Puskas%20FC&karsi=Di%C3%B3sgy%C3%B6ri%20VTK&dil=
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Puskas%20
+ FC&karsi=Di%C3%B3sgy%C3%B6ri%20VTK&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Diósgyöri VTK - Puskas FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-6357-honved-fc-diosgyori-vtk@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Honvéd FC - Diósgyöri VTK · Női NB I
+DESCRIPTION:Rakip raporu\, Honvéd FC:\nhttps://womenfootballscouting.com/?
+ lig=UNG1&bolum=rakip&takim=Honv%C3%A9d%20FC&karsi=Di%C3%B3sgy%C3%B6ri%20VT
+ K&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Honv%C3%A
+ 9d%20FC&karsi=Di%C3%B3sgy%C3%B6ri%20VTK&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Honvéd FC - Diósgyöri VTK
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-6357-diosgyori-vtk-fehervar-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Diósgyöri VTK - Fehervar FC · Női NB I
+DESCRIPTION:Rakip raporu\, Fehervar FC:\nhttps://womenfootballscouting.com/
+ ?lig=UNG1&bolum=rakip&takim=Fehervar%20FC&karsi=Di%C3%B3sgy%C3%B6ri%20VTK&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Fehervar%
+ 20FC&karsi=Di%C3%B3sgy%C3%B6ri%20VTK&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Diósgyöri VTK - Fehervar FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-6357-szent-mihaly-kft-diosgyori-vtk@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Szent Mihaly KFT - Diósgyöri VTK · Női NB I
+DESCRIPTION:Rakip raporu\, Szent Mihaly KFT:\nhttps://womenfootballscouting
+ .com/?lig=UNG1&bolum=rakip&takim=Szent%20Mihaly%20KFT&karsi=Di%C3%B3sgy%C3
+ %B6ri%20VTK&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Szent%20M
+ ihaly%20KFT&karsi=Di%C3%B3sgy%C3%B6ri%20VTK&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Szent Mihaly KFT - Diósgyöri VTK
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-6357-diosgyori-vtk-mtk-hungaria@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Diósgyöri VTK - MTK Hungaria · Női NB I
+DESCRIPTION:Rakip raporu\, MTK Hungaria:\nhttps://womenfootballscouting.com
+ /?lig=UNG1&bolum=rakip&takim=MTK%20Hungaria&karsi=Di%C3%B3sgy%C3%B6ri%20VT
+ K&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=MTK%20Hun
+ garia&karsi=Di%C3%B3sgy%C3%B6ri%20VTK&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Diósgyöri VTK - MTK Hungaria
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-6357-szekszardi-ufc-diosgyori-vtk@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Szekszárdi UFC - Diósgyöri VTK · Női NB I
+DESCRIPTION:Rakip raporu\, Szekszárdi UFC:\nhttps://womenfootballscouting.
+ com/?lig=UNG1&bolum=rakip&takim=Szeksz%C3%A1rdi%20UFC&karsi=Di%C3%B3sgy%C3
+ %B6ri%20VTK&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Szeksz%C3
+ %A1rdi%20UFC&karsi=Di%C3%B3sgy%C3%B6ri%20VTK&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Szekszárdi UFC - Diósgyöri VTK
+END:VALARM
+END:VEVENT
+END:VCALENDAR

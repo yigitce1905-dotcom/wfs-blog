@@ -1,0 +1,344 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:F.C. Sevilla maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-f-c-sevilla-valencia-feminas-club-de-futbol@womenfoot
+ ballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:F.C. Sevilla - Valencia Féminas Club de Fútbol · Liga F
+DESCRIPTION:Rakip raporu\, Valencia Féminas Club de Fútbol:\nhttps://wome
+ nfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9minas%
+ 20Club%20de%20F%C3%BAtbol&karsi=F.C.%20Sevilla&dil=TR&ref=takvim\n\nLink
+ i maçtan önce açın\, rapor son verilerle gelir. Maç günü değişebi
+ lir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
+ 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=F.C.%20Sevilla&dil=TR&ref=t
+ akvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - Valencia Féminas Club de Fútbol
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-fc-barcelona-f-c-sevilla@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:FC Barcelona - F.C. Sevilla · Liga F
+DESCRIPTION:Rakip raporu\, FC Barcelona:\nhttps://womenfootballscouting.com
+ /?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=F.C.%20Sevilla&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Barc
+ elona&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Barcelona - F.C. Sevilla
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-f-c-sevilla-rc-deportivo-a-coruna@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:F.C. Sevilla - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, RC Deportivo A Coruña:\nhttps://womenfootballsc
+ outing.com/?lig=ESP1&bolum=rakip&takim=RC%20Deportivo%20A%20Coru%C3%B1a&ka
+ rsi=F.C.%20Sevilla&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RC%20Depo
+ rtivo%20A%20Coru%C3%B1a&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-f-c-sevilla-logrono-united@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:F.C. Sevilla - Logroño United · Liga F
+DESCRIPTION:Rakip raporu\, Logroño United:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=Logro%C3%B1o%20United&karsi=F.C.%20Sevilla
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Logro%C3%
+ B1o%20United&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - Logroño United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-fc-badalona-women-f-c-sevilla@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:FC Badalona Women - F.C. Sevilla · Liga F
+DESCRIPTION:Rakip raporu\, FC Badalona Women:\nhttps://womenfootballscoutin
+ g.com/?lig=ESP1&bolum=rakip&takim=FC%20Badalona%20Women&karsi=F.C.%20Sevil
+ la&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Bada
+ lona%20Women&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Badalona Women - F.C. Sevilla
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-f-c-sevilla-madrid-cff@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:F.C. Sevilla - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, Madrid CFF:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Madrid%20CFF&karsi=F.C.%20Sevilla&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Madrid%20
+ CFF&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-granada-cf-f-c-sevilla@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Granada CF - F.C. Sevilla · Liga F
+DESCRIPTION:Rakip raporu\, Granada CF:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Granada%20CF&karsi=F.C.%20Sevilla&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Granada%2
+ 0CF&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Granada CF - F.C. Sevilla
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-f-c-sevilla-cd-tenerife-femenino@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:F.C. Sevilla - CD Tenerife Femenino · Liga F
+DESCRIPTION:Rakip raporu\, CD Tenerife Femenino:\nhttps://womenfootballscou
+ ting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tenerife%20Femenino&karsi=F.C.%2
+ 0Sevilla&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - CD Tenerife Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-valencia-feminas-club-de-futbol-f-c-sevilla@womenfoot
+ ballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Valencia Féminas Club de Fútbol - F.C. Sevilla · Liga F
+DESCRIPTION:Rakip raporu\, Valencia Féminas Club de Fútbol:\nhttps://wome
+ nfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9minas%
+ 20Club%20de%20F%C3%BAtbol&karsi=F.C.%20Sevilla&dil=TR&ref=takvim\n\nLink
+ i maçtan önce açın\, rapor son verilerle gelir. Maç günü değişebi
+ lir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
+ 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=F.C.%20Sevilla&dil=TR&ref=t
+ akvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valencia Féminas Club de Fútbol - F.C. Sevilla
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-real-madrid-f-c-sevilla@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Real Madrid - F.C. Sevilla · Liga F
+DESCRIPTION:Rakip raporu\, Real Madrid:\nhttps://womenfootballscouting.com/
+ ?lig=ESP1&bolum=rakip&takim=Real%20Madrid&karsi=F.C.%20Sevilla&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20Ma
+ drid&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Madrid - F.C. Sevilla
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-f-c-sevilla-athletic-bilbao@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:F.C. Sevilla - Athletic Bilbao · Liga F
+DESCRIPTION:Rakip raporu\, Athletic Bilbao:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=Athletic%20Bilbao&karsi=F.C.%20Sevilla&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Athletic%
+ 20Bilbao&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - Athletic Bilbao
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-f-c-sevilla-rcd-espanyol-barcelona@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:F.C. Sevilla - RCD Espanyol Barcelona · Liga F
+DESCRIPTION:Rakip raporu\, RCD Espanyol Barcelona:\nhttps://womenfootballsc
+ outing.com/?lig=ESP1&bolum=rakip&takim=RCD%20Espanyol%20Barcelona&karsi=F.
+ C.%20Sevilla&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RCD%20Esp
+ anyol%20Barcelona&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - RCD Espanyol Barcelona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-club-atletico-de-madrid-f-c-sevilla@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Club Atlético de Madrid - F.C. Sevilla · Liga F
+DESCRIPTION:Rakip raporu\, Club Atlético de Madrid:\nhttps://womenfootball
+ scouting.com/?lig=ESP1&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20Madri
+ d&karsi=F.C.%20Sevilla&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, r
+ apor son verilerle gelir. Maç günü değişebilir.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20Madrid&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Atlético de Madrid - F.C. Sevilla
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-f-c-sevilla-deportivo-alaves-gloriosas@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:F.C. Sevilla - Deportivo Alavés Gloriosas · Liga F
+DESCRIPTION:Rakip raporu\, Deportivo Alavés Gloriosas:\nhttps://womenfootb
+ allscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo%20Alav%C3%A9s%20Glor
+ iosas&karsi=F.C.%20Sevilla&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo
+ %20Alav%C3%A9s%20Gloriosas&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - Deportivo Alavés Gloriosas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-sd-eibar-f-c-sevilla@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:SD Éibar - F.C. Sevilla · Liga F
+DESCRIPTION:Rakip raporu\, SD Éibar:\nhttps://womenfootballscouting.com/?l
+ ig=ESP1&bolum=rakip&takim=SD%20%C3%89ibar&karsi=F.C.%20Sevilla&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20%C3%
+ 89ibar&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SD Éibar - F.C. Sevilla
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1140-f-c-sevilla-real-sociedad@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:F.C. Sevilla - Real Sociedad · Liga F
+DESCRIPTION:Rakip raporu\, Real Sociedad:\nhttps://womenfootballscouting.co
+ m/?lig=ESP1&bolum=rakip&takim=Real%20Sociedad&karsi=F.C.%20Sevilla&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20So
+ ciedad&karsi=F.C.%20Sevilla&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - Real Sociedad
+END:VALARM
+END:VEVENT
+END:VCALENDAR

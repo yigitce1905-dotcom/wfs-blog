@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slavia Praha maçları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-cze1-746-fc-slovan-liberec-slavia-praha@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FC Slovan Liberec - Slavia Praha · 1. liga žen
+DESCRIPTION:1. liga žen\, lig sayfası:\nhttps://womenfootballscouting.com
+ /?lig=CZE1&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footba
+ ll Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Slovan Liberec - Slavia Praha
+END:VALARM
+END:VEVENT
+END:VCALENDAR

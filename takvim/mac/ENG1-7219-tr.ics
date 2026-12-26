@@ -1,0 +1,284 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:London City Lionesses maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-london-city-lionesses-west-ham-united@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:London City Lionesses - West Ham United · Women's Super League
+DESCRIPTION:Rakip raporu\, West Ham United:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=West%20Ham%20United&karsi=London%20City%20
+ Lionesses&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=West%20Ha
+ m%20United&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:London City Lionesses - West Ham United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-everton-fc-london-city-lionesses@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Everton FC - London City Lionesses · Women's Super League
+DESCRIPTION:Rakip raporu\, Everton FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG1&bolum=rakip&takim=Everton%20FC&karsi=London%20City%20Lionesses&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Everton%2
+ 0FC&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - London City Lionesses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-london-city-lionesses-arsenal-fc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:London City Lionesses - Arsenal FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Arsenal FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG1&bolum=rakip&takim=Arsenal%20FC&karsi=London%20City%20Lionesses&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Arsenal%2
+ 0FC&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:London City Lionesses - Arsenal FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-manchester-united-london-city-lionesses@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Manchester United - London City Lionesses · Women's Super League
+DESCRIPTION:Rakip raporu\, Manchester United:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG1&bolum=rakip&takim=Manchester%20United&karsi=London%20City%
+ 20Lionesses&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20United&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Manchester United - London City Lionesses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-crystal-palace-london-city-lionesses@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Crystal Palace - London City Lionesses · Women's Super League
+DESCRIPTION:Rakip raporu\, Crystal Palace:\nhttps://womenfootballscouting.c
+ om/?lig=ENG1&bolum=rakip&takim=Crystal%20Palace&karsi=London%20City%20Lion
+ esses&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Crystal%2
+ 0Palace&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Crystal Palace - London City Lionesses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-london-city-lionesses-chelsea-fc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:London City Lionesses - Chelsea FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Chelsea FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG1&bolum=rakip&takim=Chelsea%20FC&karsi=London%20City%20Lionesses&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Chelsea%2
+ 0FC&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:London City Lionesses - Chelsea FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-london-city-lionesses-liverpool-fc@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:London City Lionesses - Liverpool FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Liverpool FC:\nhttps://womenfootballscouting.com
+ /?lig=ENG1&bolum=rakip&takim=Liverpool%20FC&karsi=London%20City%20Lionesse
+ s&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Liverpool
+ %20FC&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:London City Lionesses - Liverpool FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-brighton-hove-albion-london-city-lionesses@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Brighton & Hove Albion - London City Lionesses · Women's Super Lea
+ gue
+DESCRIPTION:Rakip raporu\, Brighton & Hove Albion:\nhttps://womenfootballsc
+ outing.com/?lig=ENG1&bolum=rakip&takim=Brighton%20%26%20Hove%20Albion&kars
+ i=London%20City%20Lionesses&dil=TR&ref=takvim\n\nLinki maçtan önce açı
+ n\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Brighton%
+ 20%26%20Hove%20Albion&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Brighton & Hove Albion - London City Lionesses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-birmingham-city-london-city-lionesses@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Birmingham City - London City Lionesses · Women's Super League
+DESCRIPTION:Rakip raporu\, Birmingham City:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=Birmingham%20City&karsi=London%20City%20Li
+ onesses&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Birmingha
+ m%20City&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Birmingham City - London City Lionesses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-london-city-lionesses-charlton-athletic@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:London City Lionesses - Charlton Athletic · Women's Super League
+DESCRIPTION:Rakip raporu\, Charlton Athletic:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG1&bolum=rakip&takim=Charlton%20Athletic&karsi=London%20City%
+ 20Lionesses&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Charlton%
+ 20Athletic&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:London City Lionesses - Charlton Athletic
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-london-city-lionesses-tottenham-hotspur@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:London City Lionesses - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Rakip raporu\, Tottenham Hotspur:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG1&bolum=rakip&takim=Tottenham%20Hotspur&karsi=London%20City%
+ 20Lionesses&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Tottenham
+ %20Hotspur&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:London City Lionesses - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-manchester-city-london-city-lionesses@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Manchester City - London City Lionesses · Women's Super League
+DESCRIPTION:Rakip raporu\, Manchester City:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=Manchester%20City&karsi=London%20City%20Li
+ onesses&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20City&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Manchester City - London City Lionesses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-7219-london-city-lionesses-aston-villa@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:London City Lionesses - Aston Villa · Women's Super League
+DESCRIPTION:Rakip raporu\, Aston Villa:\nhttps://womenfootballscouting.com/
+ ?lig=ENG1&bolum=rakip&takim=Aston%20Villa&karsi=London%20City%20Lionesses&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Aston%20V
+ illa&karsi=London%20City%20Lionesses&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:London City Lionesses - Aston Villa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

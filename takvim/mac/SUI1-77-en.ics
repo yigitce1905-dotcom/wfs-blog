@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BSC Young Boys matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-sui1-77-bsc-young-boys-fc-zurich@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:BSC Young Boys - FC Zürich · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Zürich:\nhttps://womenfootballscouting.co
+ m/?lig=SUI1&bolum=rakip&takim=FC%20Z%C3%BCrich&karsi=BSC%20Young%20Boys&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Z%C3
+ %BCrich&karsi=BSC%20Young%20Boys&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:BSC Young Boys - FC Zürich
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-77-bsc-young-boys-fc-rapperswil-jona@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:BSC Young Boys - FC Rapperswil/Jona · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Rapperswil/Jona:\nhttps://womenfootballsco
+ uting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil%2FJona&karsi=BSC%20Y
+ oung%20Boys&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapp
+ erswil%2FJona&karsi=BSC%20Young%20Boys&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:BSC Young Boys - FC Rapperswil/Jona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-77-servette-fccf-bsc-young-boys@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Servette FCCF - BSC Young Boys · AXA Women's Super League
+DESCRIPTION:Opponent report\, Servette FCCF:\nhttps://womenfootballscouting
+ .com/?lig=SUI1&bolum=rakip&takim=Servette%20FCCF&karsi=BSC%20Young%20Boys&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Servette%
+ 20FCCF&karsi=BSC%20Young%20Boys&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Servette FCCF - BSC Young Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-77-grasshoppers-zurich-bsc-young-boys@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Grasshoppers Zürich - BSC Young Boys · AXA Women's Super League
+DESCRIPTION:Opponent report\, Grasshoppers Zürich:\nhttps://womenfootballs
+ couting.com/?lig=SUI1&bolum=rakip&takim=Grasshoppers%20Z%C3%BCrich&karsi=B
+ SC%20Young%20Boys&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopp
+ ers%20Z%C3%BCrich&karsi=BSC%20Young%20Boys&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Grasshoppers Zürich - BSC Young Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-77-bsc-young-boys-fc-aarau@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:BSC Young Boys - FC Aarau · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Aarau:\nhttps://womenfootballscouting.com/
+ ?lig=SUI1&bolum=rakip&takim=FC%20Aarau&karsi=BSC%20Young%20Boys&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Aara
+ u&karsi=BSC%20Young%20Boys&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:BSC Young Boys - FC Aarau
+END:VALARM
+END:VEVENT
+END:VCALENDAR

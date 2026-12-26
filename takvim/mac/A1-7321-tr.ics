@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SK Rapid Wien maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-a1-7321-lask-sk-rapid-wien@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:LASK - SK Rapid Wien · ÖFB Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, LASK:\nhttps://womenfootballscouting.com/?lig=A1
+ &bolum=rakip&takim=LASK&karsi=SK%20Rapid%20Wien&dil=TR&ref=takvim\n\nLink
+ i maçtan önce açın\, rapor son verilerle gelir. Maç günü değişebi
+ lir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=LASK&karsi=
+ SK%20Rapid%20Wien&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:LASK - SK Rapid Wien
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-7321-sk-rapid-wien-sk-sturm-graz@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:SK Rapid Wien - SK Sturm Graz · ÖFB Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SK Sturm Graz:\nhttps://womenfootballscouting.co
+ m/?lig=A1&bolum=rakip&takim=SK%20Sturm%20Graz&karsi=SK%20Rapid%20Wien&dil=
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SK%20Sturm%
+ 20Graz&karsi=SK%20Rapid%20Wien&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SK Rapid Wien - SK Sturm Graz
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-7321-red-bull-salzburg-sk-rapid-wien@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Red Bull Salzburg - SK Rapid Wien · ÖFB Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Red Bull Salzburg:\nhttps://womenfootballscoutin
+ g.com/?lig=A1&bolum=rakip&takim=Red%20Bull%20Salzburg&karsi=SK%20Rapid%20W
+ ien&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=Red%20Bull%
+ 20Salzburg&karsi=SK%20Rapid%20Wien&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Red Bull Salzburg - SK Rapid Wien
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-7321-sk-rapid-wien-fk-austria-wien@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SK Rapid Wien - FK Austria Wien · ÖFB Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, FK Austria Wien:\nhttps://womenfootballscouting.
+ com/?lig=A1&bolum=rakip&takim=FK%20Austria%20Wien&karsi=SK%20Rapid%20Wien&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=FK%20Austri
+ a%20Wien&karsi=SK%20Rapid%20Wien&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SK Rapid Wien - FK Austria Wien
+END:VALARM
+END:VEVENT
+END:VCALENDAR

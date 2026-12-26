@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aston Villa matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-aston-villa-everton-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Aston Villa - Everton FC · Women's Super League
+DESCRIPTION:Opponent report\, Everton FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Everton%20FC&karsi=Aston%20Villa&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Everton%2
+ 0FC&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - Everton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-crystal-palace-aston-villa@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Crystal Palace - Aston Villa · Women's Super League
+DESCRIPTION:Opponent report\, Crystal Palace:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG1&bolum=rakip&takim=Crystal%20Palace&karsi=Aston%20Villa&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Crystal%2
+ 0Palace&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Crystal Palace - Aston Villa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-aston-villa-tottenham-hotspur@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Aston Villa - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Opponent report\, Tottenham Hotspur:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Tottenham%20Hotspur&karsi=Aston%20Vil
+ la&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Tottenham
+ %20Hotspur&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-birmingham-city-aston-villa@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Birmingham City - Aston Villa · Women's Super League
+DESCRIPTION:Opponent report\, Birmingham City:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=Birmingham%20City&karsi=Aston%20Villa&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Birmingha
+ m%20City&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Birmingham City - Aston Villa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-aston-villa-charlton-athletic@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Aston Villa - Charlton Athletic · Women's Super League
+DESCRIPTION:Opponent report\, Charlton Athletic:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Charlton%20Athletic&karsi=Aston%20Vil
+ la&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Charlton%
+ 20Athletic&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - Charlton Athletic
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-aston-villa-brighton-hove-albion@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Aston Villa - Brighton & Hove Albion · Women's Super League
+DESCRIPTION:Opponent report\, Brighton & Hove Albion:\nhttps://womenfootbal
+ lscouting.com/?lig=ENG1&bolum=rakip&takim=Brighton%20%26%20Hove%20Albion&k
+ arsi=Aston%20Villa&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Brighton%
+ 20%26%20Hove%20Albion&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - Brighton & Hove Albion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-manchester-city-aston-villa@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Manchester City - Aston Villa · Women's Super League
+DESCRIPTION:Opponent report\, Manchester City:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=Manchester%20City&karsi=Aston%20Villa&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20City&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Manchester City - Aston Villa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-aston-villa-arsenal-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Aston Villa - Arsenal FC · Women's Super League
+DESCRIPTION:Opponent report\, Arsenal FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Arsenal%20FC&karsi=Aston%20Villa&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Arsenal%2
+ 0FC&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - Arsenal FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-manchester-united-aston-villa@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Manchester United - Aston Villa · Women's Super League
+DESCRIPTION:Opponent report\, Manchester United:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Manchester%20United&karsi=Aston%20Vil
+ la&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20United&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Manchester United - Aston Villa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-liverpool-fc-aston-villa@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Liverpool FC - Aston Villa · Women's Super League
+DESCRIPTION:Opponent report\, Liverpool FC:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=Liverpool%20FC&karsi=Aston%20Villa&dil=EN&
+ ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Liverpool
+ %20FC&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Liverpool FC - Aston Villa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-aston-villa-chelsea-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Aston Villa - Chelsea FC · Women's Super League
+DESCRIPTION:Opponent report\, Chelsea FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Chelsea%20FC&karsi=Aston%20Villa&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Chelsea%2
+ 0FC&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - Chelsea FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-aston-villa-west-ham-united@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Aston Villa - West Ham United · Women's Super League
+DESCRIPTION:Opponent report\, West Ham United:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=West%20Ham%20United&karsi=Aston%20Villa
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=West%20Ha
+ m%20United&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - West Ham United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-897-london-city-lionesses-aston-villa@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:London City Lionesses - Aston Villa · Women's Super League
+DESCRIPTION:Opponent report\, London City Lionesses:\nhttps://womenfootball
+ scouting.com/?lig=ENG1&bolum=rakip&takim=London%20City%20Lionesses&karsi=A
+ ston%20Villa&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=London%20
+ City%20Lionesses&karsi=Aston%20Villa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:London City Lionesses - Aston Villa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

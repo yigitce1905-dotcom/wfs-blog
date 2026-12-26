@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chelsea FC matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-manchester-city-chelsea-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Manchester City - Chelsea FC · Women's Super League
+DESCRIPTION:Opponent report\, Manchester City:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=Manchester%20City&karsi=Chelsea%20FC&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20City&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Manchester City - Chelsea FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-chelsea-fc-charlton-athletic@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Chelsea FC - Charlton Athletic · Women's Super League
+DESCRIPTION:Opponent report\, Charlton Athletic:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Charlton%20Athletic&karsi=Chelsea%20F
+ C&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Charlton%
+ 20Athletic&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Chelsea FC - Charlton Athletic
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-chelsea-fc-crystal-palace@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Chelsea FC - Crystal Palace · Women's Super League
+DESCRIPTION:Opponent report\, Crystal Palace:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG1&bolum=rakip&takim=Crystal%20Palace&karsi=Chelsea%20FC&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Crystal%2
+ 0Palace&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Chelsea FC - Crystal Palace
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-tottenham-hotspur-chelsea-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Tottenham Hotspur - Chelsea FC · Women's Super League
+DESCRIPTION:Opponent report\, Tottenham Hotspur:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Tottenham%20Hotspur&karsi=Chelsea%20F
+ C&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Tottenham
+ %20Hotspur&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Tottenham Hotspur - Chelsea FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-chelsea-fc-liverpool-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Chelsea FC - Liverpool FC · Women's Super League
+DESCRIPTION:Opponent report\, Liverpool FC:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=Liverpool%20FC&karsi=Chelsea%20FC&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Liverpool
+ %20FC&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Chelsea FC - Liverpool FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-london-city-lionesses-chelsea-fc@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:London City Lionesses - Chelsea FC · Women's Super League
+DESCRIPTION:Opponent report\, London City Lionesses:\nhttps://womenfootball
+ scouting.com/?lig=ENG1&bolum=rakip&takim=London%20City%20Lionesses&karsi=C
+ helsea%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=London%20
+ City%20Lionesses&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:London City Lionesses - Chelsea FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-birmingham-city-chelsea-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Birmingham City - Chelsea FC · Women's Super League
+DESCRIPTION:Opponent report\, Birmingham City:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=Birmingham%20City&karsi=Chelsea%20FC&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Birmingha
+ m%20City&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Birmingham City - Chelsea FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-chelsea-fc-west-ham-united@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Chelsea FC - West Ham United · Women's Super League
+DESCRIPTION:Opponent report\, West Ham United:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=West%20Ham%20United&karsi=Chelsea%20FC&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=West%20Ha
+ m%20United&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Chelsea FC - West Ham United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-arsenal-fc-chelsea-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Arsenal FC - Chelsea FC · Women's Super League
+DESCRIPTION:Opponent report\, Arsenal FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Arsenal%20FC&karsi=Chelsea%20FC&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Arsenal%2
+ 0FC&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Arsenal FC - Chelsea FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-chelsea-fc-manchester-united@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Chelsea FC - Manchester United · Women's Super League
+DESCRIPTION:Opponent report\, Manchester United:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Manchester%20United&karsi=Chelsea%20F
+ C&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20United&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Chelsea FC - Manchester United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-aston-villa-chelsea-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Aston Villa - Chelsea FC · Women's Super League
+DESCRIPTION:Opponent report\, Aston Villa:\nhttps://womenfootballscouting.c
+ om/?lig=ENG1&bolum=rakip&takim=Aston%20Villa&karsi=Chelsea%20FC&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Aston%20V
+ illa&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - Chelsea FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-chelsea-fc-brighton-hove-albion@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Chelsea FC - Brighton & Hove Albion · Women's Super League
+DESCRIPTION:Opponent report\, Brighton & Hove Albion:\nhttps://womenfootbal
+ lscouting.com/?lig=ENG1&bolum=rakip&takim=Brighton%20%26%20Hove%20Albion&k
+ arsi=Chelsea%20FC&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Brighton%
+ 20%26%20Hove%20Albion&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Chelsea FC - Brighton & Hove Albion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-87-everton-fc-chelsea-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Everton FC - Chelsea FC · Women's Super League
+DESCRIPTION:Opponent report\, Everton FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Everton%20FC&karsi=Chelsea%20FC&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Everton%2
+ 0FC&karsi=Chelsea%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - Chelsea FC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

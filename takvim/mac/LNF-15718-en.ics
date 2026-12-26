@@ -1,0 +1,217 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Porto matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-lnf-15718-fc-porto-sl-benfica@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:FC Porto - SL Benfica · Liga BPI
+DESCRIPTION:Opponent report\, SL Benfica:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=SL%20Benfica&karsi=FC%20Porto&dil=EN&ref=takv
+ im\n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SL%20Benfi
+ ca&karsi=FC%20Porto&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Porto - SL Benfica
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-15718-fc-porto-valadares-gaia-futebol-clube@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:FC Porto - Valadares Gaia Futebol Clube · Liga BPI
+DESCRIPTION:Opponent report\, Valadares Gaia Futebol Clube:\nhttps://womenf
+ ootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%20Gaia%20Futebol%
+ 20Clube&karsi=FC%20Porto&dil=EN&ref=takvim\n\nOpen the link before the mat
+ ch and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%
+ 20Gaia%20Futebol%20Clube&karsi=FC%20Porto&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Porto - Valadares Gaia Futebol Clube
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-15718-sporting-clube-de-braga-feminino-fc-porto@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Sporting Clube de Braga Feminino - FC Porto · Liga BPI
+DESCRIPTION:Opponent report\, Sporting Clube de Braga Feminino:\nhttps://wo
+ menfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%20Clube%20de%2
+ 0Braga%20Feminino&karsi=FC%20Porto&dil=EN&ref=takvim\n\nOpen the link befo
+ re the match and you get the latest data. The match day may change.\nWomen
+ 's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0Clube%20de%20Braga%20Feminino&karsi=FC%20Porto&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting Clube de Braga Feminino - FC Porto
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-15718-racing-power-football-club-fc-porto@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Racing Power Football Club - FC Porto · Liga BPI
+DESCRIPTION:Opponent report\, Racing Power Football Club:\nhttps://womenfoo
+ tballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20Power%20Football%20C
+ lub&karsi=FC%20Porto&dil=EN&ref=takvim\n\nOpen the link before the match a
+ nd you get the latest data. The match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20P
+ ower%20Football%20Club&karsi=FC%20Porto&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Racing Power Football Club - FC Porto
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-15718-fc-porto-rio-ave-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:FC Porto - Rio Ave FC · Liga BPI
+DESCRIPTION:Opponent report\, Rio Ave FC:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=Rio%20Ave%20FC&karsi=FC%20Porto&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Rio%20Ave%
+ 20FC&karsi=FC%20Porto&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Porto - Rio Ave FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-15718-vitoria-sport-clube-guimaraes-fc-porto@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Vitória Sport Clube Guimarães - FC Porto · Liga BPI
+DESCRIPTION:Opponent report\, Vitória Sport Clube Guimarães:\nhttps://wom
+ enfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20Sport%20C
+ lube%20Guimar%C3%A3es&karsi=FC%20Porto&dil=EN&ref=takvim\n\nOpen the lin
+ k before the match and you get the latest data. The match day may change.
+ \nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3r
+ ia%20Sport%20Clube%20Guimar%C3%A3es&karsi=FC%20Porto&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Vitória Sport Clube Guimarães - FC Porto
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-15718-fc-porto-c-s-maritimo@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:FC Porto - C.S. Marítimo · Liga BPI
+DESCRIPTION:Opponent report\, C.S. Marítimo:\nhttps://womenfootballscoutin
+ g.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar%C3%ADtimo&karsi=FC%20Porto&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar
+ %C3%ADtimo&karsi=FC%20Porto&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Porto - C.S. Marítimo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-15718-sporting-cp-fc-porto@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Sporting CP - FC Porto · Liga BPI
+DESCRIPTION:Opponent report\, Sporting CP:\nhttps://womenfootballscouting.c
+ om/?lig=LNF&bolum=rakip&takim=Sporting%20CP&karsi=FC%20Porto&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0CP&karsi=FC%20Porto&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting CP - FC Porto
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-15718-fc-porto-scu-torreense@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:FC Porto - SCU Torreense · Liga BPI
+DESCRIPTION:Opponent report\, SCU Torreense:\nhttps://womenfootballscouting
+ .com/?lig=LNF&bolum=rakip&takim=SCU%20Torreense&karsi=FC%20Porto&dil=EN&re
+ f=takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SCU%20Torr
+ eense&karsi=FC%20Porto&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Porto - SCU Torreense
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-15718-sl-benfica-fc-porto@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:SL Benfica - FC Porto · Liga BPI
+DESCRIPTION:Opponent report\, SL Benfica:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=SL%20Benfica&karsi=FC%20Porto&dil=EN&ref=takv
+ im\n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SL%20Benfi
+ ca&karsi=FC%20Porto&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SL Benfica - FC Porto
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1899 Hoffenheim matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-vfb-stuttgart-1893-1899-hoffenheim@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:VfB Stuttgart 1893 - 1899 Hoffenheim · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, VfB Stuttgart 1893:\nhttps://womenfootballsco
+ uting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stuttgart%201893&karsi=1899%20H
+ offenheim&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stut
+ tgart%201893&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfB Stuttgart 1893 - 1899 Hoffenheim
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-1899-hoffenheim-1-fc-koln@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:1899 Hoffenheim - 1. FC Köln · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Köln:\nhttps://womenfootballscouting.c
+ om/?lig=BL1&bolum=rakip&takim=1.%20FC%20K%C3%B6ln&karsi=1899%20Hoffenheim&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ K%C3%B6ln&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - 1. FC Köln
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-bayer-leverkusen-1899-hoffenheim@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Bayer Leverkusen - 1899 Hoffenheim · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Bayer Leverkusen:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=Bayer%20Leverkusen&karsi=1899%20Hoffenh
+ eim&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Bayer%20Le
+ verkusen&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bayer Leverkusen - 1899 Hoffenheim
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-1899-hoffenheim-eintracht-frankfurt@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:1899 Hoffenheim - Eintracht Frankfurt · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Eintracht Frankfurt:\nhttps://womenfootballsc
+ outing.com/?lig=BL1&bolum=rakip&takim=Eintracht%20Frankfurt&karsi=1899%20H
+ offenheim&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Eintracht%
+ 20Frankfurt&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - Eintracht Frankfurt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-vfl-wolfsburg-1899-hoffenheim@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:VfL Wolfsburg - 1899 Hoffenheim · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, VfL Wolfsburg:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=VfL%20Wolfsburg&karsi=1899%20Hoffenheim&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfL%20Wolf
+ sburg&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - 1899 Hoffenheim
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-1899-hoffenheim-1-fc-nuremberg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:1899 Hoffenheim - 1. FC Nuremberg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Nuremberg:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=1899%20Hoffenh
+ eim&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Nuremberg&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - 1. FC Nuremberg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-1899-hoffenheim-werder-bremen@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:1899 Hoffenheim - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Werder Bremen:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=Werder%20Bremen&karsi=1899%20Hoffenheim&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Werder%20B
+ remen&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-1-fsv-mainz-05-1899-hoffenheim@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:1. FSV Mainz 05 - 1899 Hoffenheim · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FSV Mainz 05:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%20Mainz%2005&karsi=1899%20Hoffe
+ nheim&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%2
+ 0Mainz%2005&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FSV Mainz 05 - 1899 Hoffenheim
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-1899-hoffenheim-1-fc-union-berlin@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:1899 Hoffenheim - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Union Berlin:\nhttps://womenfootballsco
+ uting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Union%20Berlin&karsi=1899%2
+ 0Hoffenheim&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Union%20Berlin&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-sc-freiburg-1899-hoffenheim@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SC Freiburg - 1899 Hoffenheim · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, SC Freiburg:\nhttps://womenfootballscouting.c
+ om/?lig=BL1&bolum=rakip&takim=SC%20Freiburg&karsi=1899%20Hoffenheim&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=SC%20Freib
+ urg&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SC Freiburg - 1899 Hoffenheim
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-1899-hoffenheim-fc-bayern-munich@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:1899 Hoffenheim - FC Bayern Munich · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, FC Bayern Munich:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=FC%20Bayern%20Munich&karsi=1899%20Hoffe
+ nheim&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=FC%20Bayer
+ n%20Munich&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - FC Bayern Munich
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-hamburger-sv-1899-hoffenheim@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Hamburger SV - 1899 Hoffenheim · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Hamburger SV:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=Hamburger%20SV&karsi=1899%20Hoffenheim&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Hamburger%
+ 20SV&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hamburger SV - 1899 Hoffenheim
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-18-1899-hoffenheim-rasenballsport-leipzig@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:1899 Hoffenheim - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Rasenballsport Leipzig:\nhttps://womenfootbal
+ lscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=18
+ 99%20Hoffenheim&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
+ port%20Leipzig&karsi=1899%20Hoffenheim&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+END:VCALENDAR

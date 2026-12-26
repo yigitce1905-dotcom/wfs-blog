@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Győri ETO FC matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-ung1-1875-gyori-eto-fc-szent-mihaly-kft@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Győri ETO FC - Szent Mihaly KFT · Női NB I
+DESCRIPTION:Opponent report\, Szent Mihaly KFT:\nhttps://womenfootballscout
+ ing.com/?lig=UNG1&bolum=rakip&takim=Szent%20Mihaly%20KFT&karsi=Gy%C5%91ri%
+ 20ETO%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Szent%20M
+ ihaly%20KFT&karsi=Gy%C5%91ri%20ETO%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Győri ETO FC - Szent Mihaly KFT
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-1875-mtk-hungaria-gyori-eto-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:MTK Hungaria - Győri ETO FC · Női NB I
+DESCRIPTION:Opponent report\, MTK Hungaria:\nhttps://womenfootballscouting.
+ com/?lig=UNG1&bolum=rakip&takim=MTK%20Hungaria&karsi=Gy%C5%91ri%20ETO%20FC
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=MTK%20Hun
+ garia&karsi=Gy%C5%91ri%20ETO%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:MTK Hungaria - Győri ETO FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-1875-gyori-eto-fc-szekszardi-ufc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Győri ETO FC - Szekszárdi UFC · Női NB I
+DESCRIPTION:Opponent report\, Szekszárdi UFC:\nhttps://womenfootballscouti
+ ng.com/?lig=UNG1&bolum=rakip&takim=Szeksz%C3%A1rdi%20UFC&karsi=Gy%C5%91ri%
+ 20ETO%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Szeksz%C3
+ %A1rdi%20UFC&karsi=Gy%C5%91ri%20ETO%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Győri ETO FC - Szekszárdi UFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-1875-pecsi-mecsek-fc-gyori-eto-fc@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Pécsi Mecsek FC - Győri ETO FC · Női NB I
+DESCRIPTION:Opponent report\, Pécsi Mecsek FC:\nhttps://womenfootballscout
+ ing.com/?lig=UNG1&bolum=rakip&takim=P%C3%A9csi%20Mecsek%20FC&karsi=Gy%C5%9
+ 1ri%20ETO%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=P%C3%A9cs
+ i%20Mecsek%20FC&karsi=Gy%C5%91ri%20ETO%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Pécsi Mecsek FC - Győri ETO FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-1875-taksony-se-gyori-eto-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Taksony SE - Győri ETO FC · Női NB I
+DESCRIPTION:Opponent report\, Taksony SE:\nhttps://womenfootballscouting.co
+ m/?lig=UNG1&bolum=rakip&takim=Taksony%20SE&karsi=Gy%C5%91ri%20ETO%20FC&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Taksony%2
+ 0SE&karsi=Gy%C5%91ri%20ETO%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Taksony SE - Győri ETO FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-1875-gyori-eto-fc-ujpest-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Győri ETO FC - Újpest FC · Női NB I
+DESCRIPTION:Opponent report\, Újpest FC:\nhttps://womenfootballscouting.co
+ m/?lig=UNG1&bolum=rakip&takim=%C3%9Ajpest%20FC&karsi=Gy%C5%91ri%20ETO%20FC
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=%C3%9Ajpe
+ st%20FC&karsi=Gy%C5%91ri%20ETO%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Győri ETO FC - Újpest FC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

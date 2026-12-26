@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sparta Praha maçları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-cze1-322-sparta-praha-fc-viktoria-plzen@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Sparta Praha - FC Viktoria Plzeň · 1. liga žen
+DESCRIPTION:1. liga žen\, lig sayfası:\nhttps://womenfootballscouting.com
+ /?lig=CZE1&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footba
+ ll Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sparta Praha - FC Viktoria Plzeň
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,286 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wolverhampton Wanderers matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-sunderland-afc-wolverhampton-wanderers@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Sunderland AFC - Wolverhampton Wanderers · Women's Super League 2
+DESCRIPTION:Opponent report\, Sunderland AFC:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Sunderland%20AFC&karsi=Wolverhampton%20W
+ anderers&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sunderlan
+ d%20AFC&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sunderland AFC - Wolverhampton Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-wolverhampton-wanderers-leicester-city@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Wolverhampton Wanderers - Leicester City · Women's Super League 2
+DESCRIPTION:Opponent report\, Leicester City:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Leicester%20City&karsi=Wolverhampton%20W
+ anderers&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Leicester
+ %20City&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wolverhampton Wanderers - Leicester City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-wolverhampton-wanderers-newcastle-united@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Wolverhampton Wanderers - Newcastle United · Women's Super Leagu
+ e 2
+DESCRIPTION:Opponent report\, Newcastle United:\nhttps://womenfootballscout
+ ing.com/?lig=ENG2&bolum=rakip&takim=Newcastle%20United&karsi=Wolverhampton
+ %20Wanderers&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Newcastle
+ %20United&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wolverhampton Wanderers - Newcastle United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-watford-fc-wolverhampton-wanderers@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watford FC - Wolverhampton Wanderers · Women's Super League 2
+DESCRIPTION:Opponent report\, Watford FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG2&bolum=rakip&takim=Watford%20FC&karsi=Wolverhampton%20Wanderers
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Watford%2
+ 0FC&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Watford FC - Wolverhampton Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-wolverhampton-wanderers-sunderland-afc@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Wolverhampton Wanderers - Sunderland AFC · Women's Super League 2
+DESCRIPTION:Opponent report\, Sunderland AFC:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Sunderland%20AFC&karsi=Wolverhampton%20W
+ anderers&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sunderlan
+ d%20AFC&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wolverhampton Wanderers - Sunderland AFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-durham-women-fc-wolverhampton-wanderers@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Durham Women FC - Wolverhampton Wanderers · Women's Super League 2
+DESCRIPTION:Opponent report\, Durham Women FC:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG2&bolum=rakip&takim=Durham%20Women%20FC&karsi=Wolverhampton
+ %20Wanderers&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Durham%20
+ Women%20FC&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Durham Women FC - Wolverhampton Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-leicester-city-wolverhampton-wanderers@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Leicester City - Wolverhampton Wanderers · Women's Super League 2
+DESCRIPTION:Opponent report\, Leicester City:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Leicester%20City&karsi=Wolverhampton%20W
+ anderers&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Leicester
+ %20City&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Leicester City - Wolverhampton Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-wolverhampton-wanderers-bristol-city@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Wolverhampton Wanderers - Bristol City · Women's Super League 2
+DESCRIPTION:Opponent report\, Bristol City:\nhttps://womenfootballscouting.
+ com/?lig=ENG2&bolum=rakip&takim=Bristol%20City&karsi=Wolverhampton%20Wande
+ rers&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Bristol%2
+ 0City&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wolverhampton Wanderers - Bristol City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-burnley-fc-wolverhampton-wanderers@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Burnley FC - Wolverhampton Wanderers · Women's Super League 2
+DESCRIPTION:Opponent report\, Burnley FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG2&bolum=rakip&takim=Burnley%20FC&karsi=Wolverhampton%20Wanderers
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Burnley%2
+ 0FC&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Burnley FC - Wolverhampton Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-wolverhampton-wanderers-southampton-fc@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Wolverhampton Wanderers - Southampton FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Southampton FC:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Southampton%20FC&karsi=Wolverhampton%20W
+ anderers&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Southampt
+ on%20FC&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wolverhampton Wanderers - Southampton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-sheffield-united-wolverhampton-wanderers@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Sheffield United - Wolverhampton Wanderers · Women's Super Leagu
+ e 2
+DESCRIPTION:Opponent report\, Sheffield United:\nhttps://womenfootballscout
+ ing.com/?lig=ENG2&bolum=rakip&takim=Sheffield%20United&karsi=Wolverhampton
+ %20Wanderers&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sheffield
+ %20United&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sheffield United - Wolverhampton Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-nottingham-forest-wolverhampton-wanderers@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Nottingham Forest - Wolverhampton Wanderers · Women's Super Leagu
+ e 2
+DESCRIPTION:Opponent report\, Nottingham Forest:\nhttps://womenfootballscou
+ ting.com/?lig=ENG2&bolum=rakip&takim=Nottingham%20Forest&karsi=Wolverhampt
+ on%20Wanderers&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Nottingha
+ m%20Forest&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nottingham Forest - Wolverhampton Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-430-wolverhampton-wanderers-ipswich-town@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Wolverhampton Wanderers - Ipswich Town · Women's Super League 2
+DESCRIPTION:Opponent report\, Ipswich Town:\nhttps://womenfootballscouting.
+ com/?lig=ENG2&bolum=rakip&takim=Ipswich%20Town&karsi=Wolverhampton%20Wande
+ rers&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Ipswich%2
+ 0Town&karsi=Wolverhampton%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wolverhampton Wanderers - Ipswich Town
+END:VALARM
+END:VEVENT
+END:VCALENDAR

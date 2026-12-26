@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:First Vienna FC 1894 matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-a1-5299-skn-st-polten-frauen-first-vienna-fc-1894@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:SKN St. Pölten Frauen - First Vienna FC 1894 · ÖFB Frauen-Bundes
+ liga
+DESCRIPTION:Opponent report\, SKN St. Pölten Frauen:\nhttps://womenfootbal
+ lscouting.com/?lig=A1&bolum=rakip&takim=SKN%20St.%20P%C3%B6lten%20Frauen&k
+ arsi=First%20Vienna%20FC%201894&dil=EN&ref=takvim\n\nOpen the link befor
+ e the match and you get the latest data. The match day may change.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SKN%20St.%2
+ 0P%C3%B6lten%20Frauen&karsi=First%20Vienna%20FC%201894&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SKN St. Pölten Frauen - First Vienna FC 1894
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-5299-first-vienna-fc-1894-scr-altach@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:First Vienna FC 1894 - SCR Altach · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, SCR Altach:\nhttps://womenfootballscouting.co
+ m/?lig=A1&bolum=rakip&takim=SCR%20Altach&karsi=First%20Vienna%20FC%201894&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SCR%20Altac
+ h&karsi=First%20Vienna%20FC%201894&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:First Vienna FC 1894 - SCR Altach
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-5299-lask-first-vienna-fc-1894@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:LASK - First Vienna FC 1894 · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, LASK:\nhttps://womenfootballscouting.com/?lig
+ =A1&bolum=rakip&takim=LASK&karsi=First%20Vienna%20FC%201894&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The mat
+ ch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=LASK&karsi=
+ First%20Vienna%20FC%201894&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:LASK - First Vienna FC 1894
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-5299-first-vienna-fc-1894-red-bull-salzburg@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:First Vienna FC 1894 - Red Bull Salzburg · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Red Bull Salzburg:\nhttps://womenfootballscou
+ ting.com/?lig=A1&bolum=rakip&takim=Red%20Bull%20Salzburg&karsi=First%20Vie
+ nna%20FC%201894&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=Red%20Bull%
+ 20Salzburg&karsi=First%20Vienna%20FC%201894&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:First Vienna FC 1894 - Red Bull Salzburg
+END:VALARM
+END:VEVENT
+END:VCALENDAR

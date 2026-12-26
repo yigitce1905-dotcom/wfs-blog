@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Elfen Saitama maçları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-as-elfen-saitama-albirex-niigata@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:AS Elfen Saitama - Albirex Niigata · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Elfen Saitama - Albirex Niigata
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-as-elfen-saitama-urawa-reds-diamonds@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:AS Elfen Saitama - Urawa Reds Diamonds · WE League
+DESCRIPTION:Rakip raporu\, Urawa Reds Diamonds:\nhttps://womenfootballscout
+ ing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
+ eds%20Diamonds&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Elfen Saitama - Urawa Reds Diamonds
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-as-elfen-saitama-ntv-beleza@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:AS Elfen Saitama - NTV Beleza · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Elfen Saitama - NTV Beleza
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-inac-kobe-leonessa-as-elfen-saitama@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:INAC Kobe Leonessa - AS Elfen Saitama · WE League
+DESCRIPTION:Rakip raporu\, INAC Kobe Leonessa:\nhttps://womenfootballscouti
+ ng.com/?lig=JAPW&bolum=rakip&takim=INAC%20Kobe%20Leonessa&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=INAC%20Ko
+ be%20Leonessa&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:INAC Kobe Leonessa - AS Elfen Saitama
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-as-elfen-saitama-nojima-stella-kanagawa@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:AS Elfen Saitama - Nojima Stella Kanagawa · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Elfen Saitama - Nojima Stella Kanagawa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-ac-nagano-parceiro-as-elfen-saitama@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:AC Nagano Parceiro - AS Elfen Saitama · WE League
+DESCRIPTION:Rakip raporu\, AC Nagano Parceiro:\nhttps://womenfootballscouti
+ ng.com/?lig=JAPW&bolum=rakip&takim=AC%20Nagano%20Parceiro&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=AC%20Naga
+ no%20Parceiro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AC Nagano Parceiro - AS Elfen Saitama
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-as-elfen-saitama-rb-omiya-ardija-women@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:AS Elfen Saitama - RB Omiya Ardija Women · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Elfen Saitama - RB Omiya Ardija Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-jef-united-ichihara-chiba-as-elfen-saitama@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:JEF United Ichihara Chiba - AS Elfen Saitama · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:JEF United Ichihara Chiba - AS Elfen Saitama
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-mynavi-sendai-as-elfen-saitama@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Mynavi Sendai - AS Elfen Saitama · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Mynavi Sendai - AS Elfen Saitama
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-as-elfen-saitama-cerezo-osaka@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:AS Elfen Saitama - Cerezo Osaka · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Elfen Saitama - Cerezo Osaka
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1117-sanfrecce-hiroshima-regina-as-elfen-saitama@womenfoot
+ ballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Sanfrecce Hiroshima Regina - AS Elfen Saitama · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sanfrecce Hiroshima Regina - AS Elfen Saitama
+END:VALARM
+END:VEVENT
+END:VCALENDAR

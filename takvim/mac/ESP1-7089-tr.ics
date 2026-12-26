@@ -1,0 +1,361 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Deportivo Alavés Gloriosas maçları ve rakip raporları (WFS
+ )
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-fc-badalona-women-deportivo-alaves-gloriosas@womenfoo
+ tballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:FC Badalona Women - Deportivo Alavés Gloriosas · Liga F
+DESCRIPTION:Rakip raporu\, FC Badalona Women:\nhttps://womenfootballscoutin
+ g.com/?lig=ESP1&bolum=rakip&takim=FC%20Badalona%20Women&karsi=Deportivo%20
+ Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Bada
+ lona%20Women&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Badalona Women - Deportivo Alavés Gloriosas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-madrid-cff@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deportivo Alavés Gloriosas - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, Madrid CFF:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Madrid%20CFF&karsi=Deportivo%20Alav%C3%A9s%20Gl
+ oriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Madrid%20
+ CFF&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Deportivo Alavés Gloriosas - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-granada-cf-deportivo-alaves-gloriosas@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Granada CF - Deportivo Alavés Gloriosas · Liga F
+DESCRIPTION:Rakip raporu\, Granada CF:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Granada%20CF&karsi=Deportivo%20Alav%C3%A9s%20Gl
+ oriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Granada%2
+ 0CF&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Granada CF - Deportivo Alavés Gloriosas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-club-atletico-de-madrid@wo
+ menfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deportivo Alavés Gloriosas - Club Atlético de Madrid · Liga F
+DESCRIPTION:Rakip raporu\, Club Atlético de Madrid:\nhttps://womenfootball
+ scouting.com/?lig=ESP1&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20Madri
+ d&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim\n\nLinki ma
+ çtan önce açın\, rapor son verilerle gelir. Maç günü değişebilir.
+ \nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20Madrid&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR
+ &ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Deportivo Alavés Gloriosas - Club Atlético de Madrid
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-valencia-feminas-club-de-futbol-deportivo-alaves-glor
+ iosas@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Valencia Féminas Club de Fútbol - Deportivo Alavés Gloriosa
+ s · Liga F
+DESCRIPTION:Rakip raporu\, Valencia Féminas Club de Fútbol:\nhttps://wome
+ nfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9minas%
+ 20Club%20de%20F%C3%BAtbol&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR
+ &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
+ 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=Deportivo%20Alav%C3%A9s%20G
+ loriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valencia Féminas Club de Fútbol - Deportivo Alavés Gloriosas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-rcd-espanyol-barcelona@wom
+ enfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Deportivo Alavés Gloriosas - RCD Espanyol Barcelona · Liga F
+DESCRIPTION:Rakip raporu\, RCD Espanyol Barcelona:\nhttps://womenfootballsc
+ outing.com/?lig=ESP1&bolum=rakip&takim=RCD%20Espanyol%20Barcelona&karsi=De
+ portivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önc
+ e açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RCD%20Esp
+ anyol%20Barcelona&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=tak
+ vim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Deportivo Alavés Gloriosas - RCD Espanyol Barcelona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-cd-tenerife-femenino@women
+ footballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Deportivo Alavés Gloriosas - CD Tenerife Femenino · Liga F
+DESCRIPTION:Rakip raporu\, CD Tenerife Femenino:\nhttps://womenfootballscou
+ ting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tenerife%20Femenino&karsi=Deport
+ ivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önce aç
+ ın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footb
+ all Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvi
+ m
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Deportivo Alavés Gloriosas - CD Tenerife Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-fc-barcelona-deportivo-alaves-gloriosas@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:FC Barcelona - Deportivo Alavés Gloriosas · Liga F
+DESCRIPTION:Rakip raporu\, FC Barcelona:\nhttps://womenfootballscouting.com
+ /?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=Deportivo%20Alav%C3%A9s%
+ 20Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Barc
+ elona&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Barcelona - Deportivo Alavés Gloriosas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-logrono-united@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Deportivo Alavés Gloriosas - Logroño United · Liga F
+DESCRIPTION:Rakip raporu\, Logroño United:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=Logro%C3%B1o%20United&karsi=Deportivo%20Al
+ av%C3%A9s%20Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, ra
+ por son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scou
+ ting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Logro%C3%
+ B1o%20United&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Deportivo Alavés Gloriosas - Logroño United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-sd-eibar-deportivo-alaves-gloriosas@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:SD Éibar - Deportivo Alavés Gloriosas · Liga F
+DESCRIPTION:Rakip raporu\, SD Éibar:\nhttps://womenfootballscouting.com/?l
+ ig=ESP1&bolum=rakip&takim=SD%20%C3%89ibar&karsi=Deportivo%20Alav%C3%A9s%20
+ Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20%C3%
+ 89ibar&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SD Éibar - Deportivo Alavés Gloriosas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-rc-deportivo-a-coruna@wome
+ nfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Deportivo Alavés Gloriosas - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, RC Deportivo A Coruña:\nhttps://womenfootballsc
+ outing.com/?lig=ESP1&bolum=rakip&takim=RC%20Deportivo%20A%20Coru%C3%B1a&ka
+ rsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim\n\nLinki maçta
+ n önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWo
+ men's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RC%20Depo
+ rtivo%20A%20Coru%C3%B1a&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&r
+ ef=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Deportivo Alavés Gloriosas - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-real-sociedad-deportivo-alaves-gloriosas@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Real Sociedad - Deportivo Alavés Gloriosas · Liga F
+DESCRIPTION:Rakip raporu\, Real Sociedad:\nhttps://womenfootballscouting.co
+ m/?lig=ESP1&bolum=rakip&takim=Real%20Sociedad&karsi=Deportivo%20Alav%C3%A9
+ s%20Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20So
+ ciedad&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad - Deportivo Alavés Gloriosas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-athletic-bilbao@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Deportivo Alavés Gloriosas - Athletic Bilbao · Liga F
+DESCRIPTION:Rakip raporu\, Athletic Bilbao:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=Athletic%20Bilbao&karsi=Deportivo%20Alav%C
+ 3%A9s%20Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Athletic%
+ 20Bilbao&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Deportivo Alavés Gloriosas - Athletic Bilbao
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-f-c-sevilla-deportivo-alaves-gloriosas@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:F.C. Sevilla - Deportivo Alavés Gloriosas · Liga F
+DESCRIPTION:Rakip raporu\, F.C. Sevilla:\nhttps://womenfootballscouting.com
+ /?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=Deportivo%20Alav%C3%A9s%
+ 20Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
+ villa&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - Deportivo Alavés Gloriosas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-fc-badalona-women@womenfoo
+ tballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Deportivo Alavés Gloriosas - FC Badalona Women · Liga F
+DESCRIPTION:Rakip raporu\, FC Badalona Women:\nhttps://womenfootballscoutin
+ g.com/?lig=ESP1&bolum=rakip&takim=FC%20Badalona%20Women&karsi=Deportivo%20
+ Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Bada
+ lona%20Women&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Deportivo Alavés Gloriosas - FC Badalona Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7089-real-madrid-deportivo-alaves-gloriosas@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Real Madrid - Deportivo Alavés Gloriosas · Liga F
+DESCRIPTION:Rakip raporu\, Real Madrid:\nhttps://womenfootballscouting.com/
+ ?lig=ESP1&bolum=rakip&takim=Real%20Madrid&karsi=Deportivo%20Alav%C3%A9s%20
+ Gloriosas&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20Ma
+ drid&karsi=Deportivo%20Alav%C3%A9s%20Gloriosas&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Madrid - Deportivo Alavés Gloriosas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,325 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Şile Bilgidoğa maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-yuksekovaspor@womenfootballs
+ couting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Şile Bilgidoğa - Yüksekovaspor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Yüksekovaspor:\nhttps://blog.womenfootballscout
+ ing.com/ligler/turkiye-kadin-super-ligi/yuksekovaspor/?ref=takvim#nasil-oy
+ nuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ yuksekovaspor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Şile Bilgidoğa - Yüksekovaspor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-haymana-sile-bilgidoga@womenfootballscoutin
+ g.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Haymana - Şile Bilgidoğa · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Haymana:\nhttps://blog.womenfootballscouting.com
+ /ligler/turkiye-kadin-super-ligi/haymana/?ref=takvim#nasil-oynuyor\n\nLink
+ i maçtan önce açın\, rapor son verilerle gelir. Maç günü değişebi
+ lir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ haymana/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Haymana - Şile Bilgidoğa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-fenerbahce@womenfootballscou
+ ting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Şile Bilgidoğa - Fenerbahçe · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Fenerbahçe:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/fenerbahce/?ref=takvim#nasil-oynuyor
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ fenerbahce/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Şile Bilgidoğa - Fenerbahçe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-giresun-sanayi-sile-bilgidoga@womenfootball
+ scouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Giresun Sanayi - Şile Bilgidoğa · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Giresun Sanayi:\nhttps://blog.womenfootballscout
+ ing.com/ligler/turkiye-kadin-super-ligi/giresun-sanayispor/?ref=takvim#nas
+ il-oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ giresun-sanayispor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Giresun Sanayi - Şile Bilgidoğa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-kayserispor@womenfootballsco
+ uting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Şile Bilgidoğa - Kayserispor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Kayserispor:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/kayseri-kadin-fk/?ref=takvim#nasil-oy
+ nuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ kayseri-kadin-fk/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Şile Bilgidoğa - Kayserispor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-bakirkoy-yenimahalle-sile-bilgidoga@womenfo
+ otballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Bakırköy Yenimahalle - Şile Bilgidoğa · Kadın Futbol Süper L
+ igi
+DESCRIPTION:Rakip raporu\, Bakırköy Yenimahalle:\nhttps://blog.womenfootb
+ allscouting.com/ligler/turkiye-kadin-super-ligi/bakirkoy/?ref=takvim#nasil
+ -oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ bakirkoy/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bakırköy Yenimahalle - Şile Bilgidoğa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-galatasaray@womenfootballsco
+ uting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Şile Bilgidoğa - Galatasaray · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Galatasaray:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/galatasaray/?ref=takvim#nasil-oynuyor
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ galatasaray/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Şile Bilgidoğa - Galatasaray
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-abb-fomget-sile-bilgidoga@womenfootballscou
+ ting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:ABB Fomget - Şile Bilgidoğa · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, ABB Fomget:\nhttps://blog.womenfootballscouting.
+ com/ligler/turkiye-kadin-super-ligi/abb-fomget/?ref=takvim#nasil-oynuyor\n
+ \nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü değ
+ işebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ abb-fomget/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ABB Fomget - Şile Bilgidoğa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-hakkarigucu@womenfootballsco
+ uting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Şile Bilgidoğa - Hakkarigücü · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Hakkarigücü:\nhttps://blog.womenfootballscouti
+ ng.com/ligler/turkiye-kadin-super-ligi/hakkarigucu/?ref=takvim#nasil-oynuy
+ or\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ hakkarigucu/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Şile Bilgidoğa - Hakkarigücü
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-trabzonspor-sile-bilgidoga@womenfootballsco
+ uting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Trabzonspor - Şile Bilgidoğa · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Trabzonspor:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/trabzonspor/?ref=takvim#nasil-oynuyor
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ trabzonspor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Trabzonspor - Şile Bilgidoğa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-sultanbeyli-gucu@womenfootba
+ llscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Şile Bilgidoğa - Sultanbeyli Gücü · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Sultanbeyli Gücü:\nhttps://blog.womenfootballs
+ couting.com/ligler/turkiye-kadin-super-ligi/sultanbeyligucu/?ref=takvim#na
+ sil-oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ sultanbeyligucu/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Şile Bilgidoğa - Sultanbeyli Gücü
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-amed-sportif-sile-bilgidoga@womenfootballsc
+ outing.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Amed Sportif - Şile Bilgidoğa · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Amed Sportif:\nhttps://blog.womenfootballscoutin
+ g.com/ligler/turkiye-kadin-super-ligi/amed/?ref=takvim#nasil-oynuyor\n\nLi
+ nki maçtan önce açın\, rapor son verilerle gelir. Maç günü değişe
+ bilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ amed/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Amed Sportif - Şile Bilgidoğa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-1207-antalya@womenfootballsc
+ outing.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Şile Bilgidoğa - 1207 Antalya · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, 1207 Antalya:\nhttps://blog.womenfootballscoutin
+ g.com/ligler/turkiye-kadin-super-ligi/1207-antalyaspor/?ref=takvim#nasil-o
+ ynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ 1207-antalyaspor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Şile Bilgidoğa - 1207 Antalya
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-besiktas@womenfootballscouti
+ ng.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Şile Bilgidoğa - Beşiktaş · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Beşiktaş:\nhttps://blog.womenfootballscouting.
+ com/ligler/turkiye-kadin-super-ligi/besiktas/?ref=takvim#nasil-oynuyor\n\n
+ Linki maçtan önce açın\, rapor son verilerle gelir. Maç günü deği
+ şebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ besiktas/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Şile Bilgidoğa - Beşiktaş
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-sile-bilgidoga-unye-sile-bilgidoga@womenfootballscouting.c
+ om
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Ünye - Şile Bilgidoğa · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Ünye:\nhttps://blog.womenfootballscouting.com/l
+ igler/turkiye-kadin-super-ligi/unye/?ref=takvim#nasil-oynuyor\n\nLinki ma
+ çtan önce açın\, rapor son verilerle gelir. Maç günü değişebilir.
+ \nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ unye/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ünye - Şile Bilgidoğa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

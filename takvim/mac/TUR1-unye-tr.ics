@@ -1,0 +1,309 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ünye maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-besiktas-unye@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Beşiktaş - Ünye · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Beşiktaş:\nhttps://blog.womenfootballscouting.
+ com/ligler/turkiye-kadin-super-ligi/besiktas/?ref=takvim#nasil-oynuyor\n\n
+ Linki maçtan önce açın\, rapor son verilerle gelir. Maç günü deği
+ şebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ besiktas/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Beşiktaş - Ünye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-unye-sultanbeyli-gucu@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Ünye - Sultanbeyli Gücü · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Sultanbeyli Gücü:\nhttps://blog.womenfootballs
+ couting.com/ligler/turkiye-kadin-super-ligi/sultanbeyligucu/?ref=takvim#na
+ sil-oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ sultanbeyligucu/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ünye - Sultanbeyli Gücü
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-yuksekovaspor-unye@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Yüksekovaspor - Ünye · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Yüksekovaspor:\nhttps://blog.womenfootballscout
+ ing.com/ligler/turkiye-kadin-super-ligi/yuksekovaspor/?ref=takvim#nasil-oy
+ nuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ yuksekovaspor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Yüksekovaspor - Ünye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-haymana-unye@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Haymana - Ünye · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Haymana:\nhttps://blog.womenfootballscouting.com
+ /ligler/turkiye-kadin-super-ligi/haymana/?ref=takvim#nasil-oynuyor\n\nLink
+ i maçtan önce açın\, rapor son verilerle gelir. Maç günü değişebi
+ lir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ haymana/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Haymana - Ünye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-unye-fenerbahce@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Ünye - Fenerbahçe · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Fenerbahçe:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/fenerbahce/?ref=takvim#nasil-oynuyor
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ fenerbahce/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ünye - Fenerbahçe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-giresun-sanayi-unye@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Giresun Sanayi - Ünye · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Giresun Sanayi:\nhttps://blog.womenfootballscout
+ ing.com/ligler/turkiye-kadin-super-ligi/giresun-sanayispor/?ref=takvim#nas
+ il-oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ giresun-sanayispor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Giresun Sanayi - Ünye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-unye-kayserispor@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ünye - Kayserispor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Kayserispor:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/kayseri-kadin-fk/?ref=takvim#nasil-oy
+ nuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ kayseri-kadin-fk/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ünye - Kayserispor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-bakirkoy-yenimahalle-unye@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Bakırköy Yenimahalle - Ünye · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Bakırköy Yenimahalle:\nhttps://blog.womenfootb
+ allscouting.com/ligler/turkiye-kadin-super-ligi/bakirkoy/?ref=takvim#nasil
+ -oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ bakirkoy/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bakırköy Yenimahalle - Ünye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-unye-galatasaray@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Ünye - Galatasaray · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Galatasaray:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/galatasaray/?ref=takvim#nasil-oynuyor
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ galatasaray/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ünye - Galatasaray
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-abb-fomget-unye@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:ABB Fomget - Ünye · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, ABB Fomget:\nhttps://blog.womenfootballscouting.
+ com/ligler/turkiye-kadin-super-ligi/abb-fomget/?ref=takvim#nasil-oynuyor\n
+ \nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü değ
+ işebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ abb-fomget/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ABB Fomget - Ünye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-unye-1207-antalya@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Ünye - 1207 Antalya · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, 1207 Antalya:\nhttps://blog.womenfootballscoutin
+ g.com/ligler/turkiye-kadin-super-ligi/1207-antalyaspor/?ref=takvim#nasil-o
+ ynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ 1207-antalyaspor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ünye - 1207 Antalya
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-trabzonspor-unye@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Trabzonspor - Ünye · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Trabzonspor:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/trabzonspor/?ref=takvim#nasil-oynuyor
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ trabzonspor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Trabzonspor - Ünye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-unye-hakkarigucu@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Ünye - Hakkarigücü · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Hakkarigücü:\nhttps://blog.womenfootballscouti
+ ng.com/ligler/turkiye-kadin-super-ligi/hakkarigucu/?ref=takvim#nasil-oynuy
+ or\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ hakkarigucu/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ünye - Hakkarigücü
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-amed-sportif-unye@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Amed Sportif - Ünye · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Amed Sportif:\nhttps://blog.womenfootballscoutin
+ g.com/ligler/turkiye-kadin-super-ligi/amed/?ref=takvim#nasil-oynuyor\n\nLi
+ nki maçtan önce açın\, rapor son verilerle gelir. Maç günü değişe
+ bilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ amed/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Amed Sportif - Ünye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-unye-unye-sile-bilgidoga@womenfootballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Ünye - Şile Bilgidoğa · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Şile Bilgidoğa:\nhttps://blog.womenfootballsco
+ uting.com/ligler/turkiye-kadin-super-ligi/sile-bilgidoga/?ref=takvim#nasil
+ -oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ sile-bilgidoga/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ünye - Şile Bilgidoğa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

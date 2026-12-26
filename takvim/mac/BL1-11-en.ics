@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1. FC Union Berlin matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-fc-bayern-munich-1-fc-union-berlin@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:FC Bayern Munich - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, FC Bayern Munich:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=FC%20Bayern%20Munich&karsi=1.%20FC%20Un
+ ion%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=FC%20Bayer
+ n%20Munich&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Bayern Munich - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-1-fc-union-berlin-sc-freiburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:1. FC Union Berlin - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, SC Freiburg:\nhttps://womenfootballscouting.c
+ om/?lig=BL1&bolum=rakip&takim=SC%20Freiburg&karsi=1.%20FC%20Union%20Berlin
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=SC%20Freib
+ urg&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Union Berlin - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-eintracht-frankfurt-1-fc-union-berlin@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Eintracht Frankfurt - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Eintracht Frankfurt:\nhttps://womenfootballsc
+ outing.com/?lig=BL1&bolum=rakip&takim=Eintracht%20Frankfurt&karsi=1.%20FC%
+ 20Union%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and y
+ ou get the latest data. The match day may change.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Eintracht%
+ 20Frankfurt&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-1-fc-union-berlin-1-fc-koln@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:1. FC Union Berlin - 1. FC Köln · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Köln:\nhttps://womenfootballscouting.c
+ om/?lig=BL1&bolum=rakip&takim=1.%20FC%20K%C3%B6ln&karsi=1.%20FC%20Union%20
+ Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ K%C3%B6ln&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Union Berlin - 1. FC Köln
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-rasenballsport-leipzig-1-fc-union-berlin@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Rasenballsport Leipzig - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Rasenballsport Leipzig:\nhttps://womenfootbal
+ lscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=1.
+ %20FC%20Union%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
+ port%20Leipzig&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rasenballsport Leipzig - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-1-fc-union-berlin-vfb-stuttgart-1893@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:1. FC Union Berlin - VfB Stuttgart 1893 · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, VfB Stuttgart 1893:\nhttps://womenfootballsco
+ uting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stuttgart%201893&karsi=1.%20FC%
+ 20Union%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and y
+ ou get the latest data. The match day may change.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stut
+ tgart%201893&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Union Berlin - VfB Stuttgart 1893
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-1-fc-nuremberg-1-fc-union-berlin@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:1. FC Nuremberg - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Nuremberg:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=1.%20FC%20Unio
+ n%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Nuremberg&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Nuremberg - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-1-fc-union-berlin-hamburger-sv@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:1. FC Union Berlin - Hamburger SV · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Hamburger SV:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=Hamburger%20SV&karsi=1.%20FC%20Union%20Berl
+ in&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Hamburger%
+ 20SV&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Union Berlin - Hamburger SV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-1899-hoffenheim-1-fc-union-berlin@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:1899 Hoffenheim - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1899 Hoffenheim:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1899%20Hoffenheim&karsi=1.%20FC%20Union%
+ 20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1899%20Hof
+ fenheim&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-1-fc-union-berlin-werder-bremen@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:1. FC Union Berlin - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Werder Bremen:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=Werder%20Bremen&karsi=1.%20FC%20Union%20Be
+ rlin&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Werder%20B
+ remen&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Union Berlin - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-bayer-leverkusen-1-fc-union-berlin@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Bayer Leverkusen - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Bayer Leverkusen:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=Bayer%20Leverkusen&karsi=1.%20FC%20Unio
+ n%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Bayer%20Le
+ verkusen&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bayer Leverkusen - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-1-fsv-mainz-05-1-fc-union-berlin@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:1. FSV Mainz 05 - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FSV Mainz 05:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%20Mainz%2005&karsi=1.%20FC%20Un
+ ion%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%2
+ 0Mainz%2005&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FSV Mainz 05 - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-11-1-fc-union-berlin-vfl-wolfsburg@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:1. FC Union Berlin - VfL Wolfsburg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, VfL Wolfsburg:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=VfL%20Wolfsburg&karsi=1.%20FC%20Union%20Be
+ rlin&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfL%20Wolf
+ sburg&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Union Berlin - VfL Wolfsburg
+END:VALARM
+END:VEVENT
+END:VCALENDAR

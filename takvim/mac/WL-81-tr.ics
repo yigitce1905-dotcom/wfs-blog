@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Central Coast Mariners maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-adelaide-united-central-coast-mariners@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Adelaide United - Central Coast Mariners · A-League Women
+DESCRIPTION:Rakip raporu\, Adelaide United:\nhttps://womenfootballscouting.
+ com/?lig=WL&bolum=rakip&takim=Adelaide%20United&karsi=Central%20Coast%20Ma
+ riners&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Adelaide%20
+ United&karsi=Central%20Coast%20Mariners&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Adelaide United - Central Coast Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-central-coast-mariners-melbourne-city@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Central Coast Mariners - Melbourne City · A-League Women
+DESCRIPTION:Rakip raporu\, Melbourne City:\nhttps://womenfootballscouting.c
+ om/?lig=WL&bolum=rakip&takim=Melbourne%20City&karsi=Central%20Coast%20Mari
+ ners&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0City&karsi=Central%20Coast%20Mariners&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Central Coast Mariners - Melbourne City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-wellington-phoenix-fc-central-coast-mariners@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Wellington Phoenix FC - Central Coast Mariners · A-League Women
+DESCRIPTION:Rakip raporu\, Wellington Phoenix FC:\nhttps://womenfootballsco
+ uting.com/?lig=WL&bolum=rakip&takim=Wellington%20Phoenix%20FC&karsi=Centra
+ l%20Coast%20Mariners&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rap
+ or son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scout
+ ing
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Wellington%
+ 20Phoenix%20FC&karsi=Central%20Coast%20Mariners&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wellington Phoenix FC - Central Coast Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-melbourne-victory-central-coast-mariners@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Melbourne Victory - Central Coast Mariners · A-League Women
+DESCRIPTION:Rakip raporu\, Melbourne Victory:\nhttps://womenfootballscoutin
+ g.com/?lig=WL&bolum=rakip&takim=Melbourne%20Victory&karsi=Central%20Coast%
+ 20Mariners&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0Victory&karsi=Central%20Coast%20Mariners&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne Victory - Central Coast Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-central-coast-mariners-western-sydney-wanderers@womenfoot
+ ballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Central Coast Mariners - Western Sydney Wanderers · A-League Women
+DESCRIPTION:Rakip raporu\, Western Sydney Wanderers:\nhttps://womenfootball
+ scouting.com/?lig=WL&bolum=rakip&takim=Western%20Sydney%20Wanderers&karsi=
+ Central%20Coast%20Mariners&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Western%20S
+ ydney%20Wanderers&karsi=Central%20Coast%20Mariners&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Central Coast Mariners - Western Sydney Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-canberra-united-central-coast-mariners@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Canberra United - Central Coast Mariners · A-League Women
+DESCRIPTION:Rakip raporu\, Canberra United:\nhttps://womenfootballscouting.
+ com/?lig=WL&bolum=rakip&takim=Canberra%20United&karsi=Central%20Coast%20Ma
+ riners&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Canberra%20
+ United&karsi=Central%20Coast%20Mariners&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Canberra United - Central Coast Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-central-coast-mariners-newcastle-united-jets@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Central Coast Mariners - Newcastle United Jets · A-League Women
+DESCRIPTION:Rakip raporu\, Newcastle United Jets:\nhttps://womenfootballsco
+ uting.com/?lig=WL&bolum=rakip&takim=Newcastle%20United%20Jets&karsi=Centra
+ l%20Coast%20Mariners&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rap
+ or son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scout
+ ing
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Newcastle%2
+ 0United%20Jets&karsi=Central%20Coast%20Mariners&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Central Coast Mariners - Newcastle United Jets
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,281 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Newcastle United maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-ipswich-town-newcastle-united@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Ipswich Town - Newcastle United · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Ipswich Town:\nhttps://womenfootballscouting.com
+ /?lig=ENG2&bolum=rakip&takim=Ipswich%20Town&karsi=Newcastle%20United&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Ipswich%2
+ 0Town&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ipswich Town - Newcastle United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-newcastle-united-southampton-fc@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Newcastle United - Southampton FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Southampton FC:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Southampton%20FC&karsi=Newcastle%20United&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Southampt
+ on%20FC&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United - Southampton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-wolverhampton-wanderers-newcastle-united@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Wolverhampton Wanderers - Newcastle United · Women's Super Leagu
+ e 2
+DESCRIPTION:Rakip raporu\, Wolverhampton Wanderers:\nhttps://womenfootballs
+ couting.com/?lig=ENG2&bolum=rakip&takim=Wolverhampton%20Wanderers&karsi=Ne
+ wcastle%20United&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
+ on verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Wolverham
+ pton%20Wanderers&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wolverhampton Wanderers - Newcastle United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-leicester-city-newcastle-united@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Leicester City - Newcastle United · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Leicester City:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Leicester%20City&karsi=Newcastle%20United&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Leicester
+ %20City&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Leicester City - Newcastle United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-newcastle-united-nottingham-forest@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Newcastle United - Nottingham Forest · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Nottingham Forest:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Nottingham%20Forest&karsi=Newcastle%20Un
+ ited&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Nottingha
+ m%20Forest&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United - Nottingham Forest
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-southampton-fc-newcastle-united@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Southampton FC - Newcastle United · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Southampton FC:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Southampton%20FC&karsi=Newcastle%20United&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Southampt
+ on%20FC&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Southampton FC - Newcastle United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-newcastle-united-durham-women-fc@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Newcastle United - Durham Women FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Durham Women FC:\nhttps://womenfootballscouting.
+ com/?lig=ENG2&bolum=rakip&takim=Durham%20Women%20FC&karsi=Newcastle%20Unit
+ ed&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Durham%20
+ Women%20FC&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United - Durham Women FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-sheffield-united-newcastle-united@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Sheffield United - Newcastle United · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Sheffield United:\nhttps://womenfootballscouting
+ .com/?lig=ENG2&bolum=rakip&takim=Sheffield%20United&karsi=Newcastle%20Unit
+ ed&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sheffield
+ %20United&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sheffield United - Newcastle United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-newcastle-united-sunderland-afc@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Newcastle United - Sunderland AFC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Sunderland AFC:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Sunderland%20AFC&karsi=Newcastle%20United&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sunderlan
+ d%20AFC&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United - Sunderland AFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-watford-fc-newcastle-united@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Watford FC - Newcastle United · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Watford FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG2&bolum=rakip&takim=Watford%20FC&karsi=Newcastle%20United&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Watford%2
+ 0FC&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Watford FC - Newcastle United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-newcastle-united-ipswich-town@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Newcastle United - Ipswich Town · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Ipswich Town:\nhttps://womenfootballscouting.com
+ /?lig=ENG2&bolum=rakip&takim=Ipswich%20Town&karsi=Newcastle%20United&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Ipswich%2
+ 0Town&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United - Ipswich Town
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-burnley-fc-newcastle-united@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Burnley FC - Newcastle United · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Burnley FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG2&bolum=rakip&takim=Burnley%20FC&karsi=Newcastle%20United&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Burnley%2
+ 0FC&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Burnley FC - Newcastle United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-999-newcastle-united-bristol-city@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Newcastle United - Bristol City · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Bristol City:\nhttps://womenfootballscouting.com
+ /?lig=ENG2&bolum=rakip&takim=Bristol%20City&karsi=Newcastle%20United&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Bristol%2
+ 0City&karsi=Newcastle%20United&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United - Bristol City
+END:VALARM
+END:VEVENT
+END:VCALENDAR

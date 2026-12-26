@@ -1,0 +1,217 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting CP matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6224-rio-ave-fc-sporting-cp@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Rio Ave FC - Sporting CP · Liga BPI
+DESCRIPTION:Opponent report\, Rio Ave FC:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=Rio%20Ave%20FC&karsi=Sporting%20CP&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Rio%20Ave%
+ 20FC&karsi=Sporting%20CP&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rio Ave FC - Sporting CP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6224-vitoria-sport-clube-guimaraes-sporting-cp@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Vitória Sport Clube Guimarães - Sporting CP · Liga BPI
+DESCRIPTION:Opponent report\, Vitória Sport Clube Guimarães:\nhttps://wom
+ enfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20Sport%20C
+ lube%20Guimar%C3%A3es&karsi=Sporting%20CP&dil=EN&ref=takvim\n\nOpen the li
+ nk before the match and you get the latest data. The match day may change.
+ \nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3r
+ ia%20Sport%20Clube%20Guimar%C3%A3es&karsi=Sporting%20CP&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Vitória Sport Clube Guimarães - Sporting CP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6224-c-s-maritimo-sporting-cp@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:C.S. Marítimo - Sporting CP · Liga BPI
+DESCRIPTION:Opponent report\, C.S. Marítimo:\nhttps://womenfootballscoutin
+ g.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar%C3%ADtimo&karsi=Sporting%20CP&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar
+ %C3%ADtimo&karsi=Sporting%20CP&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:C.S. Marítimo - Sporting CP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6224-sporting-cp-sporting-clube-de-braga-feminino@womenfoot
+ ballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Sporting CP - Sporting Clube de Braga Feminino · Liga BPI
+DESCRIPTION:Opponent report\, Sporting Clube de Braga Feminino:\nhttps://wo
+ menfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%20Clube%20de%2
+ 0Braga%20Feminino&karsi=Sporting%20CP&dil=EN&ref=takvim\n\nOpen the link b
+ efore the match and you get the latest data. The match day may change.\nWo
+ men's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0Clube%20de%20Braga%20Feminino&karsi=Sporting%20CP&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting CP - Sporting Clube de Braga Feminino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6224-scu-torreense-sporting-cp@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:SCU Torreense - Sporting CP · Liga BPI
+DESCRIPTION:Opponent report\, SCU Torreense:\nhttps://womenfootballscouting
+ .com/?lig=LNF&bolum=rakip&takim=SCU%20Torreense&karsi=Sporting%20CP&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SCU%20Torr
+ eense&karsi=Sporting%20CP&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCU Torreense - Sporting CP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6224-sporting-cp-sl-benfica@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sporting CP - SL Benfica · Liga BPI
+DESCRIPTION:Opponent report\, SL Benfica:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=SL%20Benfica&karsi=Sporting%20CP&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SL%20Benfi
+ ca&karsi=Sporting%20CP&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting CP - SL Benfica
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6224-valadares-gaia-futebol-clube-sporting-cp@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Valadares Gaia Futebol Clube - Sporting CP · Liga BPI
+DESCRIPTION:Opponent report\, Valadares Gaia Futebol Clube:\nhttps://womenf
+ ootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%20Gaia%20Futebol%
+ 20Clube&karsi=Sporting%20CP&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%
+ 20Gaia%20Futebol%20Clube&karsi=Sporting%20CP&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valadares Gaia Futebol Clube - Sporting CP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6224-sporting-cp-fc-porto@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Sporting CP - FC Porto · Liga BPI
+DESCRIPTION:Opponent report\, FC Porto:\nhttps://womenfootballscouting.com/
+ ?lig=LNF&bolum=rakip&takim=FC%20Porto&karsi=Sporting%20CP&dil=EN&ref=takvi
+ m\n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=FC%20Porto
+ &karsi=Sporting%20CP&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting CP - FC Porto
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6224-racing-power-football-club-sporting-cp@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Racing Power Football Club - Sporting CP · Liga BPI
+DESCRIPTION:Opponent report\, Racing Power Football Club:\nhttps://womenfoo
+ tballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20Power%20Football%20C
+ lub&karsi=Sporting%20CP&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20P
+ ower%20Football%20Club&karsi=Sporting%20CP&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Racing Power Football Club - Sporting CP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6224-sporting-cp-rio-ave-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Sporting CP - Rio Ave FC · Liga BPI
+DESCRIPTION:Opponent report\, Rio Ave FC:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=Rio%20Ave%20FC&karsi=Sporting%20CP&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Rio%20Ave%
+ 20FC&karsi=Sporting%20CP&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting CP - Rio Ave FC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

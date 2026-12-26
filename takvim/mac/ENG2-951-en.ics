@@ -1,0 +1,277 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Durham Women FC matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-burnley-fc-durham-women-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Burnley FC - Durham Women FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Burnley FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG2&bolum=rakip&takim=Burnley%20FC&karsi=Durham%20Women%20FC&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Burnley%2
+ 0FC&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Burnley FC - Durham Women FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-durham-women-fc-bristol-city@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Durham Women FC - Bristol City · Women's Super League 2
+DESCRIPTION:Opponent report\, Bristol City:\nhttps://womenfootballscouting.
+ com/?lig=ENG2&bolum=rakip&takim=Bristol%20City&karsi=Durham%20Women%20FC&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Bristol%2
+ 0City&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Durham Women FC - Bristol City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-durham-women-fc-sheffield-united@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Durham Women FC - Sheffield United · Women's Super League 2
+DESCRIPTION:Opponent report\, Sheffield United:\nhttps://womenfootballscout
+ ing.com/?lig=ENG2&bolum=rakip&takim=Sheffield%20United&karsi=Durham%20Wome
+ n%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sheffield
+ %20United&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Durham Women FC - Sheffield United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-sunderland-afc-durham-women-fc@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Sunderland AFC - Durham Women FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Sunderland AFC:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Sunderland%20AFC&karsi=Durham%20Women%20
+ FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sunderlan
+ d%20AFC&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sunderland AFC - Durham Women FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-ipswich-town-durham-women-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Ipswich Town - Durham Women FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Ipswich Town:\nhttps://womenfootballscouting.
+ com/?lig=ENG2&bolum=rakip&takim=Ipswich%20Town&karsi=Durham%20Women%20FC&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Ipswich%2
+ 0Town&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ipswich Town - Durham Women FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-durham-women-fc-wolverhampton-wanderers@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Durham Women FC - Wolverhampton Wanderers · Women's Super League 2
+DESCRIPTION:Opponent report\, Wolverhampton Wanderers:\nhttps://womenfootba
+ llscouting.com/?lig=ENG2&bolum=rakip&takim=Wolverhampton%20Wanderers&karsi
+ =Durham%20Women%20FC&dil=EN&ref=takvim\n\nOpen the link before the match a
+ nd you get the latest data. The match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Wolverham
+ pton%20Wanderers&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Durham Women FC - Wolverhampton Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-newcastle-united-durham-women-fc@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Newcastle United - Durham Women FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Newcastle United:\nhttps://womenfootballscout
+ ing.com/?lig=ENG2&bolum=rakip&takim=Newcastle%20United&karsi=Durham%20Wome
+ n%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Newcastle
+ %20United&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United - Durham Women FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-durham-women-fc-leicester-city@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Durham Women FC - Leicester City · Women's Super League 2
+DESCRIPTION:Opponent report\, Leicester City:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Leicester%20City&karsi=Durham%20Women%20
+ FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Leicester
+ %20City&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Durham Women FC - Leicester City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-southampton-fc-durham-women-fc@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Southampton FC - Durham Women FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Southampton FC:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Southampton%20FC&karsi=Durham%20Women%20
+ FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Southampt
+ on%20FC&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Southampton FC - Durham Women FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-nottingham-forest-durham-women-fc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Nottingham Forest - Durham Women FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Nottingham Forest:\nhttps://womenfootballscou
+ ting.com/?lig=ENG2&bolum=rakip&takim=Nottingham%20Forest&karsi=Durham%20Wo
+ men%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Nottingha
+ m%20Forest&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nottingham Forest - Durham Women FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-durham-women-fc-watford-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Durham Women FC - Watford FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Watford FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG2&bolum=rakip&takim=Watford%20FC&karsi=Durham%20Women%20FC&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Watford%2
+ 0FC&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Durham Women FC - Watford FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-bristol-city-durham-women-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Bristol City - Durham Women FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Bristol City:\nhttps://womenfootballscouting.
+ com/?lig=ENG2&bolum=rakip&takim=Bristol%20City&karsi=Durham%20Women%20FC&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Bristol%2
+ 0City&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bristol City - Durham Women FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-951-durham-women-fc-burnley-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Durham Women FC - Burnley FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Burnley FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG2&bolum=rakip&takim=Burnley%20FC&karsi=Durham%20Women%20FC&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Burnley%2
+ 0FC&karsi=Durham%20Women%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Durham Women FC - Burnley FC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

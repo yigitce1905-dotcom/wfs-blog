@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ADO Den Haag maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-ered-26-fc-twente-ado-den-haag@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:FC Twente - ADO Den Haag · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, FC Twente:\nhttps://womenfootballscouting.com/?l
+ ig=Ered&bolum=rakip&takim=FC%20Twente&karsi=ADO%20Den%20Haag&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=FC%20Twen
+ te&karsi=ADO%20Den%20Haag&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Twente - ADO Den Haag
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-26-ado-den-haag-az-alkmaar@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:ADO Den Haag - AZ Alkmaar · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, AZ Alkmaar:\nhttps://womenfootballscouting.com/?
+ lig=Ered&bolum=rakip&takim=AZ%20Alkmaar&karsi=ADO%20Den%20Haag&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=AZ%20Alkm
+ aar&karsi=ADO%20Den%20Haag&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ADO Den Haag - AZ Alkmaar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-26-psv-eindhoven-ado-den-haag@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:PSV Eindhoven - ADO Den Haag · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, PSV Eindhoven:\nhttps://womenfootballscouting.co
+ m/?lig=Ered&bolum=rakip&takim=PSV%20Eindhoven&karsi=ADO%20Den%20Haag&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=PSV%20Ein
+ dhoven&karsi=ADO%20Den%20Haag&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:PSV Eindhoven - ADO Den Haag
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-26-ado-den-haag-fc-utrecht@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:ADO Den Haag - FC Utrecht · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, FC Utrecht:\nhttps://womenfootballscouting.com/?
+ lig=Ered&bolum=rakip&takim=FC%20Utrecht&karsi=ADO%20Den%20Haag&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=FC%20Utre
+ cht&karsi=ADO%20Den%20Haag&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ADO Den Haag - FC Utrecht
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-26-feyenoord-rotterdam-ado-den-haag@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Feyenoord Rotterdam - ADO Den Haag · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, Feyenoord Rotterdam:\nhttps://womenfootballscout
+ ing.com/?lig=Ered&bolum=rakip&takim=Feyenoord%20Rotterdam&karsi=ADO%20Den%
+ 20Haag&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=Feyenoord
+ %20Rotterdam&karsi=ADO%20Den%20Haag&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Feyenoord Rotterdam - ADO Den Haag
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-26-ado-den-haag-afc-ajax@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:ADO Den Haag - AFC Ajax · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, AFC Ajax:\nhttps://womenfootballscouting.com/?li
+ g=Ered&bolum=rakip&takim=AFC%20Ajax&karsi=ADO%20Den%20Haag&dil=TR&ref=takv
+ im\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=AFC%20Aja
+ x&karsi=ADO%20Den%20Haag&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ADO Den Haag - AFC Ajax
+END:VALARM
+END:VEVENT
+END:VCALENDAR

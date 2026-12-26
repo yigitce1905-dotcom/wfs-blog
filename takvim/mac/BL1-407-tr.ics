@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VfL Wolfsburg maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-vfl-wolfsburg-1-fc-nuremberg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:VfL Wolfsburg - 1. FC Nuremberg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Nuremberg:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=VfL%20Wolfsburg&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Nuremberg&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - 1. FC Nuremberg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-vfl-wolfsburg-bayer-leverkusen@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:VfL Wolfsburg - Bayer Leverkusen · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Bayer Leverkusen:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=Bayer%20Leverkusen&karsi=VfL%20Wolfsburg&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Bayer%20Le
+ verkusen&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - Bayer Leverkusen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-werder-bremen-vfl-wolfsburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Werder Bremen - VfL Wolfsburg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Werder Bremen:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=Werder%20Bremen&karsi=VfL%20Wolfsburg&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Werder%20B
+ remen&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Werder Bremen - VfL Wolfsburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-vfl-wolfsburg-vfb-stuttgart-1893@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:VfL Wolfsburg - VfB Stuttgart 1893 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, VfB Stuttgart 1893:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=VfB%20Stuttgart%201893&karsi=VfL%20Wolfs
+ burg&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stut
+ tgart%201893&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - VfB Stuttgart 1893
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-vfl-wolfsburg-1899-hoffenheim@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:VfL Wolfsburg - 1899 Hoffenheim · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1899 Hoffenheim:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1899%20Hoffenheim&karsi=VfL%20Wolfsburg&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1899%20Hof
+ fenheim&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - 1899 Hoffenheim
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-hamburger-sv-vfl-wolfsburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Hamburger SV - VfL Wolfsburg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Hamburger SV:\nhttps://womenfootballscouting.com
+ /?lig=BL1&bolum=rakip&takim=Hamburger%20SV&karsi=VfL%20Wolfsburg&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Hamburger%
+ 20SV&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hamburger SV - VfL Wolfsburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-vfl-wolfsburg-1-fsv-mainz-05@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:VfL Wolfsburg - 1. FSV Mainz 05 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FSV Mainz 05:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1.%20FSV%20Mainz%2005&karsi=VfL%20Wolfsburg
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%2
+ 0Mainz%2005&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - 1. FSV Mainz 05
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-1-fc-koln-vfl-wolfsburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:1. FC Köln - VfL Wolfsburg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Köln:\nhttps://womenfootballscouting.com/
+ ?lig=BL1&bolum=rakip&takim=1.%20FC%20K%C3%B6ln&karsi=VfL%20Wolfsburg&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ K%C3%B6ln&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Köln - VfL Wolfsburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-vfl-wolfsburg-eintracht-frankfurt@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:VfL Wolfsburg - Eintracht Frankfurt · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Eintracht Frankfurt:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=Eintracht%20Frankfurt&karsi=VfL%20Wolfs
+ burg&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Eintracht%
+ 20Frankfurt&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - Eintracht Frankfurt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-fc-bayern-munich-vfl-wolfsburg@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:FC Bayern Munich - VfL Wolfsburg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, FC Bayern Munich:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=FC%20Bayern%20Munich&karsi=VfL%20Wolfsburg
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=FC%20Bayer
+ n%20Munich&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Bayern Munich - VfL Wolfsburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-vfl-wolfsburg-rasenballsport-leipzig@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:VfL Wolfsburg - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Rasenballsport Leipzig:\nhttps://womenfootballsc
+ outing.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=VfL%2
+ 0Wolfsburg&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
+ port%20Leipzig&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-vfl-wolfsburg-sc-freiburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:VfL Wolfsburg - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SC Freiburg:\nhttps://womenfootballscouting.com/
+ ?lig=BL1&bolum=rakip&takim=SC%20Freiburg&karsi=VfL%20Wolfsburg&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=SC%20Freib
+ urg&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-407-1-fc-union-berlin-vfl-wolfsburg@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:1. FC Union Berlin - VfL Wolfsburg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Union Berlin:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Union%20Berlin&karsi=VfL%20Wol
+ fsburg&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Union%20Berlin&karsi=VfL%20Wolfsburg&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Union Berlin - VfL Wolfsburg
+END:VALARM
+END:VEVENT
+END:VCALENDAR

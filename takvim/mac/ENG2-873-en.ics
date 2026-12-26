@@ -1,0 +1,274 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bristol City matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-bristol-city-leicester-city@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Bristol City - Leicester City · Women's Super League 2
+DESCRIPTION:Opponent report\, Leicester City:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Leicester%20City&karsi=Bristol%20City&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Leicester
+ %20City&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bristol City - Leicester City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-durham-women-fc-bristol-city@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Durham Women FC - Bristol City · Women's Super League 2
+DESCRIPTION:Opponent report\, Durham Women FC:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG2&bolum=rakip&takim=Durham%20Women%20FC&karsi=Bristol%20Cit
+ y&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Durham%20
+ Women%20FC&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Durham Women FC - Bristol City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-southampton-fc-bristol-city@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Southampton FC - Bristol City · Women's Super League 2
+DESCRIPTION:Opponent report\, Southampton FC:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Southampton%20FC&karsi=Bristol%20City&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Southampt
+ on%20FC&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Southampton FC - Bristol City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-bristol-city-sheffield-united@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Bristol City - Sheffield United · Women's Super League 2
+DESCRIPTION:Opponent report\, Sheffield United:\nhttps://womenfootballscout
+ ing.com/?lig=ENG2&bolum=rakip&takim=Sheffield%20United&karsi=Bristol%20Cit
+ y&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sheffield
+ %20United&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bristol City - Sheffield United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-bristol-city-watford-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Bristol City - Watford FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Watford FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG2&bolum=rakip&takim=Watford%20FC&karsi=Bristol%20City&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Watford%2
+ 0FC&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bristol City - Watford FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-nottingham-forest-bristol-city@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Nottingham Forest - Bristol City · Women's Super League 2
+DESCRIPTION:Opponent report\, Nottingham Forest:\nhttps://womenfootballscou
+ ting.com/?lig=ENG2&bolum=rakip&takim=Nottingham%20Forest&karsi=Bristol%20C
+ ity&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Nottingha
+ m%20Forest&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nottingham Forest - Bristol City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-bristol-city-sunderland-afc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Bristol City - Sunderland AFC · Women's Super League 2
+DESCRIPTION:Opponent report\, Sunderland AFC:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Sunderland%20AFC&karsi=Bristol%20City&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sunderlan
+ d%20AFC&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bristol City - Sunderland AFC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-wolverhampton-wanderers-bristol-city@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Wolverhampton Wanderers - Bristol City · Women's Super League 2
+DESCRIPTION:Opponent report\, Wolverhampton Wanderers:\nhttps://womenfootba
+ llscouting.com/?lig=ENG2&bolum=rakip&takim=Wolverhampton%20Wanderers&karsi
+ =Bristol%20City&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Wolverham
+ pton%20Wanderers&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wolverhampton Wanderers - Bristol City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-bristol-city-ipswich-town@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Bristol City - Ipswich Town · Women's Super League 2
+DESCRIPTION:Opponent report\, Ipswich Town:\nhttps://womenfootballscouting.
+ com/?lig=ENG2&bolum=rakip&takim=Ipswich%20Town&karsi=Bristol%20City&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Ipswich%2
+ 0Town&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bristol City - Ipswich Town
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-bristol-city-burnley-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Bristol City - Burnley FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Burnley FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG2&bolum=rakip&takim=Burnley%20FC&karsi=Bristol%20City&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Burnley%2
+ 0FC&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bristol City - Burnley FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-leicester-city-bristol-city@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Leicester City - Bristol City · Women's Super League 2
+DESCRIPTION:Opponent report\, Leicester City:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Leicester%20City&karsi=Bristol%20City&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Leicester
+ %20City&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Leicester City - Bristol City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-bristol-city-durham-women-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Bristol City - Durham Women FC · Women's Super League 2
+DESCRIPTION:Opponent report\, Durham Women FC:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG2&bolum=rakip&takim=Durham%20Women%20FC&karsi=Bristol%20Cit
+ y&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Durham%20
+ Women%20FC&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bristol City - Durham Women FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-873-newcastle-united-bristol-city@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Newcastle United - Bristol City · Women's Super League 2
+DESCRIPTION:Opponent report\, Newcastle United:\nhttps://womenfootballscout
+ ing.com/?lig=ENG2&bolum=rakip&takim=Newcastle%20United&karsi=Bristol%20Cit
+ y&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Newcastle
+ %20United&karsi=Bristol%20City&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United - Bristol City
+END:VALARM
+END:VEVENT
+END:VCALENDAR

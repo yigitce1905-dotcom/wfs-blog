@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Western Sydney Wanderers matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-wl-4667-western-sydney-wanderers-canberra-united@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Western Sydney Wanderers - Canberra United · A-League Women
+DESCRIPTION:Opponent report\, Canberra United:\nhttps://womenfootballscouti
+ ng.com/?lig=WL&bolum=rakip&takim=Canberra%20United&karsi=Western%20Sydney%
+ 20Wanderers&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Canberra%20
+ United&karsi=Western%20Sydney%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Western Sydney Wanderers - Canberra United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-4667-western-sydney-wanderers-adelaide-united@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Western Sydney Wanderers - Adelaide United · A-League Women
+DESCRIPTION:Opponent report\, Adelaide United:\nhttps://womenfootballscouti
+ ng.com/?lig=WL&bolum=rakip&takim=Adelaide%20United&karsi=Western%20Sydney%
+ 20Wanderers&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Adelaide%20
+ United&karsi=Western%20Sydney%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Western Sydney Wanderers - Adelaide United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-4667-melbourne-city-western-sydney-wanderers@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Melbourne City - Western Sydney Wanderers · A-League Women
+DESCRIPTION:Opponent report\, Melbourne City:\nhttps://womenfootballscoutin
+ g.com/?lig=WL&bolum=rakip&takim=Melbourne%20City&karsi=Western%20Sydney%20
+ Wanderers&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0City&karsi=Western%20Sydney%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne City - Western Sydney Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-4667-melbourne-victory-western-sydney-wanderers@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Melbourne Victory - Western Sydney Wanderers · A-League Women
+DESCRIPTION:Opponent report\, Melbourne Victory:\nhttps://womenfootballscou
+ ting.com/?lig=WL&bolum=rakip&takim=Melbourne%20Victory&karsi=Western%20Syd
+ ney%20Wanderers&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0Victory&karsi=Western%20Sydney%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne Victory - Western Sydney Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-4667-central-coast-mariners-western-sydney-wanderers@womenfo
+ otballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Central Coast Mariners - Western Sydney Wanderers · A-League Women
+DESCRIPTION:Opponent report\, Central Coast Mariners:\nhttps://womenfootbal
+ lscouting.com/?lig=WL&bolum=rakip&takim=Central%20Coast%20Mariners&karsi=W
+ estern%20Sydney%20Wanderers&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Central%20C
+ oast%20Mariners&karsi=Western%20Sydney%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Central Coast Mariners - Western Sydney Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-4667-western-sydney-wanderers-sydney-fc@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Western Sydney Wanderers - Sydney FC · A-League Women
+DESCRIPTION:Opponent report\, Sydney FC:\nhttps://womenfootballscouting.com
+ /?lig=WL&bolum=rakip&takim=Sydney%20FC&karsi=Western%20Sydney%20Wanderers&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Sydney%20FC
+ &karsi=Western%20Sydney%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Western Sydney Wanderers - Sydney FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-4667-wellington-phoenix-fc-western-sydney-wanderers@womenfoo
+ tballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Wellington Phoenix FC - Western Sydney Wanderers · A-League Women
+DESCRIPTION:Opponent report\, Wellington Phoenix FC:\nhttps://womenfootball
+ scouting.com/?lig=WL&bolum=rakip&takim=Wellington%20Phoenix%20FC&karsi=Wes
+ tern%20Sydney%20Wanderers&dil=EN&ref=takvim\n\nOpen the link before the ma
+ tch and you get the latest data. The match day may change.\nWomen's Footba
+ ll Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Wellington%
+ 20Phoenix%20FC&karsi=Western%20Sydney%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wellington Phoenix FC - Western Sydney Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-4667-western-sydney-wanderers-melbourne-city@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Western Sydney Wanderers - Melbourne City · A-League Women
+DESCRIPTION:Opponent report\, Melbourne City:\nhttps://womenfootballscoutin
+ g.com/?lig=WL&bolum=rakip&takim=Melbourne%20City&karsi=Western%20Sydney%20
+ Wanderers&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0City&karsi=Western%20Sydney%20Wanderers&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Western Sydney Wanderers - Melbourne City
+END:VALARM
+END:VEVENT
+END:VCALENDAR

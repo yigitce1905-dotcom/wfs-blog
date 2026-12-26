@@ -1,0 +1,271 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Watford FC maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-watford-fc-southampton-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Watford FC - Southampton FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Southampton FC:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Southampton%20FC&karsi=Watford%20FC&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Southampt
+ on%20FC&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Watford FC - Southampton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-sheffield-united-watford-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Sheffield United - Watford FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Sheffield United:\nhttps://womenfootballscouting
+ .com/?lig=ENG2&bolum=rakip&takim=Sheffield%20United&karsi=Watford%20FC&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sheffield
+ %20United&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sheffield United - Watford FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-ipswich-town-watford-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Ipswich Town - Watford FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Ipswich Town:\nhttps://womenfootballscouting.com
+ /?lig=ENG2&bolum=rakip&takim=Ipswich%20Town&karsi=Watford%20FC&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Ipswich%2
+ 0Town&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ipswich Town - Watford FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-watford-fc-wolverhampton-wanderers@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Watford FC - Wolverhampton Wanderers · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Wolverhampton Wanderers:\nhttps://womenfootballs
+ couting.com/?lig=ENG2&bolum=rakip&takim=Wolverhampton%20Wanderers&karsi=Wa
+ tford%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Wolverham
+ pton%20Wanderers&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Watford FC - Wolverhampton Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-bristol-city-watford-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Bristol City - Watford FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Bristol City:\nhttps://womenfootballscouting.com
+ /?lig=ENG2&bolum=rakip&takim=Bristol%20City&karsi=Watford%20FC&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Bristol%2
+ 0City&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bristol City - Watford FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-watford-fc-leicester-city@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Watford FC - Leicester City · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Leicester City:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Leicester%20City&karsi=Watford%20FC&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Leicester
+ %20City&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Watford FC - Leicester City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-burnley-fc-watford-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Burnley FC - Watford FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Burnley FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG2&bolum=rakip&takim=Burnley%20FC&karsi=Watford%20FC&dil=TR&ref=takv
+ im\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Burnley%2
+ 0FC&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Burnley FC - Watford FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-southampton-fc-watford-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Southampton FC - Watford FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Southampton FC:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Southampton%20FC&karsi=Watford%20FC&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Southampt
+ on%20FC&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Southampton FC - Watford FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-watford-fc-nottingham-forest@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Watford FC - Nottingham Forest · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Nottingham Forest:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Nottingham%20Forest&karsi=Watford%20FC&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Nottingha
+ m%20Forest&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Watford FC - Nottingham Forest
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-watford-fc-newcastle-united@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Watford FC - Newcastle United · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Newcastle United:\nhttps://womenfootballscouting
+ .com/?lig=ENG2&bolum=rakip&takim=Newcastle%20United&karsi=Watford%20FC&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Newcastle
+ %20United&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Watford FC - Newcastle United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-durham-women-fc-watford-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Durham Women FC - Watford FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Durham Women FC:\nhttps://womenfootballscouting.
+ com/?lig=ENG2&bolum=rakip&takim=Durham%20Women%20FC&karsi=Watford%20FC&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Durham%20
+ Women%20FC&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Durham Women FC - Watford FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-watford-fc-sheffield-united@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Watford FC - Sheffield United · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Sheffield United:\nhttps://womenfootballscouting
+ .com/?lig=ENG2&bolum=rakip&takim=Sheffield%20United&karsi=Watford%20FC&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sheffield
+ %20United&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Watford FC - Sheffield United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1057-sunderland-afc-watford-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Sunderland AFC - Watford FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Sunderland AFC:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Sunderland%20AFC&karsi=Watford%20FC&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sunderlan
+ d%20AFC&karsi=Watford%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sunderland AFC - Watford FC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,335 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bakırköy Yenimahalle matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-hakkarigucu-bakirkoy-yenimahalle@womenfootballsco
+ uting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Hakkarigücü - Bakırköy Yenimahalle · Turkish Women's Super Lea
+ gue
+DESCRIPTION:Opponent report\, Hakkarigücü:\nhttps://blog.womenfootballsco
+ uting.com/en/leagues/turkish-womens-super-league/hakkarigucu/?ref=takvim#h
+ ow-they-play\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/hakkarigucu/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hakkarigücü - Bakırköy Yenimahalle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-trabzonspor@womenfootballsco
+ uting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Bakırköy Yenimahalle - Trabzonspor · Turkish Women's Super Leagu
+ e
+DESCRIPTION:Opponent report\, Trabzonspor:\nhttps://blog.womenfootballscout
+ ing.com/en/leagues/turkish-womens-super-league/trabzonspor/?ref=takvim#how
+ -they-play\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/trabzonspor/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bakırköy Yenimahalle - Trabzonspor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-sultanbeyli-gucu-bakirkoy-yenimahalle@womenfootba
+ llscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Sultanbeyli Gücü - Bakırköy Yenimahalle · Turkish Women's Supe
+ r League
+DESCRIPTION:Opponent report\, Sultanbeyli Gücü:\nhttps://blog.womenfootba
+ llscouting.com/en/leagues/turkish-womens-super-league/sultanbeyligucu/?ref
+ =takvim#how-they-play\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/sultanbeyligucu/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sultanbeyli Gücü - Bakırköy Yenimahalle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-amed-sportif@womenfootballsc
+ outing.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Bakırköy Yenimahalle - Amed Sportif · Turkish Women's Super Leag
+ ue
+DESCRIPTION:Opponent report\, Amed Sportif:\nhttps://blog.womenfootballscou
+ ting.com/en/leagues/turkish-womens-super-league/amed/?ref=takvim#how-they-
+ play\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/amed/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bakırköy Yenimahalle - Amed Sportif
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-1207-antalya-bakirkoy-yenimahalle@womenfootballsc
+ outing.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:1207 Antalya - Bakırköy Yenimahalle · Turkish Women's Super Leag
+ ue
+DESCRIPTION:Opponent report\, 1207 Antalya:\nhttps://blog.womenfootballscou
+ ting.com/en/leagues/turkish-womens-super-league/1207-antalyaspor/?ref=takv
+ im#how-they-play\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/1207-antalyaspor/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1207 Antalya - Bakırköy Yenimahalle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-sile-bilgidoga@womenfootball
+ scouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Bakırköy Yenimahalle - Şile Bilgidoğa · Turkish Women's Supe
+ r League
+DESCRIPTION:Opponent report\, Şile Bilgidoğa:\nhttps://blog.womenfootball
+ scouting.com/en/leagues/turkish-womens-super-league/sile-bilgidoga/?ref=ta
+ kvim#how-they-play\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/sile-bilgidoga/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bakırköy Yenimahalle - Şile Bilgidoğa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-besiktas-bakirkoy-yenimahalle@womenfootballscouti
+ ng.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Beşiktaş - Bakırköy Yenimahalle · Turkish Women's Super League
+DESCRIPTION:Opponent report\, Beşiktaş:\nhttps://blog.womenfootballscouti
+ ng.com/en/leagues/turkish-womens-super-league/besiktas/?ref=takvim#how-the
+ y-play\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/besiktas/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Beşiktaş - Bakırköy Yenimahalle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-unye@womenfootballscouting.c
+ om
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Bakırköy Yenimahalle - Ünye · Turkish Women's Super League
+DESCRIPTION:Opponent report\, Ünye:\nhttps://blog.womenfootballscouting.co
+ m/en/leagues/turkish-womens-super-league/unye/?ref=takvim#how-they-play\n
+ \nOpen the link before the match and you get the latest data. The match da
+ y may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/unye/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bakırköy Yenimahalle - Ünye
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-yuksekovaspor-bakirkoy-yenimahalle@womenfootballs
+ couting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Yüksekovaspor - Bakırköy Yenimahalle · Turkish Women's Super Le
+ ague
+DESCRIPTION:Opponent report\, Yüksekovaspor:\nhttps://blog.womenfootballsc
+ outing.com/en/leagues/turkish-womens-super-league/yuksekovaspor/?ref=takvi
+ m#how-they-play\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/yuksekovaspor/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Yüksekovaspor - Bakırköy Yenimahalle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-haymana@womenfootballscoutin
+ g.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Bakırköy Yenimahalle - Haymana · Turkish Women's Super League
+DESCRIPTION:Opponent report\, Haymana:\nhttps://blog.womenfootballscouting.
+ com/en/leagues/turkish-womens-super-league/haymana/?ref=takvim#how-they-pl
+ ay\n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/haymana/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bakırköy Yenimahalle - Haymana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-fenerbahce-bakirkoy-yenimahalle@womenfootballscou
+ ting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Fenerbahçe - Bakırköy Yenimahalle · Turkish Women's Super Leagu
+ e
+DESCRIPTION:Opponent report\, Fenerbahçe:\nhttps://blog.womenfootballscout
+ ing.com/en/leagues/turkish-womens-super-league/fenerbahce/?ref=takvim#how-
+ they-play\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/fenerbahce/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Fenerbahçe - Bakırköy Yenimahalle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-giresun-sanayi@womenfootball
+ scouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Bakırköy Yenimahalle - Giresun Sanayi · Turkish Women's Super Le
+ ague
+DESCRIPTION:Opponent report\, Giresun Sanayi:\nhttps://blog.womenfootballsc
+ outing.com/en/leagues/turkish-womens-super-league/giresun-sanayispor/?ref=
+ takvim#how-they-play\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/giresun-sanayispor/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bakırköy Yenimahalle - Giresun Sanayi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-kayserispor-bakirkoy-yenimahalle@womenfootballsco
+ uting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Kayserispor - Bakırköy Yenimahalle · Turkish Women's Super Leagu
+ e
+DESCRIPTION:Opponent report\, Kayserispor:\nhttps://blog.womenfootballscout
+ ing.com/en/leagues/turkish-womens-super-league/kayseri-kadin-fk/?ref=takvi
+ m#how-they-play\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/kayseri-kadin-fk/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Kayserispor - Bakırköy Yenimahalle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-galatasaray-bakirkoy-yenimahalle@womenfootballsco
+ uting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Galatasaray - Bakırköy Yenimahalle · Turkish Women's Super Leagu
+ e
+DESCRIPTION:Opponent report\, Galatasaray:\nhttps://blog.womenfootballscout
+ ing.com/en/leagues/turkish-womens-super-league/galatasaray/?ref=takvim#how
+ -they-play\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/galatasaray/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Galatasaray - Bakırköy Yenimahalle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-abb-fomget@womenfootballscou
+ ting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Bakırköy Yenimahalle - ABB Fomget · Turkish Women's Super League
+DESCRIPTION:Opponent report\, ABB Fomget:\nhttps://blog.womenfootballscouti
+ ng.com/en/leagues/turkish-womens-super-league/abb-fomget/?ref=takvim#how-t
+ hey-play\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/leagues/turkish-womens-super-
+ league/abb-fomget/?ref=takvim#how-they-play
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bakırköy Yenimahalle - ABB Fomget
+END:VALARM
+END:VEVENT
+END:VCALENDAR

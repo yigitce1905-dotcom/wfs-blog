@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wellington Phoenix FC maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-wl-9549-newcastle-united-jets-wellington-phoenix-fc@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Newcastle United Jets - Wellington Phoenix FC · A-League Women
+DESCRIPTION:Rakip raporu\, Newcastle United Jets:\nhttps://womenfootballsco
+ uting.com/?lig=WL&bolum=rakip&takim=Newcastle%20United%20Jets&karsi=Wellin
+ gton%20Phoenix%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Newcastle%2
+ 0United%20Jets&karsi=Wellington%20Phoenix%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United Jets - Wellington Phoenix FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-9549-wellington-phoenix-fc-central-coast-mariners@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Wellington Phoenix FC - Central Coast Mariners · A-League Women
+DESCRIPTION:Rakip raporu\, Central Coast Mariners:\nhttps://womenfootballsc
+ outing.com/?lig=WL&bolum=rakip&takim=Central%20Coast%20Mariners&karsi=Well
+ ington%20Phoenix%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, ra
+ por son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scou
+ ting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Central%20C
+ oast%20Mariners&karsi=Wellington%20Phoenix%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wellington Phoenix FC - Central Coast Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-9549-wellington-phoenix-fc-perth-glory@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Wellington Phoenix FC - Perth Glory · A-League Women
+DESCRIPTION:Rakip raporu\, Perth Glory:\nhttps://womenfootballscouting.com/
+ ?lig=WL&bolum=rakip&takim=Perth%20Glory&karsi=Wellington%20Phoenix%20FC&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Perth%20Glo
+ ry&karsi=Wellington%20Phoenix%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wellington Phoenix FC - Perth Glory
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-9549-melbourne-city-wellington-phoenix-fc@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Melbourne City - Wellington Phoenix FC · A-League Women
+DESCRIPTION:Rakip raporu\, Melbourne City:\nhttps://womenfootballscouting.c
+ om/?lig=WL&bolum=rakip&takim=Melbourne%20City&karsi=Wellington%20Phoenix%2
+ 0FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0City&karsi=Wellington%20Phoenix%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne City - Wellington Phoenix FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-9549-wellington-phoenix-fc-western-sydney-wanderers@womenfoo
+ tballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Wellington Phoenix FC - Western Sydney Wanderers · A-League Women
+DESCRIPTION:Rakip raporu\, Western Sydney Wanderers:\nhttps://womenfootball
+ scouting.com/?lig=WL&bolum=rakip&takim=Western%20Sydney%20Wanderers&karsi=
+ Wellington%20Phoenix%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Western%20S
+ ydney%20Wanderers&karsi=Wellington%20Phoenix%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wellington Phoenix FC - Western Sydney Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-9549-wellington-phoenix-fc-adelaide-united@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Wellington Phoenix FC - Adelaide United · A-League Women
+DESCRIPTION:Rakip raporu\, Adelaide United:\nhttps://womenfootballscouting.
+ com/?lig=WL&bolum=rakip&takim=Adelaide%20United&karsi=Wellington%20Phoenix
+ %20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Adelaide%20
+ United&karsi=Wellington%20Phoenix%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wellington Phoenix FC - Adelaide United
+END:VALARM
+END:VEVENT
+END:VCALENDAR

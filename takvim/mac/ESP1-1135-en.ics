@@ -1,0 +1,344 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Sociedad matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-madrid-cff-real-sociedad@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Madrid CFF - Real Sociedad · Liga F
+DESCRIPTION:Opponent report\, Madrid CFF:\nhttps://womenfootballscouting.co
+ m/?lig=ESP1&bolum=rakip&takim=Madrid%20CFF&karsi=Real%20Sociedad&dil=EN&re
+ f=takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Madrid%20
+ CFF&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Madrid CFF - Real Sociedad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-real-sociedad-granada-cf@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Real Sociedad - Granada CF · Liga F
+DESCRIPTION:Opponent report\, Granada CF:\nhttps://womenfootballscouting.co
+ m/?lig=ESP1&bolum=rakip&takim=Granada%20CF&karsi=Real%20Sociedad&dil=EN&re
+ f=takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Granada%2
+ 0CF&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad - Granada CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-real-madrid-real-sociedad@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Real Madrid - Real Sociedad · Liga F
+DESCRIPTION:Opponent report\, Real Madrid:\nhttps://womenfootballscouting.c
+ om/?lig=ESP1&bolum=rakip&takim=Real%20Madrid&karsi=Real%20Sociedad&dil=EN&
+ ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20Ma
+ drid&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Madrid - Real Sociedad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-real-sociedad-sd-eibar@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Real Sociedad - SD Éibar · Liga F
+DESCRIPTION:Opponent report\, SD Éibar:\nhttps://womenfootballscouting.com
+ /?lig=ESP1&bolum=rakip&takim=SD%20%C3%89ibar&karsi=Real%20Sociedad&dil=EN&
+ ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20%C3%
+ 89ibar&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad - SD Éibar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-rcd-espanyol-barcelona-real-sociedad@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:RCD Espanyol Barcelona - Real Sociedad · Liga F
+DESCRIPTION:Opponent report\, RCD Espanyol Barcelona:\nhttps://womenfootbal
+ lscouting.com/?lig=ESP1&bolum=rakip&takim=RCD%20Espanyol%20Barcelona&karsi
+ =Real%20Sociedad&dil=EN&ref=takvim\n\nOpen the link before the match and y
+ ou get the latest data. The match day may change.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RCD%20Esp
+ anyol%20Barcelona&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RCD Espanyol Barcelona - Real Sociedad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-athletic-bilbao-real-sociedad@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Athletic Bilbao - Real Sociedad · Liga F
+DESCRIPTION:Opponent report\, Athletic Bilbao:\nhttps://womenfootballscouti
+ ng.com/?lig=ESP1&bolum=rakip&takim=Athletic%20Bilbao&karsi=Real%20Sociedad
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Athletic%
+ 20Bilbao&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Athletic Bilbao - Real Sociedad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-real-sociedad-rc-deportivo-a-coruna@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Real Sociedad - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Opponent report\, RC Deportivo A Coruña:\nhttps://womenfootbal
+ lscouting.com/?lig=ESP1&bolum=rakip&takim=RC%20Deportivo%20A%20Coru%C3%B1a
+ &karsi=Real%20Sociedad&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RC%20Depo
+ rtivo%20A%20Coru%C3%B1a&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-club-atletico-de-madrid-real-sociedad@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Club Atlético de Madrid - Real Sociedad · Liga F
+DESCRIPTION:Opponent report\, Club Atlético de Madrid:\nhttps://womenfootb
+ allscouting.com/?lig=ESP1&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20Ma
+ drid&karsi=Real%20Sociedad&dil=EN&ref=takvim\n\nOpen the link before the m
+ atch and you get the latest data. The match day may change.\nWomen's Footb
+ all Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20Madrid&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Atlético de Madrid - Real Sociedad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-real-sociedad-madrid-cff@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Real Sociedad - Madrid CFF · Liga F
+DESCRIPTION:Opponent report\, Madrid CFF:\nhttps://womenfootballscouting.co
+ m/?lig=ESP1&bolum=rakip&takim=Madrid%20CFF&karsi=Real%20Sociedad&dil=EN&re
+ f=takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Madrid%20
+ CFF&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-logrono-united-real-sociedad@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Logroño United - Real Sociedad · Liga F
+DESCRIPTION:Opponent report\, Logroño United:\nhttps://womenfootballscouti
+ ng.com/?lig=ESP1&bolum=rakip&takim=Logro%C3%B1o%20United&karsi=Real%20Soci
+ edad&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Logro%C3%
+ B1o%20United&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Logroño United - Real Sociedad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-cd-tenerife-femenino-real-sociedad@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:CD Tenerife Femenino - Real Sociedad · Liga F
+DESCRIPTION:Opponent report\, CD Tenerife Femenino:\nhttps://womenfootballs
+ couting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tenerife%20Femenino&karsi=Rea
+ l%20Sociedad&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Tenerife Femenino - Real Sociedad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-real-sociedad-deportivo-alaves-gloriosas@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Real Sociedad - Deportivo Alavés Gloriosas · Liga F
+DESCRIPTION:Opponent report\, Deportivo Alavés Gloriosas:\nhttps://womenfo
+ otballscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo%20Alav%C3%A9s%20G
+ loriosas&karsi=Real%20Sociedad&dil=EN&ref=takvim\n\nOpen the link before t
+ he match and you get the latest data. The match day may change.\nWomen's F
+ ootball Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo
+ %20Alav%C3%A9s%20Gloriosas&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad - Deportivo Alavés Gloriosas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-real-sociedad-fc-badalona-women@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Real Sociedad - FC Badalona Women · Liga F
+DESCRIPTION:Opponent report\, FC Badalona Women:\nhttps://womenfootballscou
+ ting.com/?lig=ESP1&bolum=rakip&takim=FC%20Badalona%20Women&karsi=Real%20So
+ ciedad&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Bada
+ lona%20Women&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad - FC Badalona Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-fc-barcelona-real-sociedad@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:FC Barcelona - Real Sociedad · Liga F
+DESCRIPTION:Opponent report\, FC Barcelona:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=Real%20Sociedad&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Barc
+ elona&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Barcelona - Real Sociedad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-real-sociedad-valencia-feminas-club-de-futbol@womenfo
+ otballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Real Sociedad - Valencia Féminas Club de Fútbol · Liga F
+DESCRIPTION:Opponent report\, Valencia Féminas Club de Fútbol:\nhttps://w
+ omenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9min
+ as%20Club%20de%20F%C3%BAtbol&karsi=Real%20Sociedad&dil=EN&ref=takvim\n\nOp
+ en the link before the match and you get the latest data. The match day ma
+ y change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
+ 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=Real%20Sociedad&dil=EN&ref=
+ takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad - Valencia Féminas Club de Fútbol
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-1135-f-c-sevilla-real-sociedad@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:F.C. Sevilla - Real Sociedad · Liga F
+DESCRIPTION:Opponent report\, F.C. Sevilla:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=Real%20Sociedad&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
+ villa&karsi=Real%20Sociedad&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - Real Sociedad
+END:VALARM
+END:VEVENT
+END:VCALENDAR

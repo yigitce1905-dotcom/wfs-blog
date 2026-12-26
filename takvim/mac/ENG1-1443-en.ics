@@ -1,0 +1,279 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crystal Palace matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-crystal-palace-manchester-united@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Crystal Palace - Manchester United · Women's Super League
+DESCRIPTION:Opponent report\, Manchester United:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Manchester%20United&karsi=Crystal%20P
+ alace&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20United&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Crystal Palace - Manchester United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-crystal-palace-aston-villa@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Crystal Palace - Aston Villa · Women's Super League
+DESCRIPTION:Opponent report\, Aston Villa:\nhttps://womenfootballscouting.c
+ om/?lig=ENG1&bolum=rakip&takim=Aston%20Villa&karsi=Crystal%20Palace&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Aston%20V
+ illa&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Crystal Palace - Aston Villa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-chelsea-fc-crystal-palace@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Chelsea FC - Crystal Palace · Women's Super League
+DESCRIPTION:Opponent report\, Chelsea FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Chelsea%20FC&karsi=Crystal%20Palace&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Chelsea%2
+ 0FC&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Chelsea FC - Crystal Palace
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-charlton-athletic-crystal-palace@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Charlton Athletic - Crystal Palace · Women's Super League
+DESCRIPTION:Opponent report\, Charlton Athletic:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Charlton%20Athletic&karsi=Crystal%20P
+ alace&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Charlton%
+ 20Athletic&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Charlton Athletic - Crystal Palace
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-crystal-palace-london-city-lionesses@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Crystal Palace - London City Lionesses · Women's Super League
+DESCRIPTION:Opponent report\, London City Lionesses:\nhttps://womenfootball
+ scouting.com/?lig=ENG1&bolum=rakip&takim=London%20City%20Lionesses&karsi=C
+ rystal%20Palace&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=London%20
+ City%20Lionesses&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Crystal Palace - London City Lionesses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-crystal-palace-arsenal-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Crystal Palace - Arsenal FC · Women's Super League
+DESCRIPTION:Opponent report\, Arsenal FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Arsenal%20FC&karsi=Crystal%20Palace&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Arsenal%2
+ 0FC&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Crystal Palace - Arsenal FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-everton-fc-crystal-palace@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Everton FC - Crystal Palace · Women's Super League
+DESCRIPTION:Opponent report\, Everton FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Everton%20FC&karsi=Crystal%20Palace&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Everton%2
+ 0FC&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - Crystal Palace
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-crystal-palace-birmingham-city@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Crystal Palace - Birmingham City · Women's Super League
+DESCRIPTION:Opponent report\, Birmingham City:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=Birmingham%20City&karsi=Crystal%20Palac
+ e&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Birmingha
+ m%20City&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Crystal Palace - Birmingham City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-manchester-city-crystal-palace@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Manchester City - Crystal Palace · Women's Super League
+DESCRIPTION:Opponent report\, Manchester City:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=Manchester%20City&karsi=Crystal%20Palac
+ e&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20City&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Manchester City - Crystal Palace
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-tottenham-hotspur-crystal-palace@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Tottenham Hotspur - Crystal Palace · Women's Super League
+DESCRIPTION:Opponent report\, Tottenham Hotspur:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Tottenham%20Hotspur&karsi=Crystal%20P
+ alace&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Tottenham
+ %20Hotspur&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Tottenham Hotspur - Crystal Palace
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-crystal-palace-brighton-hove-albion@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Crystal Palace - Brighton & Hove Albion · Women's Super League
+DESCRIPTION:Opponent report\, Brighton & Hove Albion:\nhttps://womenfootbal
+ lscouting.com/?lig=ENG1&bolum=rakip&takim=Brighton%20%26%20Hove%20Albion&k
+ arsi=Crystal%20Palace&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Brighton%
+ 20%26%20Hove%20Albion&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Crystal Palace - Brighton & Hove Albion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-crystal-palace-liverpool-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Crystal Palace - Liverpool FC · Women's Super League
+DESCRIPTION:Opponent report\, Liverpool FC:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=Liverpool%20FC&karsi=Crystal%20Palace&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Liverpool
+ %20FC&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Crystal Palace - Liverpool FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1443-west-ham-united-crystal-palace@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:West Ham United - Crystal Palace · Women's Super League
+DESCRIPTION:Opponent report\, West Ham United:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=West%20Ham%20United&karsi=Crystal%20Pal
+ ace&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=West%20Ha
+ m%20United&karsi=Crystal%20Palace&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:West Ham United - Crystal Palace
+END:VALARM
+END:VEVENT
+END:VCALENDAR

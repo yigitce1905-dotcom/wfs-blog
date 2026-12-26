@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Newcastle United Jets maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-wl-236-newcastle-united-jets-wellington-phoenix-fc@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Newcastle United Jets - Wellington Phoenix FC · A-League Women
+DESCRIPTION:Rakip raporu\, Wellington Phoenix FC:\nhttps://womenfootballsco
+ uting.com/?lig=WL&bolum=rakip&takim=Wellington%20Phoenix%20FC&karsi=Newcas
+ tle%20United%20Jets&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Wellington%
+ 20Phoenix%20FC&karsi=Newcastle%20United%20Jets&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United Jets - Wellington Phoenix FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-236-newcastle-united-jets-melbourne-city@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Newcastle United Jets - Melbourne City · A-League Women
+DESCRIPTION:Rakip raporu\, Melbourne City:\nhttps://womenfootballscouting.c
+ om/?lig=WL&bolum=rakip&takim=Melbourne%20City&karsi=Newcastle%20United%20J
+ ets&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0City&karsi=Newcastle%20United%20Jets&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United Jets - Melbourne City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-236-sydney-fc-newcastle-united-jets@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Sydney FC - Newcastle United Jets · A-League Women
+DESCRIPTION:Rakip raporu\, Sydney FC:\nhttps://womenfootballscouting.com/?l
+ ig=WL&bolum=rakip&takim=Sydney%20FC&karsi=Newcastle%20United%20Jets&dil=TR
+ &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Sydney%20FC
+ &karsi=Newcastle%20United%20Jets&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sydney FC - Newcastle United Jets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-236-newcastle-united-jets-brisbane-roar@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Newcastle United Jets - Brisbane Roar · A-League Women
+DESCRIPTION:Rakip raporu\, Brisbane Roar:\nhttps://womenfootballscouting.co
+ m/?lig=WL&bolum=rakip&takim=Brisbane%20Roar&karsi=Newcastle%20United%20Jet
+ s&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Brisbane%20
+ Roar&karsi=Newcastle%20United%20Jets&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United Jets - Brisbane Roar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-236-perth-glory-newcastle-united-jets@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Perth Glory - Newcastle United Jets · A-League Women
+DESCRIPTION:Rakip raporu\, Perth Glory:\nhttps://womenfootballscouting.com/
+ ?lig=WL&bolum=rakip&takim=Perth%20Glory&karsi=Newcastle%20United%20Jets&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Perth%20Glo
+ ry&karsi=Newcastle%20United%20Jets&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Perth Glory - Newcastle United Jets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-236-central-coast-mariners-newcastle-united-jets@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Central Coast Mariners - Newcastle United Jets · A-League Women
+DESCRIPTION:Rakip raporu\, Central Coast Mariners:\nhttps://womenfootballsc
+ outing.com/?lig=WL&bolum=rakip&takim=Central%20Coast%20Mariners&karsi=Newc
+ astle%20United%20Jets&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, ra
+ por son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scou
+ ting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Central%20C
+ oast%20Mariners&karsi=Newcastle%20United%20Jets&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Central Coast Mariners - Newcastle United Jets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-236-newcastle-united-jets-melbourne-victory@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Newcastle United Jets - Melbourne Victory · A-League Women
+DESCRIPTION:Rakip raporu\, Melbourne Victory:\nhttps://womenfootballscoutin
+ g.com/?lig=WL&bolum=rakip&takim=Melbourne%20Victory&karsi=Newcastle%20Unit
+ ed%20Jets&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0Victory&karsi=Newcastle%20United%20Jets&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United Jets - Melbourne Victory
+END:VALARM
+END:VEVENT
+END:VCALENDAR

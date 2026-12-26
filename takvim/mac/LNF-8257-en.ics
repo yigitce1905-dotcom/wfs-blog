@@ -1,0 +1,220 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SCU Torreense matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8257-racing-power-football-club-scu-torreense@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Racing Power Football Club - SCU Torreense · Liga BPI
+DESCRIPTION:Opponent report\, Racing Power Football Club:\nhttps://womenfoo
+ tballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20Power%20Football%20C
+ lub&karsi=SCU%20Torreense&dil=EN&ref=takvim\n\nOpen the link before the ma
+ tch and you get the latest data. The match day may change.\nWomen's Footba
+ ll Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20P
+ ower%20Football%20Club&karsi=SCU%20Torreense&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Racing Power Football Club - SCU Torreense
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8257-rio-ave-fc-scu-torreense@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Rio Ave FC - SCU Torreense · Liga BPI
+DESCRIPTION:Opponent report\, Rio Ave FC:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=Rio%20Ave%20FC&karsi=SCU%20Torreense&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Rio%20Ave%
+ 20FC&karsi=SCU%20Torreense&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rio Ave FC - SCU Torreense
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8257-scu-torreense-vitoria-sport-clube-guimaraes@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:SCU Torreense - Vitória Sport Clube Guimarães · Liga BPI
+DESCRIPTION:Opponent report\, Vitória Sport Clube Guimarães:\nhttps://wom
+ enfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20Sport%20C
+ lube%20Guimar%C3%A3es&karsi=SCU%20Torreense&dil=EN&ref=takvim\n\nOpen th
+ e link before the match and you get the latest data. The match day may cha
+ nge.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3r
+ ia%20Sport%20Clube%20Guimar%C3%A3es&karsi=SCU%20Torreense&dil=EN&ref=takvi
+ m
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCU Torreense - Vitória Sport Clube Guimarães
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8257-c-s-maritimo-scu-torreense@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:C.S. Marítimo - SCU Torreense · Liga BPI
+DESCRIPTION:Opponent report\, C.S. Marítimo:\nhttps://womenfootballscoutin
+ g.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar%C3%ADtimo&karsi=SCU%20Torreens
+ e&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar
+ %C3%ADtimo&karsi=SCU%20Torreense&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:C.S. Marítimo - SCU Torreense
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8257-scu-torreense-sporting-cp@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:SCU Torreense - Sporting CP · Liga BPI
+DESCRIPTION:Opponent report\, Sporting CP:\nhttps://womenfootballscouting.c
+ om/?lig=LNF&bolum=rakip&takim=Sporting%20CP&karsi=SCU%20Torreense&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0CP&karsi=SCU%20Torreense&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCU Torreense - Sporting CP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8257-scu-torreense-sporting-clube-de-braga-feminino@womenfo
+ otballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SCU Torreense - Sporting Clube de Braga Feminino · Liga BPI
+DESCRIPTION:Opponent report\, Sporting Clube de Braga Feminino:\nhttps://wo
+ menfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%20Clube%20de%2
+ 0Braga%20Feminino&karsi=SCU%20Torreense&dil=EN&ref=takvim\n\nOpen the lin
+ k before the match and you get the latest data. The match day may change.
+ \nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0Clube%20de%20Braga%20Feminino&karsi=SCU%20Torreense&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCU Torreense - Sporting Clube de Braga Feminino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8257-sl-benfica-scu-torreense@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:SL Benfica - SCU Torreense · Liga BPI
+DESCRIPTION:Opponent report\, SL Benfica:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=SL%20Benfica&karsi=SCU%20Torreense&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SL%20Benfi
+ ca&karsi=SCU%20Torreense&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SL Benfica - SCU Torreense
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8257-scu-torreense-valadares-gaia-futebol-clube@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:SCU Torreense - Valadares Gaia Futebol Clube · Liga BPI
+DESCRIPTION:Opponent report\, Valadares Gaia Futebol Clube:\nhttps://womenf
+ ootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%20Gaia%20Futebol%
+ 20Clube&karsi=SCU%20Torreense&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%
+ 20Gaia%20Futebol%20Clube&karsi=SCU%20Torreense&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCU Torreense - Valadares Gaia Futebol Clube
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8257-fc-porto-scu-torreense@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:FC Porto - SCU Torreense · Liga BPI
+DESCRIPTION:Opponent report\, FC Porto:\nhttps://womenfootballscouting.com/
+ ?lig=LNF&bolum=rakip&takim=FC%20Porto&karsi=SCU%20Torreense&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The mat
+ ch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=FC%20Porto
+ &karsi=SCU%20Torreense&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Porto - SCU Torreense
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8257-scu-torreense-racing-power-football-club@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:SCU Torreense - Racing Power Football Club · Liga BPI
+DESCRIPTION:Opponent report\, Racing Power Football Club:\nhttps://womenfoo
+ tballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20Power%20Football%20C
+ lub&karsi=SCU%20Torreense&dil=EN&ref=takvim\n\nOpen the link before the ma
+ tch and you get the latest data. The match day may change.\nWomen's Footba
+ ll Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20P
+ ower%20Football%20Club&karsi=SCU%20Torreense&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCU Torreense - Racing Power Football Club
+END:VALARM
+END:VEVENT
+END:VCALENDAR

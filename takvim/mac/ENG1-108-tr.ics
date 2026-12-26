@@ -1,0 +1,271 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Everton FC maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-aston-villa-everton-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Aston Villa - Everton FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Aston Villa:\nhttps://womenfootballscouting.com/
+ ?lig=ENG1&bolum=rakip&takim=Aston%20Villa&karsi=Everton%20FC&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Aston%20V
+ illa&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - Everton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-everton-fc-london-city-lionesses@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Everton FC - London City Lionesses · Women's Super League
+DESCRIPTION:Rakip raporu\, London City Lionesses:\nhttps://womenfootballsco
+ uting.com/?lig=ENG1&bolum=rakip&takim=London%20City%20Lionesses&karsi=Ever
+ ton%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=London%20
+ City%20Lionesses&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - London City Lionesses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-manchester-united-everton-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Manchester United - Everton FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Manchester United:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG1&bolum=rakip&takim=Manchester%20United&karsi=Everton%20FC&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20United&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Manchester United - Everton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-everton-fc-west-ham-united@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Everton FC - West Ham United · Women's Super League
+DESCRIPTION:Rakip raporu\, West Ham United:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=West%20Ham%20United&karsi=Everton%20FC&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=West%20Ha
+ m%20United&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - West Ham United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-brighton-hove-albion-everton-fc@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Brighton & Hove Albion - Everton FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Brighton & Hove Albion:\nhttps://womenfootballsc
+ outing.com/?lig=ENG1&bolum=rakip&takim=Brighton%20%26%20Hove%20Albion&kars
+ i=Everton%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Brighton%
+ 20%26%20Hove%20Albion&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Brighton & Hove Albion - Everton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-everton-fc-tottenham-hotspur@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Everton FC - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Rakip raporu\, Tottenham Hotspur:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG1&bolum=rakip&takim=Tottenham%20Hotspur&karsi=Everton%20FC&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Tottenham
+ %20Hotspur&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-everton-fc-crystal-palace@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Everton FC - Crystal Palace · Women's Super League
+DESCRIPTION:Rakip raporu\, Crystal Palace:\nhttps://womenfootballscouting.c
+ om/?lig=ENG1&bolum=rakip&takim=Crystal%20Palace&karsi=Everton%20FC&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Crystal%2
+ 0Palace&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - Crystal Palace
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-charlton-athletic-everton-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Charlton Athletic - Everton FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Charlton Athletic:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG1&bolum=rakip&takim=Charlton%20Athletic&karsi=Everton%20FC&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Charlton%
+ 20Athletic&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Charlton Athletic - Everton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-everton-fc-liverpool-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Everton FC - Liverpool FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Liverpool FC:\nhttps://womenfootballscouting.com
+ /?lig=ENG1&bolum=rakip&takim=Liverpool%20FC&karsi=Everton%20FC&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Liverpool
+ %20FC&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - Liverpool FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-arsenal-fc-everton-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Arsenal FC - Everton FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Arsenal FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG1&bolum=rakip&takim=Arsenal%20FC&karsi=Everton%20FC&dil=TR&ref=takv
+ im\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Arsenal%2
+ 0FC&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Arsenal FC - Everton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-everton-fc-manchester-city@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Everton FC - Manchester City · Women's Super League
+DESCRIPTION:Rakip raporu\, Manchester City:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=Manchester%20City&karsi=Everton%20FC&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20City&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - Manchester City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-birmingham-city-everton-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Birmingham City - Everton FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Birmingham City:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=Birmingham%20City&karsi=Everton%20FC&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Birmingha
+ m%20City&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Birmingham City - Everton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-108-everton-fc-chelsea-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Everton FC - Chelsea FC · Women's Super League
+DESCRIPTION:Rakip raporu\, Chelsea FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG1&bolum=rakip&takim=Chelsea%20FC&karsi=Everton%20FC&dil=TR&ref=takv
+ im\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Chelsea%2
+ 0FC&karsi=Everton%20FC&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - Chelsea FC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

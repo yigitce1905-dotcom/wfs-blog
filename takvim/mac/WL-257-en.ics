@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Perth Glory matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-wl-257-brisbane-roar-perth-glory@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Brisbane Roar - Perth Glory · A-League Women
+DESCRIPTION:Opponent report\, Brisbane Roar:\nhttps://womenfootballscouting
+ .com/?lig=WL&bolum=rakip&takim=Brisbane%20Roar&karsi=Perth%20Glory&dil=EN&
+ ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Brisbane%20
+ Roar&karsi=Perth%20Glory&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Brisbane Roar - Perth Glory
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-257-perth-glory-sydney-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Perth Glory - Sydney FC · A-League Women
+DESCRIPTION:Opponent report\, Sydney FC:\nhttps://womenfootballscouting.com
+ /?lig=WL&bolum=rakip&takim=Sydney%20FC&karsi=Perth%20Glory&dil=EN&ref=takv
+ im\n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Sydney%20FC
+ &karsi=Perth%20Glory&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Perth Glory - Sydney FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-257-wellington-phoenix-fc-perth-glory@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Wellington Phoenix FC - Perth Glory · A-League Women
+DESCRIPTION:Opponent report\, Wellington Phoenix FC:\nhttps://womenfootball
+ scouting.com/?lig=WL&bolum=rakip&takim=Wellington%20Phoenix%20FC&karsi=Per
+ th%20Glory&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Wellington%
+ 20Phoenix%20FC&karsi=Perth%20Glory&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wellington Phoenix FC - Perth Glory
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-257-perth-glory-adelaide-united@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Perth Glory - Adelaide United · A-League Women
+DESCRIPTION:Opponent report\, Adelaide United:\nhttps://womenfootballscouti
+ ng.com/?lig=WL&bolum=rakip&takim=Adelaide%20United&karsi=Perth%20Glory&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Adelaide%20
+ United&karsi=Perth%20Glory&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Perth Glory - Adelaide United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-257-perth-glory-newcastle-united-jets@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Perth Glory - Newcastle United Jets · A-League Women
+DESCRIPTION:Opponent report\, Newcastle United Jets:\nhttps://womenfootball
+ scouting.com/?lig=WL&bolum=rakip&takim=Newcastle%20United%20Jets&karsi=Per
+ th%20Glory&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Newcastle%2
+ 0United%20Jets&karsi=Perth%20Glory&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Perth Glory - Newcastle United Jets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-257-melbourne-city-perth-glory@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Melbourne City - Perth Glory · A-League Women
+DESCRIPTION:Opponent report\, Melbourne City:\nhttps://womenfootballscoutin
+ g.com/?lig=WL&bolum=rakip&takim=Melbourne%20City&karsi=Perth%20Glory&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0City&karsi=Perth%20Glory&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne City - Perth Glory
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-257-perth-glory-brisbane-roar@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Perth Glory - Brisbane Roar · A-League Women
+DESCRIPTION:Opponent report\, Brisbane Roar:\nhttps://womenfootballscouting
+ .com/?lig=WL&bolum=rakip&takim=Brisbane%20Roar&karsi=Perth%20Glory&dil=EN&
+ ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Brisbane%20
+ Roar&karsi=Perth%20Glory&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Perth Glory - Brisbane Roar
+END:VALARM
+END:VEVENT
+END:VCALENDAR

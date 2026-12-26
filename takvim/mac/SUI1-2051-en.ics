@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Aarau matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-sui1-2051-grasshoppers-zurich-fc-aarau@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Grasshoppers Zürich - FC Aarau · AXA Women's Super League
+DESCRIPTION:Opponent report\, Grasshoppers Zürich:\nhttps://womenfootballs
+ couting.com/?lig=SUI1&bolum=rakip&takim=Grasshoppers%20Z%C3%BCrich&karsi=F
+ C%20Aarau&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopp
+ ers%20Z%C3%BCrich&karsi=FC%20Aarau&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Grasshoppers Zürich - FC Aarau
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-2051-fc-aarau-servette-fccf@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FC Aarau - Servette FCCF · AXA Women's Super League
+DESCRIPTION:Opponent report\, Servette FCCF:\nhttps://womenfootballscouting
+ .com/?lig=SUI1&bolum=rakip&takim=Servette%20FCCF&karsi=FC%20Aarau&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Servette%
+ 20FCCF&karsi=FC%20Aarau&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Aarau - Servette FCCF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-2051-fc-zurich-fc-aarau@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:FC Zürich - FC Aarau · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Zürich:\nhttps://womenfootballscouting.co
+ m/?lig=SUI1&bolum=rakip&takim=FC%20Z%C3%BCrich&karsi=FC%20Aarau&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Z%C3
+ %BCrich&karsi=FC%20Aarau&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Zürich - FC Aarau
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-2051-fc-aarau-fc-st-gallen-1879@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:FC Aarau - FC St. Gallen 1879 · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC St. Gallen 1879:\nhttps://womenfootballsco
+ uting.com/?lig=SUI1&bolum=rakip&takim=FC%20St.%20Gallen%201879&karsi=FC%20
+ Aarau&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20St.%
+ 20Gallen%201879&karsi=FC%20Aarau&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Aarau - FC St. Gallen 1879
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-2051-bsc-young-boys-fc-aarau@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:BSC Young Boys - FC Aarau · AXA Women's Super League
+DESCRIPTION:Opponent report\, BSC Young Boys:\nhttps://womenfootballscoutin
+ g.com/?lig=SUI1&bolum=rakip&takim=BSC%20Young%20Boys&karsi=FC%20Aarau&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=BSC%20You
+ ng%20Boys&karsi=FC%20Aarau&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:BSC Young Boys - FC Aarau
+END:VALARM
+END:VEVENT
+END:VCALENDAR

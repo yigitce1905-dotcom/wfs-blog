@@ -1,0 +1,324 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kayserispor maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-sultanbeyli-gucu-kayserispor@womenfootbal
+ lscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Sultanbeyli Gücü - Kayserispor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Sultanbeyli Gücü:\nhttps://blog.womenfootballs
+ couting.com/ligler/turkiye-kadin-super-ligi/sultanbeyligucu/?ref=takvim#na
+ sil-oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ sultanbeyligucu/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sultanbeyli Gücü - Kayserispor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-kayserispor-1207-antalya@womenfootballsco
+ uting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Kayserispor - 1207 Antalya · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, 1207 Antalya:\nhttps://blog.womenfootballscoutin
+ g.com/ligler/turkiye-kadin-super-ligi/1207-antalyaspor/?ref=takvim#nasil-o
+ ynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ 1207-antalyaspor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Kayserispor - 1207 Antalya
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-amed-sportif-kayserispor@womenfootballsco
+ uting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Amed Sportif - Kayserispor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Amed Sportif:\nhttps://blog.womenfootballscoutin
+ g.com/ligler/turkiye-kadin-super-ligi/amed/?ref=takvim#nasil-oynuyor\n\nLi
+ nki maçtan önce açın\, rapor son verilerle gelir. Maç günü değişe
+ bilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ amed/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Amed Sportif - Kayserispor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-kayserispor-yuksekovaspor@womenfootballsc
+ outing.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Kayserispor - Yüksekovaspor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Yüksekovaspor:\nhttps://blog.womenfootballscout
+ ing.com/ligler/turkiye-kadin-super-ligi/yuksekovaspor/?ref=takvim#nasil-oy
+ nuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ yuksekovaspor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Kayserispor - Yüksekovaspor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-sile-bilgidoga-kayserispor@womenfootballs
+ couting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Şile Bilgidoğa - Kayserispor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Şile Bilgidoğa:\nhttps://blog.womenfootballsco
+ uting.com/ligler/turkiye-kadin-super-ligi/sile-bilgidoga/?ref=takvim#nasil
+ -oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ sile-bilgidoga/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Şile Bilgidoğa - Kayserispor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-kayserispor-besiktas@womenfootballscoutin
+ g.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Kayserispor - Beşiktaş · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Beşiktaş:\nhttps://blog.womenfootballscouting.
+ com/ligler/turkiye-kadin-super-ligi/besiktas/?ref=takvim#nasil-oynuyor\n\n
+ Linki maçtan önce açın\, rapor son verilerle gelir. Maç günü deği
+ şebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ besiktas/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Kayserispor - Beşiktaş
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-unye-kayserispor@womenfootballscouting.co
+ m
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ünye - Kayserispor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Ünye:\nhttps://blog.womenfootballscouting.com/l
+ igler/turkiye-kadin-super-ligi/unye/?ref=takvim#nasil-oynuyor\n\nLinki ma
+ çtan önce açın\, rapor son verilerle gelir. Maç günü değişebilir.
+ \nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ unye/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ünye - Kayserispor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-kayserispor-fenerbahce@womenfootballscout
+ ing.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Kayserispor - Fenerbahçe · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Fenerbahçe:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/fenerbahce/?ref=takvim#nasil-oynuyor
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ fenerbahce/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Kayserispor - Fenerbahçe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-haymana-kayserispor@womenfootballscouting
+ .com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Haymana - Kayserispor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Haymana:\nhttps://blog.womenfootballscouting.com
+ /ligler/turkiye-kadin-super-ligi/haymana/?ref=takvim#nasil-oynuyor\n\nLink
+ i maçtan önce açın\, rapor son verilerle gelir. Maç günü değişebi
+ lir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ haymana/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Haymana - Kayserispor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-kayserispor-giresun-sanayi@womenfootballs
+ couting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Kayserispor - Giresun Sanayi · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Giresun Sanayi:\nhttps://blog.womenfootballscout
+ ing.com/ligler/turkiye-kadin-super-ligi/giresun-sanayispor/?ref=takvim#nas
+ il-oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ giresun-sanayispor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Kayserispor - Giresun Sanayi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-kayserispor-galatasaray@womenfootballscou
+ ting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Kayserispor - Galatasaray · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Galatasaray:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/galatasaray/?ref=takvim#nasil-oynuyor
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ galatasaray/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Kayserispor - Galatasaray
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-abb-fomget-kayserispor@womenfootballscout
+ ing.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:ABB Fomget - Kayserispor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, ABB Fomget:\nhttps://blog.womenfootballscouting.
+ com/ligler/turkiye-kadin-super-ligi/abb-fomget/?ref=takvim#nasil-oynuyor\n
+ \nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü değ
+ işebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ abb-fomget/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ABB Fomget - Kayserispor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-kayserispor-bakirkoy-yenimahalle@womenfoo
+ tballscouting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Kayserispor - Bakırköy Yenimahalle · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Bakırköy Yenimahalle:\nhttps://blog.womenfootb
+ allscouting.com/ligler/turkiye-kadin-super-ligi/bakirkoy/?ref=takvim#nasil
+ -oynuyor\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ bakirkoy/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Kayserispor - Bakırköy Yenimahalle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-hakkarigucu-kayserispor@womenfootballscou
+ ting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Hakkarigücü - Kayserispor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Hakkarigücü:\nhttps://blog.womenfootballscouti
+ ng.com/ligler/turkiye-kadin-super-ligi/hakkarigucu/?ref=takvim#nasil-oynuy
+ or\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ hakkarigucu/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hakkarigücü - Kayserispor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-tur1-kayseri-kadin-fk-kayserispor-trabzonspor@womenfootballscou
+ ting.com
+DTSTAMP:20261224T000000Z
+SEQUENCE:23
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Kayserispor - Trabzonspor · Kadın Futbol Süper Ligi
+DESCRIPTION:Rakip raporu\, Trabzonspor:\nhttps://blog.womenfootballscouting
+ .com/ligler/turkiye-kadin-super-ligi/trabzonspor/?ref=takvim#nasil-oynuyor
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/ligler/turkiye-kadin-super-ligi/
+ trabzonspor/?ref=takvim#nasil-oynuyor
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Kayserispor - Trabzonspor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

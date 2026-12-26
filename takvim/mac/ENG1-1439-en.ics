@@ -1,0 +1,284 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tottenham Hotspur matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-tottenham-hotspur-liverpool-fc@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Tottenham Hotspur - Liverpool FC · Women's Super League
+DESCRIPTION:Opponent report\, Liverpool FC:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=Liverpool%20FC&karsi=Tottenham%20Hotspur&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Liverpool
+ %20FC&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Tottenham Hotspur - Liverpool FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-brighton-hove-albion-tottenham-hotspur@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Brighton & Hove Albion - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Opponent report\, Brighton & Hove Albion:\nhttps://womenfootbal
+ lscouting.com/?lig=ENG1&bolum=rakip&takim=Brighton%20%26%20Hove%20Albion&k
+ arsi=Tottenham%20Hotspur&dil=EN&ref=takvim\n\nOpen the link before the mat
+ ch and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Brighton%
+ 20%26%20Hove%20Albion&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Brighton & Hove Albion - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-aston-villa-tottenham-hotspur@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Aston Villa - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Opponent report\, Aston Villa:\nhttps://womenfootballscouting.c
+ om/?lig=ENG1&bolum=rakip&takim=Aston%20Villa&karsi=Tottenham%20Hotspur&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Aston%20V
+ illa&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-tottenham-hotspur-chelsea-fc@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Tottenham Hotspur - Chelsea FC · Women's Super League
+DESCRIPTION:Opponent report\, Chelsea FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Chelsea%20FC&karsi=Tottenham%20Hotspur&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Chelsea%2
+ 0FC&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Tottenham Hotspur - Chelsea FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-tottenham-hotspur-manchester-united@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Tottenham Hotspur - Manchester United · Women's Super League
+DESCRIPTION:Opponent report\, Manchester United:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Manchester%20United&karsi=Tottenham%2
+ 0Hotspur&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20United&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Tottenham Hotspur - Manchester United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-everton-fc-tottenham-hotspur@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Everton FC - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Opponent report\, Everton FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Everton%20FC&karsi=Tottenham%20Hotspur&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Everton%2
+ 0FC&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Everton FC - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-arsenal-fc-tottenham-hotspur@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Arsenal FC - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Opponent report\, Arsenal FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Arsenal%20FC&karsi=Tottenham%20Hotspur&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Arsenal%2
+ 0FC&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Arsenal FC - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-tottenham-hotspur-manchester-city@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Tottenham Hotspur - Manchester City · Women's Super League
+DESCRIPTION:Opponent report\, Manchester City:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=Manchester%20City&karsi=Tottenham%20Hot
+ spur&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20City&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Tottenham Hotspur - Manchester City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-west-ham-united-tottenham-hotspur@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:West Ham United - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Opponent report\, West Ham United:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=West%20Ham%20United&karsi=Tottenham%20H
+ otspur&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=West%20Ha
+ m%20United&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:West Ham United - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-tottenham-hotspur-crystal-palace@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Tottenham Hotspur - Crystal Palace · Women's Super League
+DESCRIPTION:Opponent report\, Crystal Palace:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG1&bolum=rakip&takim=Crystal%20Palace&karsi=Tottenham%20Hotsp
+ ur&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Crystal%2
+ 0Palace&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Tottenham Hotspur - Crystal Palace
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-london-city-lionesses-tottenham-hotspur@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:London City Lionesses - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Opponent report\, London City Lionesses:\nhttps://womenfootball
+ scouting.com/?lig=ENG1&bolum=rakip&takim=London%20City%20Lionesses&karsi=T
+ ottenham%20Hotspur&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=London%20
+ City%20Lionesses&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:London City Lionesses - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-charlton-athletic-tottenham-hotspur@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Charlton Athletic - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Opponent report\, Charlton Athletic:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Charlton%20Athletic&karsi=Tottenham%2
+ 0Hotspur&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Charlton%
+ 20Athletic&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Charlton Athletic - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-1439-tottenham-hotspur-birmingham-city@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Tottenham Hotspur - Birmingham City · Women's Super League
+DESCRIPTION:Opponent report\, Birmingham City:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=Birmingham%20City&karsi=Tottenham%20Hot
+ spur&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Birmingha
+ m%20City&karsi=Tottenham%20Hotspur&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Tottenham Hotspur - Birmingham City
+END:VALARM
+END:VEVENT
+END:VCALENDAR

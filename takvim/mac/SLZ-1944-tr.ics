@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ZFK Spartak Jaffa maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-slz-1944-zfk-napredak-krusevac-zfk-spartak-jaffa@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:ŽFK Napredak Kruševac - ZFK Spartak Jaffa · Super Liga Žene
+DESCRIPTION:Rakip raporu\, ŽFK Napredak Kruševac:\nhttps://womenfootballs
+ couting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Napredak%20Kru%C5%A1evac
+ &karsi=ZFK%20Spartak%20Jaffa&dil=TR&ref=takvim\n\nLinki maçtan önce aç
+ ın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footb
+ all Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0Napredak%20Kru%C5%A1evac&karsi=ZFK%20Spartak%20Jaffa&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ŽFK Napredak Kruševac - ZFK Spartak Jaffa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-slz-1944-zfk-vojvodina-zfk-spartak-jaffa@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:ŽFK Vojvodina - ZFK Spartak Jaffa · Super Liga Žene
+DESCRIPTION:Rakip raporu\, ŽFK Vojvodina:\nhttps://womenfootballscouting.c
+ om/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Vojvodina&karsi=ZFK%20Spartak%20J
+ affa&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0Vojvodina&karsi=ZFK%20Spartak%20Jaffa&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ŽFK Vojvodina - ZFK Spartak Jaffa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-slz-1944-zfk-spartak-jaffa-red-star-belgrade@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:ZFK Spartak Jaffa - Red Star Belgrade · Super Liga Žene
+DESCRIPTION:Rakip raporu\, Red Star Belgrade:\nhttps://womenfootballscoutin
+ g.com/?lig=SLZ&bolum=rakip&takim=Red%20Star%20Belgrade&karsi=ZFK%20Spartak
+ %20Jaffa&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=Red%20Star
+ %20Belgrade&karsi=ZFK%20Spartak%20Jaffa&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ZFK Spartak Jaffa - Red Star Belgrade
+END:VALARM
+END:VEVENT
+END:VCALENDAR

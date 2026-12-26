@@ -1,0 +1,291 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brighton & Hove Albion matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-arsenal-fc-brighton-hove-albion@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Arsenal FC - Brighton & Hove Albion · Women's Super League
+DESCRIPTION:Opponent report\, Arsenal FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Arsenal%20FC&karsi=Brighton%20%26%20Hove%20A
+ lbion&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Arsenal%2
+ 0FC&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Arsenal FC - Brighton & Hove Albion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-brighton-hove-albion-tottenham-hotspur@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Brighton & Hove Albion - Tottenham Hotspur · Women's Super League
+DESCRIPTION:Opponent report\, Tottenham Hotspur:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Tottenham%20Hotspur&karsi=Brighton%20
+ %26%20Hove%20Albion&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Tottenham
+ %20Hotspur&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Brighton & Hove Albion - Tottenham Hotspur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-brighton-hove-albion-birmingham-city@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Brighton & Hove Albion - Birmingham City · Women's Super League
+DESCRIPTION:Opponent report\, Birmingham City:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=Birmingham%20City&karsi=Brighton%20%26%
+ 20Hove%20Albion&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Birmingha
+ m%20City&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Brighton & Hove Albion - Birmingham City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-liverpool-fc-brighton-hove-albion@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Liverpool FC - Brighton & Hove Albion · Women's Super League
+DESCRIPTION:Opponent report\, Liverpool FC:\nhttps://womenfootballscouting.
+ com/?lig=ENG1&bolum=rakip&takim=Liverpool%20FC&karsi=Brighton%20%26%20Hove
+ %20Albion&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Liverpool
+ %20FC&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Liverpool FC - Brighton & Hove Albion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-brighton-hove-albion-everton-fc@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Brighton & Hove Albion - Everton FC · Women's Super League
+DESCRIPTION:Opponent report\, Everton FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Everton%20FC&karsi=Brighton%20%26%20Hove%20A
+ lbion&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Everton%2
+ 0FC&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Brighton & Hove Albion - Everton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-aston-villa-brighton-hove-albion@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Aston Villa - Brighton & Hove Albion · Women's Super League
+DESCRIPTION:Opponent report\, Aston Villa:\nhttps://womenfootballscouting.c
+ om/?lig=ENG1&bolum=rakip&takim=Aston%20Villa&karsi=Brighton%20%26%20Hove%2
+ 0Albion&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Aston%20V
+ illa&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Aston Villa - Brighton & Hove Albion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-west-ham-united-brighton-hove-albion@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:West Ham United - Brighton & Hove Albion · Women's Super League
+DESCRIPTION:Opponent report\, West Ham United:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=West%20Ham%20United&karsi=Brighton%20%2
+ 6%20Hove%20Albion&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=West%20Ha
+ m%20United&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:West Ham United - Brighton & Hove Albion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-brighton-hove-albion-london-city-lionesses@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Brighton & Hove Albion - London City Lionesses · Women's Super Lea
+ gue
+DESCRIPTION:Opponent report\, London City Lionesses:\nhttps://womenfootball
+ scouting.com/?lig=ENG1&bolum=rakip&takim=London%20City%20Lionesses&karsi=B
+ righton%20%26%20Hove%20Albion&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=London%20
+ City%20Lionesses&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Brighton & Hove Albion - London City Lionesses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-charlton-athletic-brighton-hove-albion@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Charlton Athletic - Brighton & Hove Albion · Women's Super League
+DESCRIPTION:Opponent report\, Charlton Athletic:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Charlton%20Athletic&karsi=Brighton%20
+ %26%20Hove%20Albion&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Charlton%
+ 20Athletic&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Charlton Athletic - Brighton & Hove Albion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-brighton-hove-albion-manchester-city@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Brighton & Hove Albion - Manchester City · Women's Super League
+DESCRIPTION:Opponent report\, Manchester City:\nhttps://womenfootballscouti
+ ng.com/?lig=ENG1&bolum=rakip&takim=Manchester%20City&karsi=Brighton%20%26%
+ 20Hove%20Albion&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20City&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Brighton & Hove Albion - Manchester City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-crystal-palace-brighton-hove-albion@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Crystal Palace - Brighton & Hove Albion · Women's Super League
+DESCRIPTION:Opponent report\, Crystal Palace:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG1&bolum=rakip&takim=Crystal%20Palace&karsi=Brighton%20%26%20
+ Hove%20Albion&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Crystal%2
+ 0Palace&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Crystal Palace - Brighton & Hove Albion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-chelsea-fc-brighton-hove-albion@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Chelsea FC - Brighton & Hove Albion · Women's Super League
+DESCRIPTION:Opponent report\, Chelsea FC:\nhttps://womenfootballscouting.co
+ m/?lig=ENG1&bolum=rakip&takim=Chelsea%20FC&karsi=Brighton%20%26%20Hove%20A
+ lbion&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Chelsea%2
+ 0FC&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Chelsea FC - Brighton & Hove Albion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng1-932-brighton-hove-albion-manchester-united@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Brighton & Hove Albion - Manchester United · Women's Super League
+DESCRIPTION:Opponent report\, Manchester United:\nhttps://womenfootballscou
+ ting.com/?lig=ENG1&bolum=rakip&takim=Manchester%20United&karsi=Brighton%20
+ %26%20Hove%20Albion&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=ENG1&bolum=rakip&takim=Mancheste
+ r%20United&karsi=Brighton%20%26%20Hove%20Albion&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Brighton & Hove Albion - Manchester United
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,340 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Madrid CFF maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-madrid-cff-real-sociedad@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Madrid CFF - Real Sociedad · Liga F
+DESCRIPTION:Rakip raporu\, Real Sociedad:\nhttps://womenfootballscouting.co
+ m/?lig=ESP1&bolum=rakip&takim=Real%20Sociedad&karsi=Madrid%20CFF&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20So
+ ciedad&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Madrid CFF - Real Sociedad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-deportivo-alaves-gloriosas-madrid-cff@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deportivo Alavés Gloriosas - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, Deportivo Alavés Gloriosas:\nhttps://womenfootb
+ allscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo%20Alav%C3%A9s%20Glor
+ iosas&karsi=Madrid%20CFF&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo
+ %20Alav%C3%A9s%20Gloriosas&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Deportivo Alavés Gloriosas - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-madrid-cff-rcd-espanyol-barcelona@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Madrid CFF - RCD Espanyol Barcelona · Liga F
+DESCRIPTION:Rakip raporu\, RCD Espanyol Barcelona:\nhttps://womenfootballsc
+ outing.com/?lig=ESP1&bolum=rakip&takim=RCD%20Espanyol%20Barcelona&karsi=Ma
+ drid%20CFF&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RCD%20Esp
+ anyol%20Barcelona&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Madrid CFF - RCD Espanyol Barcelona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-rc-deportivo-a-coruna-madrid-cff@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:RC Deportivo A Coruña - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, RC Deportivo A Coruña:\nhttps://womenfootballsc
+ outing.com/?lig=ESP1&bolum=rakip&takim=RC%20Deportivo%20A%20Coru%C3%B1a&ka
+ rsi=Madrid%20CFF&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
+ on verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RC%20Depo
+ rtivo%20A%20Coru%C3%B1a&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Deportivo A Coruña - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-madrid-cff-sd-eibar@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Madrid CFF - SD Éibar · Liga F
+DESCRIPTION:Rakip raporu\, SD Éibar:\nhttps://womenfootballscouting.com/?l
+ ig=ESP1&bolum=rakip&takim=SD%20%C3%89ibar&karsi=Madrid%20CFF&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20%C3%
+ 89ibar&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Madrid CFF - SD Éibar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-f-c-sevilla-madrid-cff@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:F.C. Sevilla - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, F.C. Sevilla:\nhttps://womenfootballscouting.com
+ /?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=Madrid%20CFF&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
+ villa&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-madrid-cff-club-atletico-de-madrid@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Madrid CFF - Club Atlético de Madrid · Liga F
+DESCRIPTION:Rakip raporu\, Club Atlético de Madrid:\nhttps://womenfootball
+ scouting.com/?lig=ESP1&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20Madri
+ d&karsi=Madrid%20CFF&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rap
+ or son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scout
+ ing
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20Madrid&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Madrid CFF - Club Atlético de Madrid
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-madrid-cff-valencia-feminas-club-de-futbol@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Madrid CFF - Valencia Féminas Club de Fútbol · Liga F
+DESCRIPTION:Rakip raporu\, Valencia Féminas Club de Fútbol:\nhttps://wome
+ nfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9minas%
+ 20Club%20de%20F%C3%BAtbol&karsi=Madrid%20CFF&dil=TR&ref=takvim\n\nLinki ma
+ çtan önce açın\, rapor son verilerle gelir. Maç günü değişebilir.
+ \nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
+ 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=Madrid%20CFF&dil=TR&ref=tak
+ vim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Madrid CFF - Valencia Féminas Club de Fútbol
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-real-sociedad-madrid-cff@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Real Sociedad - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, Real Sociedad:\nhttps://womenfootballscouting.co
+ m/?lig=ESP1&bolum=rakip&takim=Real%20Sociedad&karsi=Madrid%20CFF&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20So
+ ciedad&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-madrid-cff-cd-tenerife-femenino@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Madrid CFF - CD Tenerife Femenino · Liga F
+DESCRIPTION:Rakip raporu\, CD Tenerife Femenino:\nhttps://womenfootballscou
+ ting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tenerife%20Femenino&karsi=Madrid
+ %20CFF&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Madrid CFF - CD Tenerife Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-granada-cf-madrid-cff@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Granada CF - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, Granada CF:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Granada%20CF&karsi=Madrid%20CFF&dil=TR&ref=takv
+ im\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Granada%2
+ 0CF&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Granada CF - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-fc-badalona-women-madrid-cff@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:FC Badalona Women - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, FC Badalona Women:\nhttps://womenfootballscoutin
+ g.com/?lig=ESP1&bolum=rakip&takim=FC%20Badalona%20Women&karsi=Madrid%20CFF
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Bada
+ lona%20Women&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Badalona Women - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-madrid-cff-real-madrid@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Madrid CFF - Real Madrid · Liga F
+DESCRIPTION:Rakip raporu\, Real Madrid:\nhttps://womenfootballscouting.com/
+ ?lig=ESP1&bolum=rakip&takim=Real%20Madrid&karsi=Madrid%20CFF&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20Ma
+ drid&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Madrid CFF - Real Madrid
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-logrono-united-madrid-cff@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Logroño United - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, Logroño United:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=Logro%C3%B1o%20United&karsi=Madrid%20CFF&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Logro%C3%
+ B1o%20United&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Logroño United - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-madrid-cff-fc-barcelona@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Madrid CFF - FC Barcelona · Liga F
+DESCRIPTION:Rakip raporu\, FC Barcelona:\nhttps://womenfootballscouting.com
+ /?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=Madrid%20CFF&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Barc
+ elona&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Madrid CFF - FC Barcelona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-5649-athletic-bilbao-madrid-cff@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Athletic Bilbao - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, Athletic Bilbao:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=Athletic%20Bilbao&karsi=Madrid%20CFF&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Athletic%
+ 20Bilbao&karsi=Madrid%20CFF&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Athletic Bilbao - Madrid CFF
+END:VALARM
+END:VEVENT
+END:VCALENDAR

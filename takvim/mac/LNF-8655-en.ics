@@ -1,0 +1,229 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Racing Power Football Club matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8655-racing-power-football-club-scu-torreense@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Racing Power Football Club - SCU Torreense · Liga BPI
+DESCRIPTION:Opponent report\, SCU Torreense:\nhttps://womenfootballscouting
+ .com/?lig=LNF&bolum=rakip&takim=SCU%20Torreense&karsi=Racing%20Power%20Foo
+ tball%20Club&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SCU%20Torr
+ eense&karsi=Racing%20Power%20Football%20Club&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Racing Power Football Club - SCU Torreense
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8655-racing-power-football-club-sl-benfica@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Racing Power Football Club - SL Benfica · Liga BPI
+DESCRIPTION:Opponent report\, SL Benfica:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=SL%20Benfica&karsi=Racing%20Power%20Football%
+ 20Club&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SL%20Benfi
+ ca&karsi=Racing%20Power%20Football%20Club&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Racing Power Football Club - SL Benfica
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8655-valadares-gaia-futebol-clube-racing-power-football-clu
+ b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Valadares Gaia Futebol Clube - Racing Power Football Club · Liga B
+ PI
+DESCRIPTION:Opponent report\, Valadares Gaia Futebol Clube:\nhttps://womenf
+ ootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%20Gaia%20Futebol%
+ 20Clube&karsi=Racing%20Power%20Football%20Club&dil=EN&ref=takvim\n\nOpen t
+ he link before the match and you get the latest data. The match day may ch
+ ange.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%
+ 20Gaia%20Futebol%20Clube&karsi=Racing%20Power%20Football%20Club&dil=EN&ref
+ =takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valadares Gaia Futebol Clube - Racing Power Football Club
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8655-racing-power-football-club-fc-porto@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Racing Power Football Club - FC Porto · Liga BPI
+DESCRIPTION:Opponent report\, FC Porto:\nhttps://womenfootballscouting.com/
+ ?lig=LNF&bolum=rakip&takim=FC%20Porto&karsi=Racing%20Power%20Football%20Cl
+ ub&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=FC%20Porto
+ &karsi=Racing%20Power%20Football%20Club&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Racing Power Football Club - FC Porto
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8655-sporting-clube-de-braga-feminino-racing-power-football
+ -club@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Sporting Clube de Braga Feminino - Racing Power Football Club · Li
+ ga BPI
+DESCRIPTION:Opponent report\, Sporting Clube de Braga Feminino:\nhttps://wo
+ menfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%20Clube%20de%2
+ 0Braga%20Feminino&karsi=Racing%20Power%20Football%20Club&dil=EN&ref=takvim
+ \n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0Clube%20de%20Braga%20Feminino&karsi=Racing%20Power%20Football%20Club&dil=
+ EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting Clube de Braga Feminino - Racing Power Football Club
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8655-rio-ave-fc-racing-power-football-club@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Rio Ave FC - Racing Power Football Club · Liga BPI
+DESCRIPTION:Opponent report\, Rio Ave FC:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=Rio%20Ave%20FC&karsi=Racing%20Power%20Footbal
+ l%20Club&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Rio%20Ave%
+ 20FC&karsi=Racing%20Power%20Football%20Club&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rio Ave FC - Racing Power Football Club
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8655-racing-power-football-club-vitoria-sport-clube-guimara
+ es@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Racing Power Football Club - Vitória Sport Clube Guimarães · Lig
+ a BPI
+DESCRIPTION:Opponent report\, Vitória Sport Clube Guimarães:\nhttps://wom
+ enfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20Sport%20C
+ lube%20Guimar%C3%A3es&karsi=Racing%20Power%20Football%20Club&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3r
+ ia%20Sport%20Clube%20Guimar%C3%A3es&karsi=Racing%20Power%20Football%20Club
+ &dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Racing Power Football Club - Vitória Sport Clube Guimarães
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8655-c-s-maritimo-racing-power-football-club@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:C.S. Marítimo - Racing Power Football Club · Liga BPI
+DESCRIPTION:Opponent report\, C.S. Marítimo:\nhttps://womenfootballscoutin
+ g.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar%C3%ADtimo&karsi=Racing%20Power
+ %20Football%20Club&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar
+ %C3%ADtimo&karsi=Racing%20Power%20Football%20Club&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:C.S. Marítimo - Racing Power Football Club
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8655-racing-power-football-club-sporting-cp@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Racing Power Football Club - Sporting CP · Liga BPI
+DESCRIPTION:Opponent report\, Sporting CP:\nhttps://womenfootballscouting.c
+ om/?lig=LNF&bolum=rakip&takim=Sporting%20CP&karsi=Racing%20Power%20Footbal
+ l%20Club&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0CP&karsi=Racing%20Power%20Football%20Club&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Racing Power Football Club - Sporting CP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-8655-scu-torreense-racing-power-football-club@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:SCU Torreense - Racing Power Football Club · Liga BPI
+DESCRIPTION:Opponent report\, SCU Torreense:\nhttps://womenfootballscouting
+ .com/?lig=LNF&bolum=rakip&takim=SCU%20Torreense&karsi=Racing%20Power%20Foo
+ tball%20Club&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SCU%20Torr
+ eense&karsi=Racing%20Power%20Football%20Club&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCU Torreense - Racing Power Football Club
+END:VALARM
+END:VEVENT
+END:VCALENDAR

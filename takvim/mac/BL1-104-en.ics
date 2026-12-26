@@ -1,0 +1,284 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eintracht Frankfurt matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-1-fc-koln-eintracht-frankfurt@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:1. FC Köln - Eintracht Frankfurt · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Köln:\nhttps://womenfootballscouting.c
+ om/?lig=BL1&bolum=rakip&takim=1.%20FC%20K%C3%B6ln&karsi=Eintracht%20Frankf
+ urt&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ K%C3%B6ln&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Köln - Eintracht Frankfurt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-1-fc-nuremberg-eintracht-frankfurt@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:1. FC Nuremberg - Eintracht Frankfurt · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Nuremberg:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=Eintracht%20Fr
+ ankfurt&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Nuremberg&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Nuremberg - Eintracht Frankfurt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-eintracht-frankfurt-1-fc-union-berlin@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Eintracht Frankfurt - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Union Berlin:\nhttps://womenfootballsco
+ uting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Union%20Berlin&karsi=Eintra
+ cht%20Frankfurt&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Union%20Berlin&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-1899-hoffenheim-eintracht-frankfurt@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:1899 Hoffenheim - Eintracht Frankfurt · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1899 Hoffenheim:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1899%20Hoffenheim&karsi=Eintracht%20Fran
+ kfurt&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1899%20Hof
+ fenheim&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - Eintracht Frankfurt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-eintracht-frankfurt-1-fsv-mainz-05@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Eintracht Frankfurt - 1. FSV Mainz 05 · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FSV Mainz 05:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%20Mainz%2005&karsi=Eintracht%20
+ Frankfurt&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%2
+ 0Mainz%2005&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt - 1. FSV Mainz 05
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-fc-bayern-munich-eintracht-frankfurt@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:FC Bayern Munich - Eintracht Frankfurt · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, FC Bayern Munich:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=FC%20Bayern%20Munich&karsi=Eintracht%20
+ Frankfurt&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=FC%20Bayer
+ n%20Munich&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Bayern Munich - Eintracht Frankfurt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-eintracht-frankfurt-bayer-leverkusen@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Eintracht Frankfurt - Bayer Leverkusen · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Bayer Leverkusen:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=Bayer%20Leverkusen&karsi=Eintracht%20Fr
+ ankfurt&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Bayer%20Le
+ verkusen&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt - Bayer Leverkusen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-eintracht-frankfurt-vfb-stuttgart-1893@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Eintracht Frankfurt - VfB Stuttgart 1893 · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, VfB Stuttgart 1893:\nhttps://womenfootballsco
+ uting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stuttgart%201893&karsi=Eintrach
+ t%20Frankfurt&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stut
+ tgart%201893&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt - VfB Stuttgart 1893
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-vfl-wolfsburg-eintracht-frankfurt@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:VfL Wolfsburg - Eintracht Frankfurt · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, VfL Wolfsburg:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=VfL%20Wolfsburg&karsi=Eintracht%20Frankfur
+ t&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfL%20Wolf
+ sburg&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - Eintracht Frankfurt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-eintracht-frankfurt-rasenballsport-leipzig@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Eintracht Frankfurt - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Rasenballsport Leipzig:\nhttps://womenfootbal
+ lscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=Ei
+ ntracht%20Frankfurt&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
+ port%20Leipzig&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-hamburger-sv-eintracht-frankfurt@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Hamburger SV - Eintracht Frankfurt · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Hamburger SV:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=Hamburger%20SV&karsi=Eintracht%20Frankfurt&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Hamburger%
+ 20SV&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hamburger SV - Eintracht Frankfurt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-eintracht-frankfurt-werder-bremen@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Eintracht Frankfurt - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Werder Bremen:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=Werder%20Bremen&karsi=Eintracht%20Frankfur
+ t&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Werder%20B
+ remen&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-104-sc-freiburg-eintracht-frankfurt@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:SC Freiburg - Eintracht Frankfurt · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, SC Freiburg:\nhttps://womenfootballscouting.c
+ om/?lig=BL1&bolum=rakip&takim=SC%20Freiburg&karsi=Eintracht%20Frankfurt&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=SC%20Freib
+ urg&karsi=Eintracht%20Frankfurt&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SC Freiburg - Eintracht Frankfurt
+END:VALARM
+END:VEVENT
+END:VCALENDAR

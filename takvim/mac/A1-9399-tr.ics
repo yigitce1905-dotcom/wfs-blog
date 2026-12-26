@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SPG Union Kleinmünchen/Blau-Weiß Linz maçları ve rakip rap
+ orları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-a1-9399-sk-sturm-graz-spg-union-kleinmunchen-blau-weis-linz@wom
+ enfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:SK Sturm Graz - SPG Union Kleinmünchen/Blau-Weiß Linz · ÖFB Fra
+ uen-Bundesliga
+DESCRIPTION:Rakip raporu\, SK Sturm Graz:\nhttps://womenfootballscouting.co
+ m/?lig=A1&bolum=rakip&takim=SK%20Sturm%20Graz&karsi=SPG%20Union%20Kleinm%C
+ 3%BCnchen%2FBlau-Wei%C3%9F%20Linz&dil=TR&ref=takvim\n\nLinki maçtan önc
+ e açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SK%20Sturm%
+ 20Graz&karsi=SPG%20Union%20Kleinm%C3%BCnchen%2FBlau-Wei%C3%9F%20Linz&dil=T
+ R&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SK Sturm Graz - SPG Union Kleinmünchen/Blau-Weiß Linz
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-9399-spg-union-kleinmunchen-blau-weis-linz-fk-austria-wien@w
+ omenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:SPG Union Kleinmünchen/Blau-Weiß Linz - FK Austria Wien · ÖFB F
+ rauen-Bundesliga
+DESCRIPTION:Rakip raporu\, FK Austria Wien:\nhttps://womenfootballscouting.
+ com/?lig=A1&bolum=rakip&takim=FK%20Austria%20Wien&karsi=SPG%20Union%20Klei
+ nm%C3%BCnchen%2FBlau-Wei%C3%9F%20Linz&dil=TR&ref=takvim\n\nLinki maçta
+ n önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWo
+ men's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=FK%20Austri
+ a%20Wien&karsi=SPG%20Union%20Kleinm%C3%BCnchen%2FBlau-Wei%C3%9F%20Linz&dil
+ =TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SPG Union Kleinmünchen/Blau-Weiß Linz - FK Austria Wien
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-9399-spg-union-kleinmunchen-blau-weis-linz-skn-st-polten-fra
+ uen@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:SPG Union Kleinmünchen/Blau-Weiß Linz - SKN St. Pölten Fraue
+ n · ÖFB Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SKN St. Pölten Frauen:\nhttps://womenfootballsc
+ outing.com/?lig=A1&bolum=rakip&takim=SKN%20St.%20P%C3%B6lten%20Frauen&kars
+ i=SPG%20Union%20Kleinm%C3%BCnchen%2FBlau-Wei%C3%9F%20Linz&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SKN%20St.%2
+ 0P%C3%B6lten%20Frauen&karsi=SPG%20Union%20Kleinm%C3%BCnchen%2FBlau-Wei%C3%
+ 9F%20Linz&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SPG Union Kleinmünchen/Blau-Weiß Linz - SKN St. Pölten Fraue
+ n
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-9399-spg-union-kleinmunchen-blau-weis-linz-scr-altach@womenf
+ ootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SPG Union Kleinmünchen/Blau-Weiß Linz - SCR Altach · ÖFB Frauen
+ -Bundesliga
+DESCRIPTION:Rakip raporu\, SCR Altach:\nhttps://womenfootballscouting.com/?
+ lig=A1&bolum=rakip&takim=SCR%20Altach&karsi=SPG%20Union%20Kleinm%C3%BCnche
+ n%2FBlau-Wei%C3%9F%20Linz&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SCR%20Altac
+ h&karsi=SPG%20Union%20Kleinm%C3%BCnchen%2FBlau-Wei%C3%9F%20Linz&dil=TR&ref
+ =takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SPG Union Kleinmünchen/Blau-Weiß Linz - SCR Altach
+END:VALARM
+END:VEVENT
+END:VCALENDAR

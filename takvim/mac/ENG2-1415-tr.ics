@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ipswich Town maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-ipswich-town-newcastle-united@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Ipswich Town - Newcastle United · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Newcastle United:\nhttps://womenfootballscouting
+ .com/?lig=ENG2&bolum=rakip&takim=Newcastle%20United&karsi=Ipswich%20Town&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Newcastle
+ %20United&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ipswich Town - Newcastle United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-burnley-fc-ipswich-town@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Burnley FC - Ipswich Town · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Burnley FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG2&bolum=rakip&takim=Burnley%20FC&karsi=Ipswich%20Town&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Burnley%2
+ 0FC&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Burnley FC - Ipswich Town
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-ipswich-town-watford-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Ipswich Town - Watford FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Watford FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG2&bolum=rakip&takim=Watford%20FC&karsi=Ipswich%20Town&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Watford%2
+ 0FC&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ipswich Town - Watford FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-nottingham-forest-ipswich-town@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Nottingham Forest - Ipswich Town · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Nottingham Forest:\nhttps://womenfootballscoutin
+ g.com/?lig=ENG2&bolum=rakip&takim=Nottingham%20Forest&karsi=Ipswich%20Town
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Nottingha
+ m%20Forest&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nottingham Forest - Ipswich Town
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-ipswich-town-durham-women-fc@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Ipswich Town - Durham Women FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Durham Women FC:\nhttps://womenfootballscouting.
+ com/?lig=ENG2&bolum=rakip&takim=Durham%20Women%20FC&karsi=Ipswich%20Town&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Durham%20
+ Women%20FC&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ipswich Town - Durham Women FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-sunderland-afc-ipswich-town@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Sunderland AFC - Ipswich Town · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Sunderland AFC:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Sunderland%20AFC&karsi=Ipswich%20Town&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sunderlan
+ d%20AFC&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sunderland AFC - Ipswich Town
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-ipswich-town-sheffield-united@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ipswich Town - Sheffield United · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Sheffield United:\nhttps://womenfootballscouting
+ .com/?lig=ENG2&bolum=rakip&takim=Sheffield%20United&karsi=Ipswich%20Town&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Sheffield
+ %20United&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ipswich Town - Sheffield United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-ipswich-town-burnley-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Ipswich Town - Burnley FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Burnley FC:\nhttps://womenfootballscouting.com/?
+ lig=ENG2&bolum=rakip&takim=Burnley%20FC&karsi=Ipswich%20Town&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Burnley%2
+ 0FC&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ipswich Town - Burnley FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-bristol-city-ipswich-town@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Bristol City - Ipswich Town · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Bristol City:\nhttps://womenfootballscouting.com
+ /?lig=ENG2&bolum=rakip&takim=Bristol%20City&karsi=Ipswich%20Town&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Bristol%2
+ 0City&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bristol City - Ipswich Town
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-ipswich-town-leicester-city@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Ipswich Town - Leicester City · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Leicester City:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Leicester%20City&karsi=Ipswich%20Town&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Leicester
+ %20City&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ipswich Town - Leicester City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-newcastle-united-ipswich-town@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Newcastle United - Ipswich Town · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Newcastle United:\nhttps://womenfootballscouting
+ .com/?lig=ENG2&bolum=rakip&takim=Newcastle%20United&karsi=Ipswich%20Town&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Newcastle
+ %20United&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United - Ipswich Town
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-ipswich-town-southampton-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Ipswich Town - Southampton FC · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Southampton FC:\nhttps://womenfootballscouting.c
+ om/?lig=ENG2&bolum=rakip&takim=Southampton%20FC&karsi=Ipswich%20Town&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Southampt
+ on%20FC&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Ipswich Town - Southampton FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-eng2-1415-wolverhampton-wanderers-ipswich-town@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Wolverhampton Wanderers - Ipswich Town · Women's Super League 2
+DESCRIPTION:Rakip raporu\, Wolverhampton Wanderers:\nhttps://womenfootballs
+ couting.com/?lig=ENG2&bolum=rakip&takim=Wolverhampton%20Wanderers&karsi=Ip
+ swich%20Town&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ENG2&bolum=rakip&takim=Wolverham
+ pton%20Wanderers&karsi=Ipswich%20Town&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wolverhampton Wanderers - Ipswich Town
+END:VALARM
+END:VEVENT
+END:VCALENDAR

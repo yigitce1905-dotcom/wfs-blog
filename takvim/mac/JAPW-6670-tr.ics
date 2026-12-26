@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cerezo Osaka maçları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-cerezo-osaka-ac-nagano-parceiro@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Cerezo Osaka - AC Nagano Parceiro · WE League
+DESCRIPTION:Rakip raporu\, AC Nagano Parceiro:\nhttps://womenfootballscouti
+ ng.com/?lig=JAPW&bolum=rakip&takim=AC%20Nagano%20Parceiro&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=AC%20Naga
+ no%20Parceiro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cerezo Osaka - AC Nagano Parceiro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-sanfrecce-hiroshima-regina-cerezo-osaka@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Sanfrecce Hiroshima Regina - Cerezo Osaka · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sanfrecce Hiroshima Regina - Cerezo Osaka
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-cerezo-osaka-inac-kobe-leonessa@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Cerezo Osaka - INAC Kobe Leonessa · WE League
+DESCRIPTION:Rakip raporu\, INAC Kobe Leonessa:\nhttps://womenfootballscouti
+ ng.com/?lig=JAPW&bolum=rakip&takim=INAC%20Kobe%20Leonessa&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=INAC%20Ko
+ be%20Leonessa&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cerezo Osaka - INAC Kobe Leonessa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-cerezo-osaka-mynavi-sendai@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Cerezo Osaka - Mynavi Sendai · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cerezo Osaka - Mynavi Sendai
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-nojima-stella-kanagawa-cerezo-osaka@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Nojima Stella Kanagawa - Cerezo Osaka · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nojima Stella Kanagawa - Cerezo Osaka
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-cerezo-osaka-ntv-beleza@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Cerezo Osaka - NTV Beleza · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cerezo Osaka - NTV Beleza
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-urawa-reds-diamonds-cerezo-osaka@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Urawa Reds Diamonds - Cerezo Osaka · WE League
+DESCRIPTION:Rakip raporu\, Urawa Reds Diamonds:\nhttps://womenfootballscout
+ ing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
+ eds%20Diamonds&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Urawa Reds Diamonds - Cerezo Osaka
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-cerezo-osaka-rb-omiya-ardija-women@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Cerezo Osaka - RB Omiya Ardija Women · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cerezo Osaka - RB Omiya Ardija Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-cerezo-osaka-jef-united-ichihara-chiba@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Cerezo Osaka - JEF United Ichihara Chiba · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cerezo Osaka - JEF United Ichihara Chiba
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-as-elfen-saitama-cerezo-osaka@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:AS Elfen Saitama - Cerezo Osaka · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Elfen Saitama - Cerezo Osaka
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-6670-albirex-niigata-cerezo-osaka@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Albirex Niigata - Cerezo Osaka · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Albirex Niigata - Cerezo Osaka
+END:VALARM
+END:VEVENT
+END:VCALENDAR

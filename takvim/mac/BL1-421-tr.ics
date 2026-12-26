@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Werder Bremen maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-werder-bremen-1-fsv-mainz-05@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Werder Bremen - 1. FSV Mainz 05 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FSV Mainz 05:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1.%20FSV%20Mainz%2005&karsi=Werder%20Bremen
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%2
+ 0Mainz%2005&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Werder Bremen - 1. FSV Mainz 05
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-rasenballsport-leipzig-werder-bremen@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Rasenballsport Leipzig - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Rasenballsport Leipzig:\nhttps://womenfootballsc
+ outing.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=Werde
+ r%20Bremen&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
+ port%20Leipzig&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rasenballsport Leipzig - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-werder-bremen-vfl-wolfsburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Werder Bremen - VfL Wolfsburg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, VfL Wolfsburg:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=VfL%20Wolfsburg&karsi=Werder%20Bremen&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfL%20Wolf
+ sburg&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Werder Bremen - VfL Wolfsburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-hamburger-sv-werder-bremen@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Hamburger SV - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Hamburger SV:\nhttps://womenfootballscouting.com
+ /?lig=BL1&bolum=rakip&takim=Hamburger%20SV&karsi=Werder%20Bremen&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Hamburger%
+ 20SV&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hamburger SV - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-vfb-stuttgart-1893-werder-bremen@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:VfB Stuttgart 1893 - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, VfB Stuttgart 1893:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=VfB%20Stuttgart%201893&karsi=Werder%20Br
+ emen&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stut
+ tgart%201893&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfB Stuttgart 1893 - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-werder-bremen-bayer-leverkusen@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Werder Bremen - Bayer Leverkusen · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Bayer Leverkusen:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=Bayer%20Leverkusen&karsi=Werder%20Bremen&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Bayer%20Le
+ verkusen&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Werder Bremen - Bayer Leverkusen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-1899-hoffenheim-werder-bremen@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:1899 Hoffenheim - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1899 Hoffenheim:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1899%20Hoffenheim&karsi=Werder%20Bremen&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1899%20Hof
+ fenheim&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-sc-freiburg-werder-bremen@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:SC Freiburg - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SC Freiburg:\nhttps://womenfootballscouting.com/
+ ?lig=BL1&bolum=rakip&takim=SC%20Freiburg&karsi=Werder%20Bremen&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=SC%20Freib
+ urg&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SC Freiburg - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-werder-bremen-fc-bayern-munich@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Werder Bremen - FC Bayern Munich · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, FC Bayern Munich:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=FC%20Bayern%20Munich&karsi=Werder%20Bremen
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=FC%20Bayer
+ n%20Munich&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Werder Bremen - FC Bayern Munich
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-1-fc-union-berlin-werder-bremen@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:1. FC Union Berlin - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Union Berlin:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Union%20Berlin&karsi=Werder%20
+ Bremen&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Union%20Berlin&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Union Berlin - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-werder-bremen-1-fc-koln@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Werder Bremen - 1. FC Köln · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Köln:\nhttps://womenfootballscouting.com/
+ ?lig=BL1&bolum=rakip&takim=1.%20FC%20K%C3%B6ln&karsi=Werder%20Bremen&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ K%C3%B6ln&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Werder Bremen - 1. FC Köln
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-eintracht-frankfurt-werder-bremen@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Eintracht Frankfurt - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Eintracht Frankfurt:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=Eintracht%20Frankfurt&karsi=Werder%20Br
+ emen&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Eintracht%
+ 20Frankfurt&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-421-werder-bremen-1-fc-nuremberg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Werder Bremen - 1. FC Nuremberg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Nuremberg:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=Werder%20Bremen&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Nuremberg&karsi=Werder%20Bremen&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Werder Bremen - 1. FC Nuremberg
+END:VALARM
+END:VEVENT
+END:VCALENDAR

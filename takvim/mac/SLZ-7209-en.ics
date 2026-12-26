@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ŽFK Napredak Kruševac matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-slz-7209-zfk-napredak-krusevac-zfk-spartak-jaffa@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:ŽFK Napredak Kruševac - ZFK Spartak Jaffa · Super Liga Žene
+DESCRIPTION:Opponent report\, ZFK Spartak Jaffa:\nhttps://womenfootballscou
+ ting.com/?lig=SLZ&bolum=rakip&takim=ZFK%20Spartak%20Jaffa&karsi=%C5%BDFK%2
+ 0Napredak%20Kru%C5%A1evac&dil=EN&ref=takvim\n\nOpen the link before the ma
+ tch and you get the latest data. The match day may change.\nWomen's Footba
+ ll Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=ZFK%20Spar
+ tak%20Jaffa&karsi=%C5%BDFK%20Napredak%20Kru%C5%A1evac&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ŽFK Napredak Kruševac - ZFK Spartak Jaffa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-slz-7209-zfk-tsc-kanjiza-zfk-napredak-krusevac@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:ZFK TSC Kanjiza - ŽFK Napredak Kruševac · Super Liga Žene
+DESCRIPTION:Opponent report\, ZFK TSC Kanjiza:\nhttps://womenfootballscouti
+ ng.com/?lig=SLZ&bolum=rakip&takim=ZFK%20TSC%20Kanjiza&karsi=%C5%BDFK%20Nap
+ redak%20Kru%C5%A1evac&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=ZFK%20TSC%
+ 20Kanjiza&karsi=%C5%BDFK%20Napredak%20Kru%C5%A1evac&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ZFK TSC Kanjiza - ŽFK Napredak Kruševac
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-slz-7209-zfk-napredak-krusevac-zfk-vojvodina@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:ŽFK Napredak Kruševac - ŽFK Vojvodina · Super Liga Žene
+DESCRIPTION:Opponent report\, ŽFK Vojvodina:\nhttps://womenfootballscoutin
+ g.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Vojvodina&karsi=%C5%BDFK%20Nap
+ redak%20Kru%C5%A1evac&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0Vojvodina&karsi=%C5%BDFK%20Napredak%20Kru%C5%A1evac&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ŽFK Napredak Kruševac - ŽFK Vojvodina
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Red Bull Salzburg matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-a1-12636-red-bull-salzburg-fk-austria-wien@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Red Bull Salzburg - FK Austria Wien · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, FK Austria Wien:\nhttps://womenfootballscouti
+ ng.com/?lig=A1&bolum=rakip&takim=FK%20Austria%20Wien&karsi=Red%20Bull%20Sa
+ lzburg&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=FK%20Austri
+ a%20Wien&karsi=Red%20Bull%20Salzburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Red Bull Salzburg - FK Austria Wien
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-12636-scr-altach-red-bull-salzburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:SCR Altach - Red Bull Salzburg · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, SCR Altach:\nhttps://womenfootballscouting.co
+ m/?lig=A1&bolum=rakip&takim=SCR%20Altach&karsi=Red%20Bull%20Salzburg&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SCR%20Altac
+ h&karsi=Red%20Bull%20Salzburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCR Altach - Red Bull Salzburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-12636-red-bull-salzburg-lask@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Red Bull Salzburg - LASK · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, LASK:\nhttps://womenfootballscouting.com/?lig
+ =A1&bolum=rakip&takim=LASK&karsi=Red%20Bull%20Salzburg&dil=EN&ref=takvim\n
+ \nOpen the link before the match and you get the latest data. The match da
+ y may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=LASK&karsi=
+ Red%20Bull%20Salzburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Red Bull Salzburg - LASK
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-12636-red-bull-salzburg-sk-rapid-wien@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Red Bull Salzburg - SK Rapid Wien · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, SK Rapid Wien:\nhttps://womenfootballscouting
+ .com/?lig=A1&bolum=rakip&takim=SK%20Rapid%20Wien&karsi=Red%20Bull%20Salzbu
+ rg&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SK%20Rapid%
+ 20Wien&karsi=Red%20Bull%20Salzburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Red Bull Salzburg - SK Rapid Wien
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-12636-first-vienna-fc-1894-red-bull-salzburg@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:First Vienna FC 1894 - Red Bull Salzburg · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, First Vienna FC 1894:\nhttps://womenfootballs
+ couting.com/?lig=A1&bolum=rakip&takim=First%20Vienna%20FC%201894&karsi=Red
+ %20Bull%20Salzburg&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=First%20Vie
+ nna%20FC%201894&karsi=Red%20Bull%20Salzburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:First Vienna FC 1894 - Red Bull Salzburg
+END:VALARM
+END:VEVENT
+END:VCALENDAR

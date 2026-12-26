@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ZFK TSC Kanjiza matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-slz-9762-zfk-tsc-kanjiza-zfk-milutinac-2023-zemun@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:ZFK TSC Kanjiza - ŽFK Milutinac 2023 - Zemun · Super Liga Žene
+DESCRIPTION:Opponent report\, ŽFK Milutinac 2023 - Zemun:\nhttps://womenfo
+ otballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Milutinac%202023%
+ 20-%20Zemun&karsi=ZFK%20TSC%20Kanjiza&dil=EN&ref=takvim\n\nOpen the link b
+ efore the match and you get the latest data. The match day may change.\nWo
+ men's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0Milutinac%202023%20-%20Zemun&karsi=ZFK%20TSC%20Kanjiza&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ZFK TSC Kanjiza - ŽFK Milutinac 2023 - Zemun
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-slz-9762-zfk-tsc-kanjiza-zfk-napredak-krusevac@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:ZFK TSC Kanjiza - ŽFK Napredak Kruševac · Super Liga Žene
+DESCRIPTION:Opponent report\, ŽFK Napredak Kruševac:\nhttps://womenfootba
+ llscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Napredak%20Kru%C5%A1e
+ vac&karsi=ZFK%20TSC%20Kanjiza&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0Napredak%20Kru%C5%A1evac&karsi=ZFK%20TSC%20Kanjiza&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ZFK TSC Kanjiza - ŽFK Napredak Kruševac
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-slz-9762-zfk-masinac-zfk-tsc-kanjiza@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:ŽFK Mašinac - ZFK TSC Kanjiza · Super Liga Žene
+DESCRIPTION:Opponent report\, ŽFK Mašinac:\nhttps://womenfootballscouting
+ .com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Ma%C5%A1inac&karsi=ZFK%20TSC%20
+ Kanjiza&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0Ma%C5%A1inac&karsi=ZFK%20TSC%20Kanjiza&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ŽFK Mašinac - ZFK TSC Kanjiza
+END:VALARM
+END:VEVENT
+END:VCALENDAR

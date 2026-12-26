@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rasenballsport Leipzig maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-bayer-leverkusen-rasenballsport-leipzig@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Bayer Leverkusen - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Bayer Leverkusen:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=Bayer%20Leverkusen&karsi=Rasenballsport%20
+ Leipzig&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Bayer%20Le
+ verkusen&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bayer Leverkusen - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-rasenballsport-leipzig-werder-bremen@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Rasenballsport Leipzig - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Werder Bremen:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=Werder%20Bremen&karsi=Rasenballsport%20Leipzi
+ g&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Werder%20B
+ remen&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rasenballsport Leipzig - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-rasenballsport-leipzig-hamburger-sv@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Rasenballsport Leipzig - Hamburger SV · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Hamburger SV:\nhttps://womenfootballscouting.com
+ /?lig=BL1&bolum=rakip&takim=Hamburger%20SV&karsi=Rasenballsport%20Leipzig&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Hamburger%
+ 20SV&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rasenballsport Leipzig - Hamburger SV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-1-fc-nuremberg-rasenballsport-leipzig@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:1. FC Nuremberg - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Nuremberg:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=Rasenballsport%20
+ Leipzig&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Nuremberg&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Nuremberg - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-rasenballsport-leipzig-1-fc-union-berlin@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Rasenballsport Leipzig - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Union Berlin:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Union%20Berlin&karsi=Rasenball
+ sport%20Leipzig&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Union%20Berlin&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rasenballsport Leipzig - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-1-fsv-mainz-05-rasenballsport-leipzig@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:1. FSV Mainz 05 - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FSV Mainz 05:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1.%20FSV%20Mainz%2005&karsi=Rasenballsport%
+ 20Leipzig&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%2
+ 0Mainz%2005&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FSV Mainz 05 - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-rasenballsport-leipzig-sc-freiburg@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Rasenballsport Leipzig - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SC Freiburg:\nhttps://womenfootballscouting.com/
+ ?lig=BL1&bolum=rakip&takim=SC%20Freiburg&karsi=Rasenballsport%20Leipzig&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=SC%20Freib
+ urg&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rasenballsport Leipzig - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-fc-bayern-munich-rasenballsport-leipzig@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:FC Bayern Munich - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, FC Bayern Munich:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=FC%20Bayern%20Munich&karsi=Rasenballsport%
+ 20Leipzig&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=FC%20Bayer
+ n%20Munich&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Bayern Munich - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-rasenballsport-leipzig-1-fc-koln@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Rasenballsport Leipzig - 1. FC Köln · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Köln:\nhttps://womenfootballscouting.com/
+ ?lig=BL1&bolum=rakip&takim=1.%20FC%20K%C3%B6ln&karsi=Rasenballsport%20Leip
+ zig&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ K%C3%B6ln&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rasenballsport Leipzig - 1. FC Köln
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-eintracht-frankfurt-rasenballsport-leipzig@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Eintracht Frankfurt - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Eintracht Frankfurt:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=Eintracht%20Frankfurt&karsi=Rasenballsp
+ ort%20Leipzig&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Eintracht%
+ 20Frankfurt&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-vfl-wolfsburg-rasenballsport-leipzig@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:VfL Wolfsburg - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, VfL Wolfsburg:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=VfL%20Wolfsburg&karsi=Rasenballsport%20Leipzi
+ g&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfL%20Wolf
+ sburg&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-rasenballsport-leipzig-vfb-stuttgart-1893@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Rasenballsport Leipzig - VfB Stuttgart 1893 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, VfB Stuttgart 1893:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=VfB%20Stuttgart%201893&karsi=Rasenballsp
+ ort%20Leipzig&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stut
+ tgart%201893&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rasenballsport Leipzig - VfB Stuttgart 1893
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-6053-1899-hoffenheim-rasenballsport-leipzig@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:1899 Hoffenheim - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1899 Hoffenheim:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1899%20Hoffenheim&karsi=Rasenballsport%20Le
+ ipzig&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1899%20Hof
+ fenheim&karsi=Rasenballsport%20Leipzig&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1899 Hoffenheim - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+END:VCALENDAR

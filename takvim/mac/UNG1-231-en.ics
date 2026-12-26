@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MTK Hungaria matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-ung1-231-pecsi-mecsek-fc-mtk-hungaria@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Pécsi Mecsek FC - MTK Hungaria · Női NB I
+DESCRIPTION:Opponent report\, Pécsi Mecsek FC:\nhttps://womenfootballscout
+ ing.com/?lig=UNG1&bolum=rakip&takim=P%C3%A9csi%20Mecsek%20FC&karsi=MTK%20H
+ ungaria&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=P%C3%A9cs
+ i%20Mecsek%20FC&karsi=MTK%20Hungaria&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Pécsi Mecsek FC - MTK Hungaria
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-231-mtk-hungaria-gyori-eto-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:MTK Hungaria - Győri ETO FC · Női NB I
+DESCRIPTION:Opponent report\, Győri ETO FC:\nhttps://womenfootballscouting
+ .com/?lig=UNG1&bolum=rakip&takim=Gy%C5%91ri%20ETO%20FC&karsi=MTK%20Hungari
+ a&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Gy%C5%91r
+ i%20ETO%20FC&karsi=MTK%20Hungaria&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:MTK Hungaria - Győri ETO FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-231-ujpest-fc-mtk-hungaria@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Újpest FC - MTK Hungaria · Női NB I
+DESCRIPTION:Opponent report\, Újpest FC:\nhttps://womenfootballscouting.co
+ m/?lig=UNG1&bolum=rakip&takim=%C3%9Ajpest%20FC&karsi=MTK%20Hungaria&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=%C3%9Ajpe
+ st%20FC&karsi=MTK%20Hungaria&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Újpest FC - MTK Hungaria
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-231-mtk-hungaria-ferencvaros-budapest@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:MTK Hungaria - Ferencváros Budapest · Női NB I
+DESCRIPTION:Opponent report\, Ferencváros Budapest:\nhttps://womenfootball
+ scouting.com/?lig=UNG1&bolum=rakip&takim=Ferencv%C3%A1ros%20Budapest&karsi
+ =MTK%20Hungaria&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Ferencv%C
+ 3%A1ros%20Budapest&karsi=MTK%20Hungaria&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:MTK Hungaria - Ferencváros Budapest
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-231-diosgyori-vtk-mtk-hungaria@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Diósgyöri VTK - MTK Hungaria · Női NB I
+DESCRIPTION:Opponent report\, Diósgyöri VTK:\nhttps://womenfootballscouti
+ ng.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C3%B6ri%20VTK&karsi=MTK%20H
+ ungaria&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3s
+ gy%C3%B6ri%20VTK&karsi=MTK%20Hungaria&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Diósgyöri VTK - MTK Hungaria
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ung1-231-mtk-hungaria-puskas-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:MTK Hungaria - Puskas FC · Női NB I
+DESCRIPTION:Opponent report\, Puskas FC:\nhttps://womenfootballscouting.com
+ /?lig=UNG1&bolum=rakip&takim=Puskas%20FC&karsi=MTK%20Hungaria&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Puskas%20
+ FC&karsi=MTK%20Hungaria&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:MTK Hungaria - Puskas FC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

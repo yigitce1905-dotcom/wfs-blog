@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LASK maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-a1-8953-lask-sk-rapid-wien@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:LASK - SK Rapid Wien · ÖFB Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SK Rapid Wien:\nhttps://womenfootballscouting.co
+ m/?lig=A1&bolum=rakip&takim=SK%20Rapid%20Wien&karsi=LASK&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SK%20Rapid%
+ 20Wien&karsi=LASK&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:LASK - SK Rapid Wien
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-8953-red-bull-salzburg-lask@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Red Bull Salzburg - LASK · ÖFB Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Red Bull Salzburg:\nhttps://womenfootballscoutin
+ g.com/?lig=A1&bolum=rakip&takim=Red%20Bull%20Salzburg&karsi=LASK&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=Red%20Bull%
+ 20Salzburg&karsi=LASK&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Red Bull Salzburg - LASK
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-8953-lask-first-vienna-fc-1894@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:LASK - First Vienna FC 1894 · ÖFB Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, First Vienna FC 1894:\nhttps://womenfootballscou
+ ting.com/?lig=A1&bolum=rakip&takim=First%20Vienna%20FC%201894&karsi=LASK&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=First%20Vie
+ nna%20FC%201894&karsi=LASK&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:LASK - First Vienna FC 1894
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-8953-spg-fc-sudburgenland-tsv-hartberg-lask@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SPG FC Südburgenland/TSV Hartberg - LASK · ÖFB Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SPG FC Südburgenland/TSV Hartberg:\nhttps://wom
+ enfootballscouting.com/?lig=A1&bolum=rakip&takim=SPG%20FC%20S%C3%BCdburgen
+ land%2FTSV%20Hartberg&karsi=LASK&dil=TR&ref=takvim\n\nLinki maçtan önc
+ e açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SPG%20FC%20
+ S%C3%BCdburgenland%2FTSV%20Hartberg&karsi=LASK&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SPG FC Südburgenland/TSV Hartberg - LASK
+END:VALARM
+END:VEVENT
+END:VCALENDAR

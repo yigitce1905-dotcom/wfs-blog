@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yverdon-Sport FC matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-sui1-434-yverdon-sport-fc-fc-luzern@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Yverdon-Sport FC - FC Luzern · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Luzern:\nhttps://womenfootballscouting.com
+ /?lig=SUI1&bolum=rakip&takim=FC%20Luzern&karsi=Yverdon-Sport%20FC&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Luze
+ rn&karsi=Yverdon-Sport%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Yverdon-Sport FC - FC Luzern
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-434-yverdon-sport-fc-fc-st-gallen-1879@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Yverdon-Sport FC - FC St. Gallen 1879 · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC St. Gallen 1879:\nhttps://womenfootballsco
+ uting.com/?lig=SUI1&bolum=rakip&takim=FC%20St.%20Gallen%201879&karsi=Yverd
+ on-Sport%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20St.%
+ 20Gallen%201879&karsi=Yverdon-Sport%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Yverdon-Sport FC - FC St. Gallen 1879
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-434-fc-rapperswil-jona-yverdon-sport-fc@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:FC Rapperswil/Jona - Yverdon-Sport FC · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Rapperswil/Jona:\nhttps://womenfootballsco
+ uting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil%2FJona&karsi=Yverdon
+ -Sport%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapp
+ erswil%2FJona&karsi=Yverdon-Sport%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Rapperswil/Jona - Yverdon-Sport FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-434-yverdon-sport-fc-servette-fccf@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Yverdon-Sport FC - Servette FCCF · AXA Women's Super League
+DESCRIPTION:Opponent report\, Servette FCCF:\nhttps://womenfootballscouting
+ .com/?lig=SUI1&bolum=rakip&takim=Servette%20FCCF&karsi=Yverdon-Sport%20FC&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Servette%
+ 20FCCF&karsi=Yverdon-Sport%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Yverdon-Sport FC - Servette FCCF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-434-fc-basel-yverdon-sport-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:FC Basel - Yverdon-Sport FC · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Basel:\nhttps://womenfootballscouting.com/
+ ?lig=SUI1&bolum=rakip&takim=FC%20Basel&karsi=Yverdon-Sport%20FC&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Base
+ l&karsi=Yverdon-Sport%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Basel - Yverdon-Sport FC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

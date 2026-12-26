@@ -1,0 +1,239 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting Clube de Braga Feminino matches and opponent report
+ s (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6182-valadares-gaia-futebol-clube-sporting-clube-de-braga-f
+ eminino@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Valadares Gaia Futebol Clube - Sporting Clube de Braga Feminin
+ o · Liga BPI
+DESCRIPTION:Opponent report\, Valadares Gaia Futebol Clube:\nhttps://womenf
+ ootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%20Gaia%20Futebol%
+ 20Clube&karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=EN&ref=takvim\n
+ \nOpen the link before the match and you get the latest data. The match da
+ y may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%
+ 20Gaia%20Futebol%20Clube&karsi=Sporting%20Clube%20de%20Braga%20Feminino&di
+ l=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valadares Gaia Futebol Clube - Sporting Clube de Braga Feminino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6182-c-s-maritimo-sporting-clube-de-braga-feminino@womenfoo
+ tballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:C.S. Marítimo - Sporting Clube de Braga Feminino · Liga BPI
+DESCRIPTION:Opponent report\, C.S. Marítimo:\nhttps://womenfootballscoutin
+ g.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar%C3%ADtimo&karsi=Sporting%20Clu
+ be%20de%20Braga%20Feminino&dil=EN&ref=takvim\n\nOpen the link before the m
+ atch and you get the latest data. The match day may change.\nWomen's Footb
+ all Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar
+ %C3%ADtimo&karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=EN&ref=takvi
+ m
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:C.S. Marítimo - Sporting Clube de Braga Feminino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6182-sporting-clube-de-braga-feminino-fc-porto@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Sporting Clube de Braga Feminino - FC Porto · Liga BPI
+DESCRIPTION:Opponent report\, FC Porto:\nhttps://womenfootballscouting.com/
+ ?lig=LNF&bolum=rakip&takim=FC%20Porto&karsi=Sporting%20Clube%20de%20Braga%
+ 20Feminino&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=FC%20Porto
+ &karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting Clube de Braga Feminino - FC Porto
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6182-sporting-cp-sporting-clube-de-braga-feminino@womenfoot
+ ballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Sporting CP - Sporting Clube de Braga Feminino · Liga BPI
+DESCRIPTION:Opponent report\, Sporting CP:\nhttps://womenfootballscouting.c
+ om/?lig=LNF&bolum=rakip&takim=Sporting%20CP&karsi=Sporting%20Clube%20de%20
+ Braga%20Feminino&dil=EN&ref=takvim\n\nOpen the link before the match and y
+ ou get the latest data. The match day may change.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0CP&karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting CP - Sporting Clube de Braga Feminino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6182-sporting-clube-de-braga-feminino-racing-power-football
+ -club@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Sporting Clube de Braga Feminino - Racing Power Football Club · Li
+ ga BPI
+DESCRIPTION:Opponent report\, Racing Power Football Club:\nhttps://womenfoo
+ tballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20Power%20Football%20C
+ lub&karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=EN&ref=takvim\n\nOp
+ en the link before the match and you get the latest data. The match day ma
+ y change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20P
+ ower%20Football%20Club&karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=
+ EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting Clube de Braga Feminino - Racing Power Football Club
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6182-scu-torreense-sporting-clube-de-braga-feminino@womenfo
+ otballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SCU Torreense - Sporting Clube de Braga Feminino · Liga BPI
+DESCRIPTION:Opponent report\, SCU Torreense:\nhttps://womenfootballscouting
+ .com/?lig=LNF&bolum=rakip&takim=SCU%20Torreense&karsi=Sporting%20Clube%20d
+ e%20Braga%20Feminino&dil=EN&ref=takvim\n\nOpen the link before the match a
+ nd you get the latest data. The match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SCU%20Torr
+ eense&karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCU Torreense - Sporting Clube de Braga Feminino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6182-sporting-clube-de-braga-feminino-rio-ave-fc@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Sporting Clube de Braga Feminino - Rio Ave FC · Liga BPI
+DESCRIPTION:Opponent report\, Rio Ave FC:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=Rio%20Ave%20FC&karsi=Sporting%20Clube%20de%20
+ Braga%20Feminino&dil=EN&ref=takvim\n\nOpen the link before the match and y
+ ou get the latest data. The match day may change.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Rio%20Ave%
+ 20FC&karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting Clube de Braga Feminino - Rio Ave FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6182-sl-benfica-sporting-clube-de-braga-feminino@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:SL Benfica - Sporting Clube de Braga Feminino · Liga BPI
+DESCRIPTION:Opponent report\, SL Benfica:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=SL%20Benfica&karsi=Sporting%20Clube%20de%20Br
+ aga%20Feminino&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SL%20Benfi
+ ca&karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SL Benfica - Sporting Clube de Braga Feminino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6182-vitoria-sport-clube-guimaraes-sporting-clube-de-braga-
+ feminino@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Vitória Sport Clube Guimarães - Sporting Clube de Braga Feminin
+ o · Liga BPI
+DESCRIPTION:Opponent report\, Vitória Sport Clube Guimarães:\nhttps://wom
+ enfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20Sport%20C
+ lube%20Guimar%C3%A3es&karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3r
+ ia%20Sport%20Clube%20Guimar%C3%A3es&karsi=Sporting%20Clube%20de%20Braga%20
+ Feminino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Vitória Sport Clube Guimarães - Sporting Clube de Braga Femin
+ ino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-6182-sporting-clube-de-braga-feminino-valadares-gaia-futebo
+ l-clube@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Sporting Clube de Braga Feminino - Valadares Gaia Futebol Club
+ e · Liga BPI
+DESCRIPTION:Opponent report\, Valadares Gaia Futebol Clube:\nhttps://womenf
+ ootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%20Gaia%20Futebol%
+ 20Clube&karsi=Sporting%20Clube%20de%20Braga%20Feminino&dil=EN&ref=takvim\n
+ \nOpen the link before the match and you get the latest data. The match da
+ y may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%
+ 20Gaia%20Futebol%20Clube&karsi=Sporting%20Clube%20de%20Braga%20Feminino&di
+ l=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting Clube de Braga Feminino - Valadares Gaia Futebol Clube
+END:VALARM
+END:VEVENT
+END:VCALENDAR

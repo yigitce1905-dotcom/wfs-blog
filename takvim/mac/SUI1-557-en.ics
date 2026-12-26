@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Basel matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-sui1-557-fc-basel-servette-fccf@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:FC Basel - Servette FCCF · AXA Women's Super League
+DESCRIPTION:Opponent report\, Servette FCCF:\nhttps://womenfootballscouting
+ .com/?lig=SUI1&bolum=rakip&takim=Servette%20FCCF&karsi=FC%20Basel&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Servette%
+ 20FCCF&karsi=FC%20Basel&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Basel - Servette FCCF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-557-fc-basel-fc-luzern@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FC Basel - FC Luzern · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Luzern:\nhttps://womenfootballscouting.com
+ /?lig=SUI1&bolum=rakip&takim=FC%20Luzern&karsi=FC%20Basel&dil=EN&ref=takvi
+ m\n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Luze
+ rn&karsi=FC%20Basel&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Basel - FC Luzern
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-557-fc-st-gallen-1879-fc-basel@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:FC St. Gallen 1879 - FC Basel · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC St. Gallen 1879:\nhttps://womenfootballsco
+ uting.com/?lig=SUI1&bolum=rakip&takim=FC%20St.%20Gallen%201879&karsi=FC%20
+ Basel&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20St.%
+ 20Gallen%201879&karsi=FC%20Basel&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC St. Gallen 1879 - FC Basel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-557-fc-rapperswil-jona-fc-basel@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:FC Rapperswil/Jona - FC Basel · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Rapperswil/Jona:\nhttps://womenfootballsco
+ uting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil%2FJona&karsi=FC%20Ba
+ sel&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapp
+ erswil%2FJona&karsi=FC%20Basel&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Rapperswil/Jona - FC Basel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-557-fc-basel-yverdon-sport-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:FC Basel - Yverdon-Sport FC · AXA Women's Super League
+DESCRIPTION:Opponent report\, Yverdon-Sport FC:\nhttps://womenfootballscout
+ ing.com/?lig=SUI1&bolum=rakip&takim=Yverdon-Sport%20FC&karsi=FC%20Basel&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Yverdon-S
+ port%20FC&karsi=FC%20Basel&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Basel - Yverdon-Sport FC
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Twente maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-ered-126-fc-twente-ado-den-haag@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:FC Twente - ADO Den Haag · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, ADO Den Haag:\nhttps://womenfootballscouting.com
+ /?lig=Ered&bolum=rakip&takim=ADO%20Den%20Haag&karsi=FC%20Twente&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=ADO%20Den
+ %20Haag&karsi=FC%20Twente&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Twente - ADO Den Haag
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-126-fc-utrecht-fc-twente@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:FC Utrecht - FC Twente · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, FC Utrecht:\nhttps://womenfootballscouting.com/?
+ lig=Ered&bolum=rakip&takim=FC%20Utrecht&karsi=FC%20Twente&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=FC%20Utre
+ cht&karsi=FC%20Twente&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Utrecht - FC Twente
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-126-de-graafschap-fc-twente@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:De Graafschap - FC Twente · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, De Graafschap:\nhttps://womenfootballscouting.co
+ m/?lig=Ered&bolum=rakip&takim=De%20Graafschap&karsi=FC%20Twente&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=De%20Graa
+ fschap&karsi=FC%20Twente&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:De Graafschap - FC Twente
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-126-fc-twente-afc-ajax@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:FC Twente - AFC Ajax · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, AFC Ajax:\nhttps://womenfootballscouting.com/?li
+ g=Ered&bolum=rakip&takim=AFC%20Ajax&karsi=FC%20Twente&dil=TR&ref=takvim\n
+ \nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü değ
+ işebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=AFC%20Aja
+ x&karsi=FC%20Twente&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Twente - AFC Ajax
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-126-fc-twente-fc-zwolle@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:FC Twente - FC Zwolle · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, FC Zwolle:\nhttps://womenfootballscouting.com/?l
+ ig=Ered&bolum=rakip&takim=FC%20Zwolle&karsi=FC%20Twente&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=FC%20Zwol
+ le&karsi=FC%20Twente&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Twente - FC Zwolle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-126-sc-heerenveen-fc-twente@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:SC Heerenveen - FC Twente · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, SC Heerenveen:\nhttps://womenfootballscouting.co
+ m/?lig=Ered&bolum=rakip&takim=SC%20Heerenveen&karsi=FC%20Twente&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=SC%20Heer
+ enveen&karsi=FC%20Twente&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SC Heerenveen - FC Twente
+END:VALARM
+END:VEVENT
+END:VCALENDAR

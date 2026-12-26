@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mynavi Sendai matches (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-nojima-stella-kanagawa-mynavi-sendai@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Nojima Stella Kanagawa - Mynavi Sendai · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nojima Stella Kanagawa - Mynavi Sendai
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-inac-kobe-leonessa-mynavi-sendai@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:INAC Kobe Leonessa - Mynavi Sendai · WE League
+DESCRIPTION:Opponent report\, INAC Kobe Leonessa:\nhttps://womenfootballsco
+ uting.com/?lig=JAPW&bolum=rakip&takim=INAC%20Kobe%20Leonessa&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=INAC%20Ko
+ be%20Leonessa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:INAC Kobe Leonessa - Mynavi Sendai
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-mynavi-sendai-jef-united-ichihara-chiba@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Mynavi Sendai - JEF United Ichihara Chiba · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Mynavi Sendai - JEF United Ichihara Chiba
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-cerezo-osaka-mynavi-sendai@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Cerezo Osaka - Mynavi Sendai · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cerezo Osaka - Mynavi Sendai
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-mynavi-sendai-sanfrecce-hiroshima-regina@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Mynavi Sendai - Sanfrecce Hiroshima Regina · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Mynavi Sendai - Sanfrecce Hiroshima Regina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-mynavi-sendai-albirex-niigata@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Mynavi Sendai - Albirex Niigata · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Mynavi Sendai - Albirex Niigata
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-ntv-beleza-mynavi-sendai@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:NTV Beleza - Mynavi Sendai · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:NTV Beleza - Mynavi Sendai
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-urawa-reds-diamonds-mynavi-sendai@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Urawa Reds Diamonds - Mynavi Sendai · WE League
+DESCRIPTION:Opponent report\, Urawa Reds Diamonds:\nhttps://womenfootballsc
+ outing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
+ eds%20Diamonds&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Urawa Reds Diamonds - Mynavi Sendai
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-mynavi-sendai-as-elfen-saitama@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Mynavi Sendai - AS Elfen Saitama · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Mynavi Sendai - AS Elfen Saitama
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-mynavi-sendai-rb-omiya-ardija-women@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Mynavi Sendai - RB Omiya Ardija Women · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Mynavi Sendai - RB Omiya Ardija Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-4783-ac-nagano-parceiro-mynavi-sendai@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:AC Nagano Parceiro - Mynavi Sendai · WE League
+DESCRIPTION:Opponent report\, AC Nagano Parceiro:\nhttps://womenfootballsco
+ uting.com/?lig=JAPW&bolum=rakip&takim=AC%20Nagano%20Parceiro&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=AC%20Naga
+ no%20Parceiro&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AC Nagano Parceiro - Mynavi Sendai
+END:VALARM
+END:VEVENT
+END:VCALENDAR

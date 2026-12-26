@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grasshoppers Zürich matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-sui1-157-grasshoppers-zurich-fc-aarau@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Grasshoppers Zürich - FC Aarau · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Aarau:\nhttps://womenfootballscouting.com/
+ ?lig=SUI1&bolum=rakip&takim=FC%20Aarau&karsi=Grasshoppers%20Z%C3%BCrich&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Aara
+ u&karsi=Grasshoppers%20Z%C3%BCrich&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Grasshoppers Zürich - FC Aarau
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-157-fc-zurich-grasshoppers-zurich@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FC Zürich - Grasshoppers Zürich · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Zürich:\nhttps://womenfootballscouting.co
+ m/?lig=SUI1&bolum=rakip&takim=FC%20Z%C3%BCrich&karsi=Grasshoppers%20Z%C3%B
+ Crich&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Z%C3
+ %BCrich&karsi=Grasshoppers%20Z%C3%BCrich&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Zürich - Grasshoppers Zürich
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-157-fc-luzern-grasshoppers-zurich@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:FC Luzern - Grasshoppers Zürich · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Luzern:\nhttps://womenfootballscouting.com
+ /?lig=SUI1&bolum=rakip&takim=FC%20Luzern&karsi=Grasshoppers%20Z%C3%BCrich&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Luze
+ rn&karsi=Grasshoppers%20Z%C3%BCrich&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Luzern - Grasshoppers Zürich
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-157-grasshoppers-zurich-bsc-young-boys@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Grasshoppers Zürich - BSC Young Boys · AXA Women's Super League
+DESCRIPTION:Opponent report\, BSC Young Boys:\nhttps://womenfootballscoutin
+ g.com/?lig=SUI1&bolum=rakip&takim=BSC%20Young%20Boys&karsi=Grasshoppers%20
+ Z%C3%BCrich&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=BSC%20You
+ ng%20Boys&karsi=Grasshoppers%20Z%C3%BCrich&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Grasshoppers Zürich - BSC Young Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-157-servette-fccf-grasshoppers-zurich@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Servette FCCF - Grasshoppers Zürich · AXA Women's Super League
+DESCRIPTION:Opponent report\, Servette FCCF:\nhttps://womenfootballscouting
+ .com/?lig=SUI1&bolum=rakip&takim=Servette%20FCCF&karsi=Grasshoppers%20Z%C3
+ %BCrich&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Servette%
+ 20FCCF&karsi=Grasshoppers%20Z%C3%BCrich&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Servette FCCF - Grasshoppers Zürich
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,356 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RC Deportivo A Coruña maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-athletic-bilbao-rc-deportivo-a-coruna@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Athletic Bilbao - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, Athletic Bilbao:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=Athletic%20Bilbao&karsi=RC%20Deportivo%20A
+ %20Coru%C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Athletic%
+ 20Bilbao&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Athletic Bilbao - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-rc-deportivo-a-coruna-sd-eibar@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:RC Deportivo A Coruña - SD Éibar · Liga F
+DESCRIPTION:Rakip raporu\, SD Éibar:\nhttps://womenfootballscouting.com/?l
+ ig=ESP1&bolum=rakip&takim=SD%20%C3%89ibar&karsi=RC%20Deportivo%20A%20Coru%
+ C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20%C3%
+ 89ibar&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Deportivo A Coruña - SD Éibar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-f-c-sevilla-rc-deportivo-a-coruna@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:F.C. Sevilla - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, F.C. Sevilla:\nhttps://womenfootballscouting.com
+ /?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=RC%20Deportivo%20A%20Cor
+ u%C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
+ villa&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:F.C. Sevilla - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-rc-deportivo-a-coruna-madrid-cff@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:RC Deportivo A Coruña - Madrid CFF · Liga F
+DESCRIPTION:Rakip raporu\, Madrid CFF:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Madrid%20CFF&karsi=RC%20Deportivo%20A%20Coru%C3
+ %B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Madrid%20
+ CFF&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Deportivo A Coruña - Madrid CFF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-club-atletico-de-madrid-rc-deportivo-a-coruna@womenfo
+ otballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Club Atlético de Madrid - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, Club Atlético de Madrid:\nhttps://womenfootball
+ scouting.com/?lig=ESP1&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20Madri
+ d&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim\n\nLinki maçta
+ n önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWo
+ men's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Club%20At
+ l%C3%A9tico%20de%20Madrid&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&re
+ f=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Club Atlético de Madrid - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-rc-deportivo-a-coruna-fc-badalona-women@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:RC Deportivo A Coruña - FC Badalona Women · Liga F
+DESCRIPTION:Rakip raporu\, FC Badalona Women:\nhttps://womenfootballscoutin
+ g.com/?lig=ESP1&bolum=rakip&takim=FC%20Badalona%20Women&karsi=RC%20Deporti
+ vo%20A%20Coru%C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rap
+ or son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scout
+ ing
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Bada
+ lona%20Women&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Deportivo A Coruña - FC Badalona Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-real-sociedad-rc-deportivo-a-coruna@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Real Sociedad - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, Real Sociedad:\nhttps://womenfootballscouting.co
+ m/?lig=ESP1&bolum=rakip&takim=Real%20Sociedad&karsi=RC%20Deportivo%20A%20C
+ oru%C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20So
+ ciedad&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-rcd-espanyol-barcelona-rc-deportivo-a-coruna@womenfoo
+ tballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:RCD Espanyol Barcelona - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, RCD Espanyol Barcelona:\nhttps://womenfootballsc
+ outing.com/?lig=ESP1&bolum=rakip&takim=RCD%20Espanyol%20Barcelona&karsi=RC
+ %20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce a
+ çın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Foo
+ tball Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RCD%20Esp
+ anyol%20Barcelona&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RCD Espanyol Barcelona - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-rc-deportivo-a-coruna-granada-cf@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:RC Deportivo A Coruña - Granada CF · Liga F
+DESCRIPTION:Rakip raporu\, Granada CF:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Granada%20CF&karsi=RC%20Deportivo%20A%20Coru%C3
+ %B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Granada%2
+ 0CF&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Deportivo A Coruña - Granada CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-rc-deportivo-a-coruna-athletic-bilbao@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:RC Deportivo A Coruña - Athletic Bilbao · Liga F
+DESCRIPTION:Rakip raporu\, Athletic Bilbao:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=Athletic%20Bilbao&karsi=RC%20Deportivo%20A
+ %20Coru%C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Athletic%
+ 20Bilbao&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Deportivo A Coruña - Athletic Bilbao
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-deportivo-alaves-gloriosas-rc-deportivo-a-coruna@wome
+ nfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Deportivo Alavés Gloriosas - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, Deportivo Alavés Gloriosas:\nhttps://womenfootb
+ allscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo%20Alav%C3%A9s%20Glor
+ iosas&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim\n\nLinki ma
+ çtan önce açın\, rapor son verilerle gelir. Maç günü değişebilir.
+ \nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo
+ %20Alav%C3%A9s%20Gloriosas&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&r
+ ef=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Deportivo Alavés Gloriosas - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-real-madrid-rc-deportivo-a-coruna@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Real Madrid - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, Real Madrid:\nhttps://womenfootballscouting.com/
+ ?lig=ESP1&bolum=rakip&takim=Real%20Madrid&karsi=RC%20Deportivo%20A%20Coru%
+ C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20Ma
+ drid&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Madrid - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-rc-deportivo-a-coruna-logrono-united@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:RC Deportivo A Coruña - Logroño United · Liga F
+DESCRIPTION:Rakip raporu\, Logroño United:\nhttps://womenfootballscouting.
+ com/?lig=ESP1&bolum=rakip&takim=Logro%C3%B1o%20United&karsi=RC%20Deportivo
+ %20A%20Coru%C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Logro%C3%
+ B1o%20United&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Deportivo A Coruña - Logroño United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-valencia-feminas-club-de-futbol-rc-deportivo-a-coruna
+ @womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Valencia Féminas Club de Fútbol - RC Deportivo A Coruña · Lig
+ a F
+DESCRIPTION:Rakip raporu\, Valencia Féminas Club de Fútbol:\nhttps://wome
+ nfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9minas%
+ 20Club%20de%20F%C3%BAtbol&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
+ 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=RC%20Deportivo%20A%20Coru%C
+ 3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valencia Féminas Club de Fútbol - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-rc-deportivo-a-coruna-cd-tenerife-femenino@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:RC Deportivo A Coruña - CD Tenerife Femenino · Liga F
+DESCRIPTION:Rakip raporu\, CD Tenerife Femenino:\nhttps://womenfootballscou
+ ting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tenerife%20Femenino&karsi=RC%20D
+ eportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RC Deportivo A Coruña - CD Tenerife Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-esp1-7278-fc-barcelona-rc-deportivo-a-coruna@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:FC Barcelona - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, FC Barcelona:\nhttps://womenfootballscouting.com
+ /?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=RC%20Deportivo%20A%20Cor
+ u%C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Barc
+ elona&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Barcelona - RC Deportivo A Coruña
+END:VALARM
+END:VEVENT
+END:VCALENDAR

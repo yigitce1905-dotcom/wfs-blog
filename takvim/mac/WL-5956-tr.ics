@@ -1,0 +1,196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Melbourne City maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-wl-5956-melbourne-city-sydney-fc@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Melbourne City - Sydney FC · A-League Women
+DESCRIPTION:Rakip raporu\, Sydney FC:\nhttps://womenfootballscouting.com/?l
+ ig=WL&bolum=rakip&takim=Sydney%20FC&karsi=Melbourne%20City&dil=TR&ref=takv
+ im\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Sydney%20FC
+ &karsi=Melbourne%20City&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne City - Sydney FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-5956-central-coast-mariners-melbourne-city@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Central Coast Mariners - Melbourne City · A-League Women
+DESCRIPTION:Rakip raporu\, Central Coast Mariners:\nhttps://womenfootballsc
+ outing.com/?lig=WL&bolum=rakip&takim=Central%20Coast%20Mariners&karsi=Melb
+ ourne%20City&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Central%20C
+ oast%20Mariners&karsi=Melbourne%20City&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Central Coast Mariners - Melbourne City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-5956-melbourne-city-western-sydney-wanderers@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Melbourne City - Western Sydney Wanderers · A-League Women
+DESCRIPTION:Rakip raporu\, Western Sydney Wanderers:\nhttps://womenfootball
+ scouting.com/?lig=WL&bolum=rakip&takim=Western%20Sydney%20Wanderers&karsi=
+ Melbourne%20City&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
+ on verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Western%20S
+ ydney%20Wanderers&karsi=Melbourne%20City&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne City - Western Sydney Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-5956-newcastle-united-jets-melbourne-city@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Newcastle United Jets - Melbourne City · A-League Women
+DESCRIPTION:Rakip raporu\, Newcastle United Jets:\nhttps://womenfootballsco
+ uting.com/?lig=WL&bolum=rakip&takim=Newcastle%20United%20Jets&karsi=Melbou
+ rne%20City&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Newcastle%2
+ 0United%20Jets&karsi=Melbourne%20City&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United Jets - Melbourne City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-5956-melbourne-city-canberra-united@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Melbourne City - Canberra United · A-League Women
+DESCRIPTION:Rakip raporu\, Canberra United:\nhttps://womenfootballscouting.
+ com/?lig=WL&bolum=rakip&takim=Canberra%20United&karsi=Melbourne%20City&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Canberra%20
+ United&karsi=Melbourne%20City&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne City - Canberra United
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-5956-melbourne-city-wellington-phoenix-fc@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Melbourne City - Wellington Phoenix FC · A-League Women
+DESCRIPTION:Rakip raporu\, Wellington Phoenix FC:\nhttps://womenfootballsco
+ uting.com/?lig=WL&bolum=rakip&takim=Wellington%20Phoenix%20FC&karsi=Melbou
+ rne%20City&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Wellington%
+ 20Phoenix%20FC&karsi=Melbourne%20City&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne City - Wellington Phoenix FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-5956-adelaide-united-melbourne-city@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Adelaide United - Melbourne City · A-League Women
+DESCRIPTION:Rakip raporu\, Adelaide United:\nhttps://womenfootballscouting.
+ com/?lig=WL&bolum=rakip&takim=Adelaide%20United&karsi=Melbourne%20City&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Adelaide%20
+ United&karsi=Melbourne%20City&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Adelaide United - Melbourne City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-5956-melbourne-city-perth-glory@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Melbourne City - Perth Glory · A-League Women
+DESCRIPTION:Rakip raporu\, Perth Glory:\nhttps://womenfootballscouting.com/
+ ?lig=WL&bolum=rakip&takim=Perth%20Glory&karsi=Melbourne%20City&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Perth%20Glo
+ ry&karsi=Melbourne%20City&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne City - Perth Glory
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-5956-western-sydney-wanderers-melbourne-city@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Western Sydney Wanderers - Melbourne City · A-League Women
+DESCRIPTION:Rakip raporu\, Western Sydney Wanderers:\nhttps://womenfootball
+ scouting.com/?lig=WL&bolum=rakip&takim=Western%20Sydney%20Wanderers&karsi=
+ Melbourne%20City&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
+ on verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Western%20S
+ ydney%20Wanderers&karsi=Melbourne%20City&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Western Sydney Wanderers - Melbourne City
+END:VALARM
+END:VEVENT
+END:VCALENDAR

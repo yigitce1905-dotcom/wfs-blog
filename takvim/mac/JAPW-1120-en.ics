@@ -1,0 +1,224 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JEF United Ichihara Chiba matches (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-jef-united-ichihara-chiba-ntv-beleza@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:JEF United Ichihara Chiba - NTV Beleza · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:JEF United Ichihara Chiba - NTV Beleza
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-jef-united-ichihara-chiba-albirex-niigata@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:JEF United Ichihara Chiba - Albirex Niigata · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:JEF United Ichihara Chiba - Albirex Niigata
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-mynavi-sendai-jef-united-ichihara-chiba@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Mynavi Sendai - JEF United Ichihara Chiba · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Mynavi Sendai - JEF United Ichihara Chiba
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-rb-omiya-ardija-women-jef-united-ichihara-chiba@women
+ footballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:RB Omiya Ardija Women - JEF United Ichihara Chiba · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RB Omiya Ardija Women - JEF United Ichihara Chiba
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-urawa-reds-diamonds-jef-united-ichihara-chiba@womenfo
+ otballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Urawa Reds Diamonds - JEF United Ichihara Chiba · WE League
+DESCRIPTION:Opponent report\, Urawa Reds Diamonds:\nhttps://womenfootballsc
+ outing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
+ eds%20Diamonds&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Urawa Reds Diamonds - JEF United Ichihara Chiba
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-jef-united-ichihara-chiba-sanfrecce-hiroshima-regina@
+ womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:JEF United Ichihara Chiba - Sanfrecce Hiroshima Regina · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:JEF United Ichihara Chiba - Sanfrecce Hiroshima Regina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-ac-nagano-parceiro-jef-united-ichihara-chiba@womenfoo
+ tballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:AC Nagano Parceiro - JEF United Ichihara Chiba · WE League
+DESCRIPTION:Opponent report\, AC Nagano Parceiro:\nhttps://womenfootballsco
+ uting.com/?lig=JAPW&bolum=rakip&takim=AC%20Nagano%20Parceiro&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=AC%20Naga
+ no%20Parceiro&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AC Nagano Parceiro - JEF United Ichihara Chiba
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-jef-united-ichihara-chiba-as-elfen-saitama@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:JEF United Ichihara Chiba - AS Elfen Saitama · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:JEF United Ichihara Chiba - AS Elfen Saitama
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-cerezo-osaka-jef-united-ichihara-chiba@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Cerezo Osaka - JEF United Ichihara Chiba · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cerezo Osaka - JEF United Ichihara Chiba
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-nojima-stella-kanagawa-jef-united-ichihara-chiba@wome
+ nfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Nojima Stella Kanagawa - JEF United Ichihara Chiba · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nojima Stella Kanagawa - JEF United Ichihara Chiba
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-1120-jef-united-ichihara-chiba-inac-kobe-leonessa@womenfoo
+ tballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:JEF United Ichihara Chiba - INAC Kobe Leonessa · WE League
+DESCRIPTION:Opponent report\, INAC Kobe Leonessa:\nhttps://womenfootballsco
+ uting.com/?lig=JAPW&bolum=rakip&takim=INAC%20Kobe%20Leonessa&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=INAC%20Ko
+ be%20Leonessa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:JEF United Ichihara Chiba - INAC Kobe Leonessa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

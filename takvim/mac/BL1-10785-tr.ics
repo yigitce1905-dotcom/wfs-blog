@@ -1,0 +1,279 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1. FSV Mainz 05 maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-werder-bremen-1-fsv-mainz-05@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Werder Bremen - 1. FSV Mainz 05 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Werder Bremen:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=Werder%20Bremen&karsi=1.%20FSV%20Mainz%2005&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Werder%20B
+ remen&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Werder Bremen - 1. FSV Mainz 05
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-1-fsv-mainz-05-fc-bayern-munich@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:1. FSV Mainz 05 - FC Bayern Munich · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, FC Bayern Munich:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=FC%20Bayern%20Munich&karsi=1.%20FSV%20Main
+ z%2005&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=FC%20Bayer
+ n%20Munich&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FSV Mainz 05 - FC Bayern Munich
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-1-fc-koln-1-fsv-mainz-05@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:1. FC Köln - 1. FSV Mainz 05 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Köln:\nhttps://womenfootballscouting.com/
+ ?lig=BL1&bolum=rakip&takim=1.%20FC%20K%C3%B6ln&karsi=1.%20FSV%20Mainz%2005
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ K%C3%B6ln&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Köln - 1. FSV Mainz 05
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-1-fsv-mainz-05-sc-freiburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:1. FSV Mainz 05 - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SC Freiburg:\nhttps://womenfootballscouting.com/
+ ?lig=BL1&bolum=rakip&takim=SC%20Freiburg&karsi=1.%20FSV%20Mainz%2005&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=SC%20Freib
+ urg&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FSV Mainz 05 - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-eintracht-frankfurt-1-fsv-mainz-05@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Eintracht Frankfurt - 1. FSV Mainz 05 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Eintracht Frankfurt:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=Eintracht%20Frankfurt&karsi=1.%20FSV%20
+ Mainz%2005&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Eintracht%
+ 20Frankfurt&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt - 1. FSV Mainz 05
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-1-fsv-mainz-05-rasenballsport-leipzig@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:1. FSV Mainz 05 - Rasenballsport Leipzig · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Rasenballsport Leipzig:\nhttps://womenfootballsc
+ outing.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=1.%20
+ FSV%20Mainz%2005&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
+ on verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
+ port%20Leipzig&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FSV Mainz 05 - Rasenballsport Leipzig
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-vfl-wolfsburg-1-fsv-mainz-05@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:VfL Wolfsburg - 1. FSV Mainz 05 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, VfL Wolfsburg:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=VfL%20Wolfsburg&karsi=1.%20FSV%20Mainz%2005&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfL%20Wolf
+ sburg&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - 1. FSV Mainz 05
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-1-fsv-mainz-05-1899-hoffenheim@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:1. FSV Mainz 05 - 1899 Hoffenheim · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1899 Hoffenheim:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1899%20Hoffenheim&karsi=1.%20FSV%20Mainz%20
+ 05&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1899%20Hof
+ fenheim&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FSV Mainz 05 - 1899 Hoffenheim
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-vfb-stuttgart-1893-1-fsv-mainz-05@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:VfB Stuttgart 1893 - 1. FSV Mainz 05 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, VfB Stuttgart 1893:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=VfB%20Stuttgart%201893&karsi=1.%20FSV%20
+ Mainz%2005&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stut
+ tgart%201893&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfB Stuttgart 1893 - 1. FSV Mainz 05
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-1-fsv-mainz-05-hamburger-sv@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:1. FSV Mainz 05 - Hamburger SV · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Hamburger SV:\nhttps://womenfootballscouting.com
+ /?lig=BL1&bolum=rakip&takim=Hamburger%20SV&karsi=1.%20FSV%20Mainz%2005&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Hamburger%
+ 20SV&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FSV Mainz 05 - Hamburger SV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-1-fc-nuremberg-1-fsv-mainz-05@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:1. FC Nuremberg - 1. FSV Mainz 05 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Nuremberg:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=1.%20FSV%20Mainz%
+ 2005&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Nuremberg&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Nuremberg - 1. FSV Mainz 05
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-1-fsv-mainz-05-1-fc-union-berlin@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:1. FSV Mainz 05 - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, 1. FC Union Berlin:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Union%20Berlin&karsi=1.%20FSV%
+ 20Mainz%2005&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Union%20Berlin&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FSV Mainz 05 - 1. FC Union Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-10785-bayer-leverkusen-1-fsv-mainz-05@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Bayer Leverkusen - 1. FSV Mainz 05 · Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Bayer Leverkusen:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=Bayer%20Leverkusen&karsi=1.%20FSV%20Mainz%
+ 2005&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Bayer%20Le
+ verkusen&karsi=1.%20FSV%20Mainz%2005&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bayer Leverkusen - 1. FSV Mainz 05
+END:VALARM
+END:VEVENT
+END:VCALENDAR

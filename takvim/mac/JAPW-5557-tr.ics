@@ -1,0 +1,224 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nojima Stella Kanagawa maçları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-nojima-stella-kanagawa-mynavi-sendai@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Nojima Stella Kanagawa - Mynavi Sendai · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nojima Stella Kanagawa - Mynavi Sendai
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-rb-omiya-ardija-women-nojima-stella-kanagawa@womenfoo
+ tballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:RB Omiya Ardija Women - Nojima Stella Kanagawa · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:RB Omiya Ardija Women - Nojima Stella Kanagawa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-nojima-stella-kanagawa-ac-nagano-parceiro@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Nojima Stella Kanagawa - AC Nagano Parceiro · WE League
+DESCRIPTION:Rakip raporu\, AC Nagano Parceiro:\nhttps://womenfootballscouti
+ ng.com/?lig=JAPW&bolum=rakip&takim=AC%20Nagano%20Parceiro&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=AC%20Naga
+ no%20Parceiro&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nojima Stella Kanagawa - AC Nagano Parceiro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-as-elfen-saitama-nojima-stella-kanagawa@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:AS Elfen Saitama - Nojima Stella Kanagawa · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AS Elfen Saitama - Nojima Stella Kanagawa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-nojima-stella-kanagawa-cerezo-osaka@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Nojima Stella Kanagawa - Cerezo Osaka · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nojima Stella Kanagawa - Cerezo Osaka
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-nojima-stella-kanagawa-urawa-reds-diamonds@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Nojima Stella Kanagawa - Urawa Reds Diamonds · WE League
+DESCRIPTION:Rakip raporu\, Urawa Reds Diamonds:\nhttps://womenfootballscout
+ ing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
+ eds%20Diamonds&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nojima Stella Kanagawa - Urawa Reds Diamonds
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-albirex-niigata-nojima-stella-kanagawa@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Albirex Niigata - Nojima Stella Kanagawa · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Albirex Niigata - Nojima Stella Kanagawa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-inac-kobe-leonessa-nojima-stella-kanagawa@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:INAC Kobe Leonessa - Nojima Stella Kanagawa · WE League
+DESCRIPTION:Rakip raporu\, INAC Kobe Leonessa:\nhttps://womenfootballscouti
+ ng.com/?lig=JAPW&bolum=rakip&takim=INAC%20Kobe%20Leonessa&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=INAC%20Ko
+ be%20Leonessa&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:INAC Kobe Leonessa - Nojima Stella Kanagawa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-nojima-stella-kanagawa-sanfrecce-hiroshima-regina@wom
+ enfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Nojima Stella Kanagawa - Sanfrecce Hiroshima Regina · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nojima Stella Kanagawa - Sanfrecce Hiroshima Regina
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-nojima-stella-kanagawa-jef-united-ichihara-chiba@wome
+ nfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Nojima Stella Kanagawa - JEF United Ichihara Chiba · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Nojima Stella Kanagawa - JEF United Ichihara Chiba
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-5557-ntv-beleza-nojima-stella-kanagawa@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:NTV Beleza - Nojima Stella Kanagawa · WE League
+DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
+ ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:NTV Beleza - Nojima Stella Kanagawa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

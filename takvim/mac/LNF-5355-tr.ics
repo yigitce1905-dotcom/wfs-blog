@@ -1,0 +1,233 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Valadares Gaia Futebol Clube maçları ve rakip raporları (WF
+ S)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-lnf-5355-valadares-gaia-futebol-clube-sporting-clube-de-braga-f
+ eminino@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Valadares Gaia Futebol Clube - Sporting Clube de Braga Feminin
+ o · Liga BPI
+DESCRIPTION:Rakip raporu\, Sporting Clube de Braga Feminino:\nhttps://women
+ footballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%20Clube%20de%20Br
+ aga%20Feminino&karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0Clube%20de%20Braga%20Feminino&karsi=Valadares%20Gaia%20Futebol%20Clube&di
+ l=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valadares Gaia Futebol Clube - Sporting Clube de Braga Feminino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-5355-fc-porto-valadares-gaia-futebol-clube@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:FC Porto - Valadares Gaia Futebol Clube · Liga BPI
+DESCRIPTION:Rakip raporu\, FC Porto:\nhttps://womenfootballscouting.com/?li
+ g=LNF&bolum=rakip&takim=FC%20Porto&karsi=Valadares%20Gaia%20Futebol%20Club
+ e&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=FC%20Porto
+ &karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Porto - Valadares Gaia Futebol Clube
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-5355-valadares-gaia-futebol-clube-racing-power-football-clu
+ b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Valadares Gaia Futebol Clube - Racing Power Football Club · Liga B
+ PI
+DESCRIPTION:Rakip raporu\, Racing Power Football Club:\nhttps://womenfootba
+ llscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20Power%20Football%20Club
+ &karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref=takvim\n\nLinki maçt
+ an önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nW
+ omen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20P
+ ower%20Football%20Club&karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref
+ =takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valadares Gaia Futebol Clube - Racing Power Football Club
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-5355-rio-ave-fc-valadares-gaia-futebol-clube@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Rio Ave FC - Valadares Gaia Futebol Clube · Liga BPI
+DESCRIPTION:Rakip raporu\, Rio Ave FC:\nhttps://womenfootballscouting.com/?
+ lig=LNF&bolum=rakip&takim=Rio%20Ave%20FC&karsi=Valadares%20Gaia%20Futebol%
+ 20Clube&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Rio%20Ave%
+ 20FC&karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rio Ave FC - Valadares Gaia Futebol Clube
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-5355-valadares-gaia-futebol-clube-vitoria-sport-clube-guima
+ raes@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Valadares Gaia Futebol Clube - Vitória Sport Clube Guimarães · L
+ iga BPI
+DESCRIPTION:Rakip raporu\, Vitória Sport Clube Guimarães:\nhttps://womenf
+ ootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20Sport%20Club
+ e%20Guimar%C3%A3es&karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3r
+ ia%20Sport%20Clube%20Guimar%C3%A3es&karsi=Valadares%20Gaia%20Futebol%20Clu
+ be&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valadares Gaia Futebol Clube - Vitória Sport Clube Guimarães
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-5355-c-s-maritimo-valadares-gaia-futebol-clube@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:C.S. Marítimo - Valadares Gaia Futebol Clube · Liga BPI
+DESCRIPTION:Rakip raporu\, C.S. Marítimo:\nhttps://womenfootballscouting.c
+ om/?lig=LNF&bolum=rakip&takim=C.S.%20Mar%C3%ADtimo&karsi=Valadares%20Gaia%
+ 20Futebol%20Clube&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=C.S.%20Mar
+ %C3%ADtimo&karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:C.S. Marítimo - Valadares Gaia Futebol Clube
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-5355-valadares-gaia-futebol-clube-sporting-cp@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Valadares Gaia Futebol Clube - Sporting CP · Liga BPI
+DESCRIPTION:Rakip raporu\, Sporting CP:\nhttps://womenfootballscouting.com/
+ ?lig=LNF&bolum=rakip&takim=Sporting%20CP&karsi=Valadares%20Gaia%20Futebol%
+ 20Clube&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0CP&karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valadares Gaia Futebol Clube - Sporting CP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-5355-scu-torreense-valadares-gaia-futebol-clube@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:SCU Torreense - Valadares Gaia Futebol Clube · Liga BPI
+DESCRIPTION:Rakip raporu\, SCU Torreense:\nhttps://womenfootballscouting.co
+ m/?lig=LNF&bolum=rakip&takim=SCU%20Torreense&karsi=Valadares%20Gaia%20Fute
+ bol%20Clube&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SCU%20Torr
+ eense&karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCU Torreense - Valadares Gaia Futebol Clube
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-5355-valadares-gaia-futebol-clube-sl-benfica@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Valadares Gaia Futebol Clube - SL Benfica · Liga BPI
+DESCRIPTION:Rakip raporu\, SL Benfica:\nhttps://womenfootballscouting.com/?
+ lig=LNF&bolum=rakip&takim=SL%20Benfica&karsi=Valadares%20Gaia%20Futebol%20
+ Clube&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SL%20Benfi
+ ca&karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Valadares Gaia Futebol Clube - SL Benfica
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-lnf-5355-sporting-clube-de-braga-feminino-valadares-gaia-futebo
+ l-clube@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Sporting Clube de Braga Feminino - Valadares Gaia Futebol Club
+ e · Liga BPI
+DESCRIPTION:Rakip raporu\, Sporting Clube de Braga Feminino:\nhttps://women
+ footballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%20Clube%20de%20Br
+ aga%20Feminino&karsi=Valadares%20Gaia%20Futebol%20Clube&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
+ 0Clube%20de%20Braga%20Feminino&karsi=Valadares%20Gaia%20Futebol%20Clube&di
+ l=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sporting Clube de Braga Feminino - Valadares Gaia Futebol Clube
+END:VALARM
+END:VEVENT
+END:VCALENDAR

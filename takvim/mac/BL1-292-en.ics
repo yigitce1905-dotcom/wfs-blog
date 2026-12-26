@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Freiburg matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-sc-freiburg-hamburger-sv@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:SC Freiburg - Hamburger SV · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Hamburger SV:\nhttps://womenfootballscouting.
+ com/?lig=BL1&bolum=rakip&takim=Hamburger%20SV&karsi=SC%20Freiburg&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Hamburger%
+ 20SV&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SC Freiburg - Hamburger SV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-1-fc-union-berlin-sc-freiburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:1. FC Union Berlin - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Union Berlin:\nhttps://womenfootballsco
+ uting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Union%20Berlin&karsi=SC%20F
+ reiburg&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Union%20Berlin&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Union Berlin - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-sc-freiburg-fc-bayern-munich@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:SC Freiburg - FC Bayern Munich · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, FC Bayern Munich:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=FC%20Bayern%20Munich&karsi=SC%20Freibur
+ g&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=FC%20Bayer
+ n%20Munich&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SC Freiburg - FC Bayern Munich
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-1-fsv-mainz-05-sc-freiburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:1. FSV Mainz 05 - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FSV Mainz 05:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%20Mainz%2005&karsi=SC%20Freibur
+ g&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FSV%2
+ 0Mainz%2005&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FSV Mainz 05 - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-bayer-leverkusen-sc-freiburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Bayer Leverkusen - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Bayer Leverkusen:\nhttps://womenfootballscout
+ ing.com/?lig=BL1&bolum=rakip&takim=Bayer%20Leverkusen&karsi=SC%20Freiburg&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Bayer%20Le
+ verkusen&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Bayer Leverkusen - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-sc-freiburg-1-fc-koln@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:SC Freiburg - 1. FC Köln · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Köln:\nhttps://womenfootballscouting.c
+ om/?lig=BL1&bolum=rakip&takim=1.%20FC%20K%C3%B6ln&karsi=SC%20Freiburg&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ K%C3%B6ln&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SC Freiburg - 1. FC Köln
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-rasenballsport-leipzig-sc-freiburg@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Rasenballsport Leipzig - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Rasenballsport Leipzig:\nhttps://womenfootbal
+ lscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=SC
+ %20Freiburg&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
+ port%20Leipzig&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Rasenballsport Leipzig - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-sc-freiburg-werder-bremen@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:SC Freiburg - Werder Bremen · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Werder Bremen:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=Werder%20Bremen&karsi=SC%20Freiburg&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Werder%20B
+ remen&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SC Freiburg - Werder Bremen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-1-fc-nuremberg-sc-freiburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:1. FC Nuremberg - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Nuremberg:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=SC%20Freiburg&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
+ Nuremberg&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Nuremberg - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-sc-freiburg-1899-hoffenheim@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SC Freiburg - 1899 Hoffenheim · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1899 Hoffenheim:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1899%20Hoffenheim&karsi=SC%20Freiburg&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1899%20Hof
+ fenheim&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SC Freiburg - 1899 Hoffenheim
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-vfb-stuttgart-1893-sc-freiburg@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:VfB Stuttgart 1893 - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, VfB Stuttgart 1893:\nhttps://womenfootballsco
+ uting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stuttgart%201893&karsi=SC%20Fre
+ iburg&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfB%20Stut
+ tgart%201893&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfB Stuttgart 1893 - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-vfl-wolfsburg-sc-freiburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:VfL Wolfsburg - SC Freiburg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, VfL Wolfsburg:\nhttps://womenfootballscouting
+ .com/?lig=BL1&bolum=rakip&takim=VfL%20Wolfsburg&karsi=SC%20Freiburg&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=VfL%20Wolf
+ sburg&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Wolfsburg - SC Freiburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl1-292-sc-freiburg-eintracht-frankfurt@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:SC Freiburg - Eintracht Frankfurt · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Eintracht Frankfurt:\nhttps://womenfootballsc
+ outing.com/?lig=BL1&bolum=rakip&takim=Eintracht%20Frankfurt&karsi=SC%20Fre
+ iburg&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Eintracht%
+ 20Frankfurt&karsi=SC%20Freiburg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SC Freiburg - Eintracht Frankfurt
+END:VALARM
+END:VEVENT
+END:VCALENDAR

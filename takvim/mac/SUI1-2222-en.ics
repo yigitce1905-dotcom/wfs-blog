@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Servette FCCF matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-sui1-2222-fc-basel-servette-fccf@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:FC Basel - Servette FCCF · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Basel:\nhttps://womenfootballscouting.com/
+ ?lig=SUI1&bolum=rakip&takim=FC%20Basel&karsi=Servette%20FCCF&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Base
+ l&karsi=Servette%20FCCF&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Basel - Servette FCCF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-2222-fc-aarau-servette-fccf@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FC Aarau - Servette FCCF · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Aarau:\nhttps://womenfootballscouting.com/
+ ?lig=SUI1&bolum=rakip&takim=FC%20Aarau&karsi=Servette%20FCCF&dil=EN&ref=ta
+ kvim\n\nOpen the link before the match and you get the latest data. The ma
+ tch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Aara
+ u&karsi=Servette%20FCCF&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Aarau - Servette FCCF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-2222-servette-fccf-bsc-young-boys@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Servette FCCF - BSC Young Boys · AXA Women's Super League
+DESCRIPTION:Opponent report\, BSC Young Boys:\nhttps://womenfootballscoutin
+ g.com/?lig=SUI1&bolum=rakip&takim=BSC%20Young%20Boys&karsi=Servette%20FCCF
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=BSC%20You
+ ng%20Boys&karsi=Servette%20FCCF&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Servette FCCF - BSC Young Boys
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-2222-yverdon-sport-fc-servette-fccf@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Yverdon-Sport FC - Servette FCCF · AXA Women's Super League
+DESCRIPTION:Opponent report\, Yverdon-Sport FC:\nhttps://womenfootballscout
+ ing.com/?lig=SUI1&bolum=rakip&takim=Yverdon-Sport%20FC&karsi=Servette%20FC
+ CF&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Yverdon-S
+ port%20FC&karsi=Servette%20FCCF&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Yverdon-Sport FC - Servette FCCF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-sui1-2222-servette-fccf-grasshoppers-zurich@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Servette FCCF - Grasshoppers Zürich · AXA Women's Super League
+DESCRIPTION:Opponent report\, Grasshoppers Zürich:\nhttps://womenfootballs
+ couting.com/?lig=SUI1&bolum=rakip&takim=Grasshoppers%20Z%C3%BCrich&karsi=S
+ ervette%20FCCF&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopp
+ ers%20Z%C3%BCrich&karsi=Servette%20FCCF&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Servette FCCF - Grasshoppers Zürich
+END:VALARM
+END:VEVENT
+END:VCALENDAR

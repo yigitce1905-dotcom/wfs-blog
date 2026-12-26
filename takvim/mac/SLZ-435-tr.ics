@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ŽFK Mašinac maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-slz-435-zfk-masinac-red-star-belgrade@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:ŽFK Mašinac - Red Star Belgrade · Super Liga Žene
+DESCRIPTION:Rakip raporu\, Red Star Belgrade:\nhttps://womenfootballscoutin
+ g.com/?lig=SLZ&bolum=rakip&takim=Red%20Star%20Belgrade&karsi=%C5%BDFK%20Ma
+ %C5%A1inac&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=Red%20Star
+ %20Belgrade&karsi=%C5%BDFK%20Ma%C5%A1inac&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ŽFK Mašinac - Red Star Belgrade
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-slz-435-zfk-milutinac-2023-zemun-zfk-masinac@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:ŽFK Milutinac 2023 - Zemun - ŽFK Mašinac · Super Liga Žene
+DESCRIPTION:Rakip raporu\, ŽFK Milutinac 2023 - Zemun:\nhttps://womenfootb
+ allscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Milutinac%202023%20-
+ %20Zemun&karsi=%C5%BDFK%20Ma%C5%A1inac&dil=TR&ref=takvim\n\nLinki maçta
+ n önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWo
+ men's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0Milutinac%202023%20-%20Zemun&karsi=%C5%BDFK%20Ma%C5%A1inac&dil=TR&ref=tak
+ vim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ŽFK Milutinac 2023 - Zemun - ŽFK Mašinac
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-slz-435-zfk-masinac-zfk-tsc-kanjiza@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:ŽFK Mašinac - ZFK TSC Kanjiza · Super Liga Žene
+DESCRIPTION:Rakip raporu\, ZFK TSC Kanjiza:\nhttps://womenfootballscouting.
+ com/?lig=SLZ&bolum=rakip&takim=ZFK%20TSC%20Kanjiza&karsi=%C5%BDFK%20Ma%C5%
+ A1inac&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=ZFK%20TSC%
+ 20Kanjiza&karsi=%C5%BDFK%20Ma%C5%A1inac&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ŽFK Mašinac - ZFK TSC Kanjiza
+END:VALARM
+END:VEVENT
+END:VCALENDAR

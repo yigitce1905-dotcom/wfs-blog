@@ -1,0 +1,224 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:INAC Kobe Leonessa matches (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-inac-kobe-leonessa-rb-omiya-ardija-women@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:INAC Kobe Leonessa - RB Omiya Ardija Women · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:INAC Kobe Leonessa - RB Omiya Ardija Women
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-inac-kobe-leonessa-mynavi-sendai@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:INAC Kobe Leonessa - Mynavi Sendai · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:INAC Kobe Leonessa - Mynavi Sendai
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-cerezo-osaka-inac-kobe-leonessa@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Cerezo Osaka - INAC Kobe Leonessa · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Cerezo Osaka - INAC Kobe Leonessa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-inac-kobe-leonessa-as-elfen-saitama@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:INAC Kobe Leonessa - AS Elfen Saitama · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:INAC Kobe Leonessa - AS Elfen Saitama
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-ac-nagano-parceiro-inac-kobe-leonessa@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:AC Nagano Parceiro - INAC Kobe Leonessa · WE League
+DESCRIPTION:Opponent report\, AC Nagano Parceiro:\nhttps://womenfootballsco
+ uting.com/?lig=JAPW&bolum=rakip&takim=AC%20Nagano%20Parceiro&karsi=INAC%20
+ Kobe%20Leonessa&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=AC%20Naga
+ no%20Parceiro&karsi=INAC%20Kobe%20Leonessa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AC Nagano Parceiro - INAC Kobe Leonessa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-inac-kobe-leonessa-ntv-beleza@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:INAC Kobe Leonessa - NTV Beleza · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:INAC Kobe Leonessa - NTV Beleza
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-sanfrecce-hiroshima-regina-inac-kobe-leonessa@womenfoo
+ tballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Sanfrecce Hiroshima Regina - INAC Kobe Leonessa · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sanfrecce Hiroshima Regina - INAC Kobe Leonessa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-inac-kobe-leonessa-nojima-stella-kanagawa@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:INAC Kobe Leonessa - Nojima Stella Kanagawa · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:INAC Kobe Leonessa - Nojima Stella Kanagawa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-albirex-niigata-inac-kobe-leonessa@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Albirex Niigata - INAC Kobe Leonessa · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Albirex Niigata - INAC Kobe Leonessa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-inac-kobe-leonessa-urawa-reds-diamonds@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:INAC Kobe Leonessa - Urawa Reds Diamonds · WE League
+DESCRIPTION:Opponent report\, Urawa Reds Diamonds:\nhttps://womenfootballsc
+ outing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&karsi=INAC%
+ 20Kobe%20Leonessa&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
+ eds%20Diamonds&karsi=INAC%20Kobe%20Leonessa&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:INAC Kobe Leonessa - Urawa Reds Diamonds
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-japw-180-jef-united-ichihara-chiba-inac-kobe-leonessa@womenfoot
+ ballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:JEF United Ichihara Chiba - INAC Kobe Leonessa · WE League
+DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
+ g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=JAPW&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:JEF United Ichihara Chiba - INAC Kobe Leonessa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

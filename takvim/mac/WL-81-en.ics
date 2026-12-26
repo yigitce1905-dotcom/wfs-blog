@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Central Coast Mariners matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-adelaide-united-central-coast-mariners@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Adelaide United - Central Coast Mariners · A-League Women
+DESCRIPTION:Opponent report\, Adelaide United:\nhttps://womenfootballscouti
+ ng.com/?lig=WL&bolum=rakip&takim=Adelaide%20United&karsi=Central%20Coast%2
+ 0Mariners&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Adelaide%20
+ United&karsi=Central%20Coast%20Mariners&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Adelaide United - Central Coast Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-central-coast-mariners-melbourne-city@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Central Coast Mariners - Melbourne City · A-League Women
+DESCRIPTION:Opponent report\, Melbourne City:\nhttps://womenfootballscoutin
+ g.com/?lig=WL&bolum=rakip&takim=Melbourne%20City&karsi=Central%20Coast%20M
+ ariners&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0City&karsi=Central%20Coast%20Mariners&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Central Coast Mariners - Melbourne City
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-wellington-phoenix-fc-central-coast-mariners@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Wellington Phoenix FC - Central Coast Mariners · A-League Women
+DESCRIPTION:Opponent report\, Wellington Phoenix FC:\nhttps://womenfootball
+ scouting.com/?lig=WL&bolum=rakip&takim=Wellington%20Phoenix%20FC&karsi=Cen
+ tral%20Coast%20Mariners&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Wellington%
+ 20Phoenix%20FC&karsi=Central%20Coast%20Mariners&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Wellington Phoenix FC - Central Coast Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-melbourne-victory-central-coast-mariners@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Melbourne Victory - Central Coast Mariners · A-League Women
+DESCRIPTION:Opponent report\, Melbourne Victory:\nhttps://womenfootballscou
+ ting.com/?lig=WL&bolum=rakip&takim=Melbourne%20Victory&karsi=Central%20Coa
+ st%20Mariners&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
+ 0Victory&karsi=Central%20Coast%20Mariners&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne Victory - Central Coast Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-central-coast-mariners-western-sydney-wanderers@womenfoot
+ ballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Central Coast Mariners - Western Sydney Wanderers · A-League Women
+DESCRIPTION:Opponent report\, Western Sydney Wanderers:\nhttps://womenfootb
+ allscouting.com/?lig=WL&bolum=rakip&takim=Western%20Sydney%20Wanderers&kar
+ si=Central%20Coast%20Mariners&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Western%20S
+ ydney%20Wanderers&karsi=Central%20Coast%20Mariners&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Central Coast Mariners - Western Sydney Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-canberra-united-central-coast-mariners@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Canberra United - Central Coast Mariners · A-League Women
+DESCRIPTION:Opponent report\, Canberra United:\nhttps://womenfootballscouti
+ ng.com/?lig=WL&bolum=rakip&takim=Canberra%20United&karsi=Central%20Coast%2
+ 0Mariners&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Canberra%20
+ United&karsi=Central%20Coast%20Mariners&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Canberra United - Central Coast Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-81-central-coast-mariners-newcastle-united-jets@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Central Coast Mariners - Newcastle United Jets · A-League Women
+DESCRIPTION:Opponent report\, Newcastle United Jets:\nhttps://womenfootball
+ scouting.com/?lig=WL&bolum=rakip&takim=Newcastle%20United%20Jets&karsi=Cen
+ tral%20Coast%20Mariners&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Newcastle%2
+ 0United%20Jets&karsi=Central%20Coast%20Mariners&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Central Coast Mariners - Newcastle United Jets
+END:VALARM
+END:VEVENT
+END:VCALENDAR

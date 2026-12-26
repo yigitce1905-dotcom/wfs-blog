@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AZ Alkmaar matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-ered-52-az-alkmaar-sc-heerenveen@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:AZ Alkmaar - SC Heerenveen · Vrouwen Eredivisie
+DESCRIPTION:Opponent report\, SC Heerenveen:\nhttps://womenfootballscouting
+ .com/?lig=Ered&bolum=rakip&takim=SC%20Heerenveen&karsi=AZ%20Alkmaar&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=SC%20Heer
+ enveen&karsi=AZ%20Alkmaar&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AZ Alkmaar - SC Heerenveen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-52-ado-den-haag-az-alkmaar@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:ADO Den Haag - AZ Alkmaar · Vrouwen Eredivisie
+DESCRIPTION:Opponent report\, ADO Den Haag:\nhttps://womenfootballscouting.
+ com/?lig=Ered&bolum=rakip&takim=ADO%20Den%20Haag&karsi=AZ%20Alkmaar&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=ADO%20Den
+ %20Haag&karsi=AZ%20Alkmaar&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:ADO Den Haag - AZ Alkmaar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-52-fc-zwolle-az-alkmaar@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:FC Zwolle - AZ Alkmaar · Vrouwen Eredivisie
+DESCRIPTION:Opponent report\, FC Zwolle:\nhttps://womenfootballscouting.com
+ /?lig=Ered&bolum=rakip&takim=FC%20Zwolle&karsi=AZ%20Alkmaar&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The mat
+ ch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=FC%20Zwol
+ le&karsi=AZ%20Alkmaar&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Zwolle - AZ Alkmaar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-52-az-alkmaar-feyenoord-rotterdam@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:AZ Alkmaar - Feyenoord Rotterdam · Vrouwen Eredivisie
+DESCRIPTION:Opponent report\, Feyenoord Rotterdam:\nhttps://womenfootballsc
+ outing.com/?lig=Ered&bolum=rakip&takim=Feyenoord%20Rotterdam&karsi=AZ%20Al
+ kmaar&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=Feyenoord
+ %20Rotterdam&karsi=AZ%20Alkmaar&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AZ Alkmaar - Feyenoord Rotterdam
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-52-az-alkmaar-de-graafschap@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:AZ Alkmaar - De Graafschap · Vrouwen Eredivisie
+DESCRIPTION:Opponent report\, De Graafschap:\nhttps://womenfootballscouting
+ .com/?lig=Ered&bolum=rakip&takim=De%20Graafschap&karsi=AZ%20Alkmaar&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=De%20Graa
+ fschap&karsi=AZ%20Alkmaar&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:AZ Alkmaar - De Graafschap
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-ered-52-psv-eindhoven-az-alkmaar@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:PSV Eindhoven - AZ Alkmaar · Vrouwen Eredivisie
+DESCRIPTION:Opponent report\, PSV Eindhoven:\nhttps://womenfootballscouting
+ .com/?lig=Ered&bolum=rakip&takim=PSV%20Eindhoven&karsi=AZ%20Alkmaar&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=PSV%20Ein
+ dhoven&karsi=AZ%20Alkmaar&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:PSV Eindhoven - AZ Alkmaar
+END:VALARM
+END:VEVENT
+END:VCALENDAR

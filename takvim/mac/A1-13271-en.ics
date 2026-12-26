@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SPG FC Südburgenland/TSV Hartberg matches and opponent report
+ s (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-a1-13271-fk-austria-wien-spg-fc-sudburgenland-tsv-hartberg@wome
+ nfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:FK Austria Wien - SPG FC Südburgenland/TSV Hartberg · ÖFB Frauen
+ -Bundesliga
+DESCRIPTION:Opponent report\, FK Austria Wien:\nhttps://womenfootballscouti
+ ng.com/?lig=A1&bolum=rakip&takim=FK%20Austria%20Wien&karsi=SPG%20FC%20S%C3
+ %BCdburgenland%2FTSV%20Hartberg&dil=EN&ref=takvim\n\nOpen the link befor
+ e the match and you get the latest data. The match day may change.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=FK%20Austri
+ a%20Wien&karsi=SPG%20FC%20S%C3%BCdburgenland%2FTSV%20Hartberg&dil=EN&ref=t
+ akvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FK Austria Wien - SPG FC Südburgenland/TSV Hartberg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-13271-spg-fc-sudburgenland-tsv-hartberg-skn-st-polten-frauen
+ @womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:SPG FC Südburgenland/TSV Hartberg - SKN St. Pölten Frauen · ÖF
+ B Frauen-Bundesliga
+DESCRIPTION:Opponent report\, SKN St. Pölten Frauen:\nhttps://womenfootbal
+ lscouting.com/?lig=A1&bolum=rakip&takim=SKN%20St.%20P%C3%B6lten%20Frauen&k
+ arsi=SPG%20FC%20S%C3%BCdburgenland%2FTSV%20Hartberg&dil=EN&ref=takvim\n\nO
+ pen the link before the match and you get the latest data. The match day m
+ ay change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SKN%20St.%2
+ 0P%C3%B6lten%20Frauen&karsi=SPG%20FC%20S%C3%BCdburgenland%2FTSV%20Hartberg
+ &dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SPG FC Südburgenland/TSV Hartberg - SKN St. Pölten Frauen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-13271-scr-altach-spg-fc-sudburgenland-tsv-hartberg@womenfoot
+ ballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:SCR Altach - SPG FC Südburgenland/TSV Hartberg · ÖFB Frauen-Bund
+ esliga
+DESCRIPTION:Opponent report\, SCR Altach:\nhttps://womenfootballscouting.co
+ m/?lig=A1&bolum=rakip&takim=SCR%20Altach&karsi=SPG%20FC%20S%C3%BCdburgenla
+ nd%2FTSV%20Hartberg&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SCR%20Altac
+ h&karsi=SPG%20FC%20S%C3%BCdburgenland%2FTSV%20Hartberg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCR Altach - SPG FC Südburgenland/TSV Hartberg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-13271-spg-fc-sudburgenland-tsv-hartberg-lask@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SPG FC Südburgenland/TSV Hartberg - LASK · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, LASK:\nhttps://womenfootballscouting.com/?lig
+ =A1&bolum=rakip&takim=LASK&karsi=SPG%20FC%20S%C3%BCdburgenland%2FTSV%20Har
+ tberg&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=LASK&karsi=
+ SPG%20FC%20S%C3%BCdburgenland%2FTSV%20Hartberg&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SPG FC Südburgenland/TSV Hartberg - LASK
+END:VALARM
+END:VEVENT
+END:VCALENDAR

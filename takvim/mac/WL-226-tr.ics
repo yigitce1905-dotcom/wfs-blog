@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Melbourne Victory maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-wl-226-canberra-united-melbourne-victory@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Canberra United - Melbourne Victory · A-League Women
+DESCRIPTION:Rakip raporu\, Canberra United:\nhttps://womenfootballscouting.
+ com/?lig=WL&bolum=rakip&takim=Canberra%20United&karsi=Melbourne%20Victory&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Canberra%20
+ United&karsi=Melbourne%20Victory&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Canberra United - Melbourne Victory
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-226-melbourne-victory-western-sydney-wanderers@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Melbourne Victory - Western Sydney Wanderers · A-League Women
+DESCRIPTION:Rakip raporu\, Western Sydney Wanderers:\nhttps://womenfootball
+ scouting.com/?lig=WL&bolum=rakip&takim=Western%20Sydney%20Wanderers&karsi=
+ Melbourne%20Victory&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Western%20S
+ ydney%20Wanderers&karsi=Melbourne%20Victory&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne Victory - Western Sydney Wanderers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-226-melbourne-victory-central-coast-mariners@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Melbourne Victory - Central Coast Mariners · A-League Women
+DESCRIPTION:Rakip raporu\, Central Coast Mariners:\nhttps://womenfootballsc
+ outing.com/?lig=WL&bolum=rakip&takim=Central%20Coast%20Mariners&karsi=Melb
+ ourne%20Victory&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Central%20C
+ oast%20Mariners&karsi=Melbourne%20Victory&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne Victory - Central Coast Mariners
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-226-sydney-fc-melbourne-victory@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Sydney FC - Melbourne Victory · A-League Women
+DESCRIPTION:Rakip raporu\, Sydney FC:\nhttps://womenfootballscouting.com/?l
+ ig=WL&bolum=rakip&takim=Sydney%20FC&karsi=Melbourne%20Victory&dil=TR&ref=t
+ akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Sydney%20FC
+ &karsi=Melbourne%20Victory&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sydney FC - Melbourne Victory
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-226-melbourne-victory-brisbane-roar@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Melbourne Victory - Brisbane Roar · A-League Women
+DESCRIPTION:Rakip raporu\, Brisbane Roar:\nhttps://womenfootballscouting.co
+ m/?lig=WL&bolum=rakip&takim=Brisbane%20Roar&karsi=Melbourne%20Victory&dil=
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Brisbane%20
+ Roar&karsi=Melbourne%20Victory&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Melbourne Victory - Brisbane Roar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-226-adelaide-united-melbourne-victory@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Adelaide United - Melbourne Victory · A-League Women
+DESCRIPTION:Rakip raporu\, Adelaide United:\nhttps://womenfootballscouting.
+ com/?lig=WL&bolum=rakip&takim=Adelaide%20United&karsi=Melbourne%20Victory&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Adelaide%20
+ United&karsi=Melbourne%20Victory&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Adelaide United - Melbourne Victory
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-wl-226-newcastle-united-jets-melbourne-victory@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Newcastle United Jets - Melbourne Victory · A-League Women
+DESCRIPTION:Rakip raporu\, Newcastle United Jets:\nhttps://womenfootballsco
+ uting.com/?lig=WL&bolum=rakip&takim=Newcastle%20United%20Jets&karsi=Melbou
+ rne%20Victory&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Newcastle%2
+ 0United%20Jets&karsi=Melbourne%20Victory&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Newcastle United Jets - Melbourne Victory
+END:VALARM
+END:VEVENT
+END:VCALENDAR

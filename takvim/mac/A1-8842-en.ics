@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SCR Altach matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-a1-8842-scr-altach-red-bull-salzburg@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:SCR Altach - Red Bull Salzburg · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Red Bull Salzburg:\nhttps://womenfootballscou
+ ting.com/?lig=A1&bolum=rakip&takim=Red%20Bull%20Salzburg&karsi=SCR%20Altac
+ h&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=Red%20Bull%
+ 20Salzburg&karsi=SCR%20Altach&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCR Altach - Red Bull Salzburg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-8842-first-vienna-fc-1894-scr-altach@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:First Vienna FC 1894 - SCR Altach · ÖFB Frauen-Bundesliga
+DESCRIPTION:Opponent report\, First Vienna FC 1894:\nhttps://womenfootballs
+ couting.com/?lig=A1&bolum=rakip&takim=First%20Vienna%20FC%201894&karsi=SCR
+ %20Altach&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=First%20Vie
+ nna%20FC%201894&karsi=SCR%20Altach&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:First Vienna FC 1894 - SCR Altach
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-8842-scr-altach-spg-fc-sudburgenland-tsv-hartberg@womenfootb
+ allscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:SCR Altach - SPG FC Südburgenland/TSV Hartberg · ÖFB Frauen-Bund
+ esliga
+DESCRIPTION:Opponent report\, SPG FC Südburgenland/TSV Hartberg:\nhttps://
+ womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SPG%20FC%20S%C3%BCdbur
+ genland%2FTSV%20Hartberg&karsi=SCR%20Altach&dil=EN&ref=takvim\n\nOpen th
+ e link before the match and you get the latest data. The match day may cha
+ nge.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SPG%20FC%20
+ S%C3%BCdburgenland%2FTSV%20Hartberg&karsi=SCR%20Altach&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SCR Altach - SPG FC Südburgenland/TSV Hartberg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-a1-8842-spg-union-kleinmunchen-blau-weis-linz-scr-altach@womenf
+ ootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SPG Union Kleinmünchen/Blau-Weiß Linz - SCR Altach · ÖFB Frauen
+ -Bundesliga
+DESCRIPTION:Opponent report\, SPG Union Kleinmünchen/Blau-Weiß Linz:\nhtt
+ ps://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SPG%20Union%20Kle
+ inm%C3%BCnchen%2FBlau-Wei%C3%9F%20Linz&karsi=SCR%20Altach&dil=EN&ref=takvi
+ m\n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=A1&bolum=rakip&takim=SPG%20Union
+ %20Kleinm%C3%BCnchen%2FBlau-Wei%C3%9F%20Linz&karsi=SCR%20Altach&dil=EN&ref
+ =takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SPG Union Kleinmünchen/Blau-Weiß Linz - SCR Altach
+END:VALARM
+END:VEVENT
+END:VCALENDAR
