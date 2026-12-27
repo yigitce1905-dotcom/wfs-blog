@@ -3,6 +3,36 @@
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
+   "slug": "kadin-futbolunda-yilin-11i-2026",
+   "tarih": "2026-12-27",
+   "okuma": 5,
+   "en": true,
+   "renk": [
+    "#a855f7",
+    "#ec4899"
+   ],
+   "kick": {
+    "tr": "YILIN 11'İ",
+    "en": "TEAM OF THE YEAR"
+   },
+   "baslik": {
+    "tr": "Kadın futbolunda 2026'nın en iyi 11'i: Süper Lig ve dünya",
+    "en": "The best XI of 2026 in women's football: Türkiye and the world"
+   },
+   "ozet": {
+    "tr": "Ödüller sezona bakar, biz takvime baktık. 2026'nın en iyi 11'ini hem Süper Lig'den hem dünyadan kurduk. Kimler girdi, kimler kıl payı dışarıda kaldı?",
+    "en": "Awards look at the season. We looked at the calendar and picked two XIs for 2026, one from the Turkish Super League and one from the whole world. Who just missed out?"
+   },
+   "kart": {
+    "tr": "Yalnız 2026 sayıldı. Süper Lig'den ve dünyadan iki 11 kurduk, sayılarıyla ve kıl payı dışarıda kalanlarıyla.",
+    "en": "Only 2026 counted. We picked one XI from the Turkish Super League and one from the world, with the numbers and the names that just missed out."
+   },
+   "ek": {
+    "tr": "iki saha görseliyle",
+    "en": "with two line-up graphics"
+   }
+  },
+  {
    "slug": "2026-da-futbolu-birakan-kadin-futbolcular",
    "tarih": "2026-12-27",
    "okuma": 9,
