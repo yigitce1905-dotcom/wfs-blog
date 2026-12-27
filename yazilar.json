@@ -1,7 +1,37 @@
 {
- "guncelleme": "2026-12-26",
+ "guncelleme": "2026-12-27",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "2026-da-futbolu-birakan-kadin-futbolcular",
+   "tarih": "2026-12-27",
+   "okuma": 9,
+   "en": true,
+   "renk": [
+    "#3ddc97",
+    "#fb923c"
+   ],
+   "kick": {
+    "tr": "YILIN VEDALARI",
+    "en": "GOODBYES OF THE YEAR"
+   },
+   "baslik": {
+    "tr": "2026'da futbolu bırakan kadın futbolcular: yılın 52 vedası",
+    "en": "Women footballers who retired in 2026: the year's 52 goodbyes"
+   },
+   "ozet": {
+    "tr": "Jess Fishlock, Millie Bright, Alyssa Naeher, Dzsenifer Marozsán ve ötekiler. Yanında bir de hediye: Bright'ın ücretsiz scout raporu.",
+    "en": "Jess Fishlock, Millie Bright, Alyssa Naeher, Dzsenifer Marozsán and the others. Plus a gift: Bright's scout report, free to read."
+   },
+   "kart": {
+    "tr": "Haberini bulduğumuz 52 vedayı bir araya getirdik, on altısını tek tek anlattık. Millie Bright'ın scout raporu da ücretsiz açık.",
+    "en": "We collected the 52 goodbyes we found in the news and tell sixteen of the stories. Millie Bright's scout report is open for free."
+   },
+   "ek": {
+    "tr": "ücretsiz scout raporuyla",
+    "en": "with a free scout report"
+   }
+  },
   {
    "slug": "bes-degisiklik-hakki-kac-tanesi-kullaniliyor",
    "tarih": "2026-12-26",
