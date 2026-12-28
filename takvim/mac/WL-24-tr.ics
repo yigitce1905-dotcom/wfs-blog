@@ -7,27 +7,6 @@ X-WR-CALNAME:Adelaide United maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-wl-24-adelaide-united-central-coast-mariners@womenfootballscout
- ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Adelaide United - Central Coast Mariners · A-League Women
-DESCRIPTION:Rakip raporu\, Central Coast Mariners:\nhttps://womenfootballsc
- outing.com/?lig=WL&bolum=rakip&takim=Central%20Coast%20Mariners&karsi=Adel
- aide%20United&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
- n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Central%20C
- oast%20Mariners&karsi=Adelaide%20United&dil=TR&ref=takvim
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2DT14H
-DESCRIPTION:Adelaide United - Central Coast Mariners
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:wfs-mac-wl-24-western-sydney-wanderers-adelaide-united@womenfootballsco
  uting.com
 DTSTAMP:20261226T000000Z

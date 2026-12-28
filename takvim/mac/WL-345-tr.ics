@@ -7,26 +7,6 @@ X-WR-CALNAME:Sydney FC maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-wl-345-melbourne-city-sydney-fc@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Melbourne City - Sydney FC · A-League Women
-DESCRIPTION:Rakip raporu\, Melbourne City:\nhttps://womenfootballscouting.c
- om/?lig=WL&bolum=rakip&takim=Melbourne%20City&karsi=Sydney%20FC&dil=TR&ref
- =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
- ünü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Melbourne%2
- 0City&karsi=Sydney%20FC&dil=TR&ref=takvim
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2DT14H
-DESCRIPTION:Melbourne City - Sydney FC
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:wfs-mac-wl-345-sydney-fc-brisbane-roar@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25

@@ -7,27 +7,6 @@ X-WR-CALNAME:Central Coast Mariners matches and opponent reports (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-wl-81-adelaide-united-central-coast-mariners@womenfootballscout
- ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Adelaide United - Central Coast Mariners · A-League Women
-DESCRIPTION:Opponent report\, Adelaide United:\nhttps://womenfootballscouti
- ng.com/?lig=WL&bolum=rakip&takim=Adelaide%20United&karsi=Central%20Coast%2
- 0Mariners&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
- t the latest data. The match day may change.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Adelaide%20
- United&karsi=Central%20Coast%20Mariners&dil=EN&ref=takvim
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2DT14H
-DESCRIPTION:Adelaide United - Central Coast Mariners
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:wfs-mac-wl-81-central-coast-mariners-melbourne-city@womenfootballscouti
  ng.com
 DTSTAMP:20261226T000000Z
