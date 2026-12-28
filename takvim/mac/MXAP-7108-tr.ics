@@ -13,7 +13,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Club Deportivo Toluca - Club América · Liga MX Femenil (Clausura)
+SUMMARY:Club Deportivo Toluca - Club América · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Deportivo Toluca:\nhttps://womenfootballsco
  uting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=Club
  %20Am%C3%A9rica&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
@@ -34,8 +34,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:Gallos Blancos de Querétaro - Club América · Liga MX Femenil (Cl
- ausura)
+SUMMARY:Gallos Blancos de Querétaro - Club América · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Gallos Blancos de Querétaro:\nhttps://womenfoot
  ballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Quer%
  C3%A9taro&karsi=Club%20Am%C3%A9rica&dil=TR&ref=takvim\n\nLinki maçtan ön
@@ -56,7 +55,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:Club América - Pumas UNAM · Liga MX Femenil (Clausura)
+SUMMARY:Club América - Pumas UNAM · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Pumas UNAM:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Club%20Am%C3%A9rica&dil=TR&r
  ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
@@ -77,7 +76,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:Atlas Guadalajara - Club América · Liga MX Femenil (Clausura)
+SUMMARY:Atlas Guadalajara - Club América · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlas Guadalajara:\nhttps://womenfootballscoutin
  g.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Club%20Am%C3%A
  9rica&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
@@ -97,7 +96,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Club América - Club Necaxa · Liga MX Femenil (Clausura)
+SUMMARY:Club América - Club Necaxa · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Necaxa:\nhttps://womenfootballscouting.com/
  ?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Club%20Am%C3%A9rica&dil=TR
  &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
@@ -117,7 +116,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:Club Puebla - Club América · Liga MX Femenil (Clausura)
+SUMMARY:Club Puebla - Club América · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Puebla:\nhttps://womenfootballscouting.com/
  ?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Club%20Am%C3%A9rica&dil=TR
  &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
@@ -138,7 +137,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Club América - Rayados de Monterrey · Liga MX Femenil (Clausura)
+SUMMARY:Club América - Rayados de Monterrey · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Rayados de Monterrey:\nhttps://womenfootballscou
  ting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=Club%2
  0Am%C3%A9rica&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
@@ -158,18 +157,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-SUMMARY:Club América - Club Leon · Liga MX Femenil (Clausura)
-DESCRIPTION:Rakip raporu\, Club Leon:\nhttps://womenfootballscouting.com/?l
- ig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Club%20Am%C3%A9rica&dil=TR&ref
- =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
- ünü değişebilir.\nWomen's Football Scouting
+SUMMARY:Club América - Club León · Liga MX Femenil
+DESCRIPTION:Rakip raporu\, Club León:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Club%20Le%C3%B3n&karsi=Club%20Am%C3%A9rica&dil=
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
- on&karsi=Club%20Am%C3%A9rica&dil=TR&ref=takvim
+ %C3%B3n&karsi=Club%20Am%C3%A9rica&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club América - Club Leon
+DESCRIPTION:Club América - Club León
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -178,7 +177,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:FC Juárez - Club América · Liga MX Femenil (Clausura)
+SUMMARY:FC Juárez - Club América · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, FC Juárez:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Club%20Am%C3%A9rica&dil=
  TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
@@ -199,8 +198,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:Club América - Club Atlético de San Luis · Liga MX Femenil (Clau
- sura)
+SUMMARY:Club América - Club Atlético de San Luis · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Atlético de San Luis:\nhttps://womenfootba
  llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20San
  %20Luis&karsi=Club%20Am%C3%A9rica&dil=TR&ref=takvim\n\nLinki maçtan önc
@@ -221,7 +219,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:CF Pachuca - Club América · Liga MX Femenil (Clausura)
+SUMMARY:CF Pachuca - Club América · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, CF Pachuca:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=Club%20Am%C3%A9rica&dil=TR&r
  ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
@@ -241,7 +239,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
-SUMMARY:Club América - Santos Laguna · Liga MX Femenil (Clausura)
+SUMMARY:Club América - Santos Laguna · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Santos Laguna:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Club%20Am%C3%A9rica&di
  l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
@@ -262,8 +260,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:Club América - Club Deportivo Guadalajara · Liga MX Femenil (Clau
- sura)
+SUMMARY:Club América - Club Deportivo Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Deportivo Guadalajara:\nhttps://womenfootba
  llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalajara&
  karsi=Club%20Am%C3%A9rica&dil=TR&ref=takvim\n\nLinki maçtan önce açın
@@ -284,7 +281,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:Xolos Tijuana - Club América · Liga MX Femenil (Clausura)
+SUMMARY:Xolos Tijuana - Club América · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Xolos Tijuana:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Club%20Am%C3%A9rica&di
  l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir

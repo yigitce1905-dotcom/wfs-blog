@@ -7,25 +7,25 @@ X-WR-CALNAME:SL Benfica matches and opponent reports (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-lnf-6534-sl-benfica-vitoria-sport-clube-guimaraes@womenfootball
- scouting.com
+UID:wfs-mac-lnf-6534-sl-benfica-vitoria-sc-guimaraes@womenfootballscouting.
+ com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:SL Benfica - Vitória Sport Clube Guimarães · Liga BPI
-DESCRIPTION:Opponent report\, Vitória Sport Clube Guimarães:\nhttps://wom
- enfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20Sport%20C
- lube%20Guimar%C3%A3es&karsi=SL%20Benfica&dil=EN&ref=takvim\n\nOpen the lin
- k before the match and you get the latest data. The match day may change.
- \nWomen's Football Scouting
+SUMMARY:SL Benfica - Vitória SC Guimarães · Liga BPI
+DESCRIPTION:Opponent report\, Vitória SC Guimarães:\nhttps://womenfootbal
+ lscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20SC%20Guimar%C3%A3e
+ s&karsi=SL%20Benfica&dil=EN&ref=takvim\n\nOpen the link before the match a
+ nd you get the latest data. The match day may change.\nWomen's Football Sc
+ outing
 URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3r
- ia%20Sport%20Clube%20Guimar%C3%A3es&karsi=SL%20Benfica&dil=EN&ref=takvim
+ ia%20SC%20Guimar%C3%A3es&karsi=SL%20Benfica&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SL Benfica - Vitória Sport Clube Guimarães
+DESCRIPTION:SL Benfica - Vitória SC Guimarães
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -49,25 +49,23 @@ DESCRIPTION:FC Porto - SL Benfica
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-lnf-6534-racing-power-football-club-sl-benfica@womenfootballsco
- uting.com
+UID:wfs-mac-lnf-6534-racing-power-fc-sl-benfica@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:Racing Power Football Club - SL Benfica · Liga BPI
-DESCRIPTION:Opponent report\, Racing Power Football Club:\nhttps://womenfoo
- tballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20Power%20Football%20C
- lub&karsi=SL%20Benfica&dil=EN&ref=takvim\n\nOpen the link before the matc
- h and you get the latest data. The match day may change.\nWomen's Footbal
- l Scouting
+SUMMARY:Racing Power FC - SL Benfica · Liga BPI
+DESCRIPTION:Opponent report\, Racing Power FC:\nhttps://womenfootballscouti
+ ng.com/?lig=LNF&bolum=rakip&takim=Racing%20Power%20FC&karsi=SL%20Benfica&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20P
- ower%20Football%20Club&karsi=SL%20Benfica&dil=EN&ref=takvim
+ ower%20FC&karsi=SL%20Benfica&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Racing Power Football Club - SL Benfica
+DESCRIPTION:Racing Power FC - SL Benfica
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -91,25 +89,25 @@ DESCRIPTION:SL Benfica - Rio Ave FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-lnf-6534-vitoria-sport-clube-guimaraes-sl-benfica@womenfootball
- scouting.com
+UID:wfs-mac-lnf-6534-vitoria-sc-guimaraes-sl-benfica@womenfootballscouting.
+ com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:Vitória Sport Clube Guimarães - SL Benfica · Liga BPI
-DESCRIPTION:Opponent report\, Vitória Sport Clube Guimarães:\nhttps://wom
- enfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20Sport%20C
- lube%20Guimar%C3%A3es&karsi=SL%20Benfica&dil=EN&ref=takvim\n\nOpen the lin
- k before the match and you get the latest data. The match day may change.
- \nWomen's Football Scouting
+SUMMARY:Vitória SC Guimarães - SL Benfica · Liga BPI
+DESCRIPTION:Opponent report\, Vitória SC Guimarães:\nhttps://womenfootbal
+ lscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20SC%20Guimar%C3%A3e
+ s&karsi=SL%20Benfica&dil=EN&ref=takvim\n\nOpen the link before the match a
+ nd you get the latest data. The match day may change.\nWomen's Football Sc
+ outing
 URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3r
- ia%20Sport%20Clube%20Guimar%C3%A3es&karsi=SL%20Benfica&dil=EN&ref=takvim
+ ia%20SC%20Guimar%C3%A3es&karsi=SL%20Benfica&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Vitória Sport Clube Guimarães - SL Benfica
+DESCRIPTION:Vitória SC Guimarães - SL Benfica
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -173,47 +171,43 @@ DESCRIPTION:SL Benfica - SCU Torreense
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-lnf-6534-sl-benfica-sporting-clube-de-braga-feminino@womenfootb
- allscouting.com
+UID:wfs-mac-lnf-6534-sl-benfica-sc-braga@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:SL Benfica - Sporting Clube de Braga Feminino · Liga BPI
-DESCRIPTION:Opponent report\, Sporting Clube de Braga Feminino:\nhttps://wo
- menfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%20Clube%20de%2
- 0Braga%20Feminino&karsi=SL%20Benfica&dil=EN&ref=takvim\n\nOpen the link be
- fore the match and you get the latest data. The match day may change.\nWom
- en's Football Scouting
-URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
- 0Clube%20de%20Braga%20Feminino&karsi=SL%20Benfica&dil=EN&ref=takvim
+SUMMARY:SL Benfica - SC Braga · Liga BPI
+DESCRIPTION:Opponent report\, SC Braga:\nhttps://womenfootballscouting.com/
+ ?lig=LNF&bolum=rakip&takim=SC%20Braga&karsi=SL%20Benfica&dil=EN&ref=takvim
+ \n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SC%20Braga
+ &karsi=SL%20Benfica&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SL Benfica - Sporting Clube de Braga Feminino
+DESCRIPTION:SL Benfica - SC Braga
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-lnf-6534-valadares-gaia-futebol-clube-sl-benfica@womenfootballs
- couting.com
+UID:wfs-mac-lnf-6534-valadares-gaia-fc-sl-benfica@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
-SUMMARY:Valadares Gaia Futebol Clube - SL Benfica · Liga BPI
-DESCRIPTION:Opponent report\, Valadares Gaia Futebol Clube:\nhttps://womenf
- ootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%20Gaia%20Futebol%
- 20Clube&karsi=SL%20Benfica&dil=EN&ref=takvim\n\nOpen the link before the m
- atch and you get the latest data. The match day may change.\nWomen's Footb
- all Scouting
+SUMMARY:Valadares Gaia FC - SL Benfica · Liga BPI
+DESCRIPTION:Opponent report\, Valadares Gaia FC:\nhttps://womenfootballscou
+ ting.com/?lig=LNF&bolum=rakip&takim=Valadares%20Gaia%20FC&karsi=SL%20Benfi
+ ca&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
+ est data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%
- 20Gaia%20Futebol%20Clube&karsi=SL%20Benfica&dil=EN&ref=takvim
+ 20Gaia%20FC&karsi=SL%20Benfica&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valadares Gaia Futebol Clube - SL Benfica
+DESCRIPTION:Valadares Gaia FC - SL Benfica
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

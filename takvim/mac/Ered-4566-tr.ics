@@ -7,23 +7,23 @@ X-WR-CALNAME:AFC Ajax maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-ered-4566-fc-zwolle-afc-ajax@womenfootballscouting.com
+UID:wfs-mac-ered-4566-pec-zwolle-afc-ajax@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:FC Zwolle - AFC Ajax · Vrouwen Eredivisie
-DESCRIPTION:Rakip raporu\, FC Zwolle:\nhttps://womenfootballscouting.com/?l
- ig=Ered&bolum=rakip&takim=FC%20Zwolle&karsi=AFC%20Ajax&dil=TR&ref=takvim\n
- \nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü değ
- işebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=FC%20Zwol
- le&karsi=AFC%20Ajax&dil=TR&ref=takvim
+SUMMARY:PEC Zwolle - AFC Ajax · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, PEC Zwolle:\nhttps://womenfootballscouting.com/?
+ lig=Ered&bolum=rakip&takim=PEC%20Zwolle&karsi=AFC%20Ajax&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=PEC%20Zwo
+ lle&karsi=AFC%20Ajax&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Zwolle - AFC Ajax
+DESCRIPTION:PEC Zwolle - AFC Ajax
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

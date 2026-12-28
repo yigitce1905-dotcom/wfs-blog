@@ -47,13 +47,13 @@ DESCRIPTION:INAC Kobe Leonessa - Mynavi Sendai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-4783-mynavi-sendai-jef-united-ichihara-chiba@womenfootball
- scouting.com
+UID:wfs-mac-japw-4783-mynavi-sendai-jef-united-chiba@womenfootballscouting.
+ com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Mynavi Sendai - JEF United Ichihara Chiba · WE League
+SUMMARY:Mynavi Sendai - JEF United Chiba · WE League
 DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
  g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
  outing
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Mynavi Sendai - JEF United Ichihara Chiba
+DESCRIPTION:Mynavi Sendai - JEF United Chiba
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -122,12 +122,13 @@ DESCRIPTION:Mynavi Sendai - Albirex Niigata
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-4783-ntv-beleza-mynavi-sendai@womenfootballscouting.com
+UID:wfs-mac-japw-4783-tokyo-verdy-beleza-mynavi-sendai@womenfootballscoutin
+ g.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:NTV Beleza - Mynavi Sendai · WE League
+SUMMARY:Tokyo Verdy Beleza - Mynavi Sendai · WE League
 DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
  g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
  outing
@@ -136,28 +137,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:NTV Beleza - Mynavi Sendai
+DESCRIPTION:Tokyo Verdy Beleza - Mynavi Sendai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-4783-urawa-reds-diamonds-mynavi-sendai@womenfootballscouti
- ng.com
+UID:wfs-mac-japw-4783-urawa-reds-mynavi-sendai@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:Urawa Reds Diamonds - Mynavi Sendai · WE League
-DESCRIPTION:Opponent report\, Urawa Reds Diamonds:\nhttps://womenfootballsc
- outing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=EN&ref=
- takvim\n\nOpen the link before the match and you get the latest data. Th
- e match day may change.\nWomen's Football Scouting
+SUMMARY:Urawa Reds - Mynavi Sendai · WE League
+DESCRIPTION:Opponent report\, Urawa Reds:\nhttps://womenfootballscouting.co
+ m/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds&dil=EN&ref=takvim\n\nOpen the l
+ ink before the match and you get the latest data. The match day may change
+ .\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
- eds%20Diamonds&dil=EN&ref=takvim
+ eds&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Urawa Reds Diamonds - Mynavi Sendai
+DESCRIPTION:Urawa Reds - Mynavi Sendai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

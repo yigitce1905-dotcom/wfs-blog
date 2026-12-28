@@ -7,44 +7,44 @@ X-WR-CALNAME:Győri ETO FC maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-ung1-1875-gyori-eto-fc-szent-mihaly-kft@womenfootballscouting.c
- om
+UID:wfs-mac-ung1-1875-gyori-eto-fc-szent-mihaly-fc@womenfootballscouting.co
+ m
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Győri ETO FC - Szent Mihaly KFT · Női NB I
-DESCRIPTION:Rakip raporu\, Szent Mihaly KFT:\nhttps://womenfootballscouting
- .com/?lig=UNG1&bolum=rakip&takim=Szent%20Mihaly%20KFT&karsi=Gy%C5%91ri%20E
- TO%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
- rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Győri ETO FC - Szent Mihály FC · Női NB I
+DESCRIPTION:Rakip raporu\, Szent Mihály FC:\nhttps://womenfootballscouting
+ .com/?lig=UNG1&bolum=rakip&takim=Szent%20Mih%C3%A1ly%20FC&karsi=Gy%C5%91ri
+ %20ETO%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Szent%20M
- ihaly%20KFT&karsi=Gy%C5%91ri%20ETO%20FC&dil=TR&ref=takvim
+ ih%C3%A1ly%20FC&karsi=Gy%C5%91ri%20ETO%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Győri ETO FC - Szent Mihaly KFT
+DESCRIPTION:Győri ETO FC - Szent Mihály FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-1875-mtk-hungaria-gyori-eto-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-1875-mtk-budapest-gyori-eto-fc@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:MTK Hungaria - Győri ETO FC · Női NB I
-DESCRIPTION:Rakip raporu\, MTK Hungaria:\nhttps://womenfootballscouting.com
- /?lig=UNG1&bolum=rakip&takim=MTK%20Hungaria&karsi=Gy%C5%91ri%20ETO%20FC&di
+SUMMARY:MTK Budapest - Győri ETO FC · Női NB I
+DESCRIPTION:Rakip raporu\, MTK Budapest:\nhttps://womenfootballscouting.com
+ /?lig=UNG1&bolum=rakip&takim=MTK%20Budapest&karsi=Gy%C5%91ri%20ETO%20FC&di
  l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
  . Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=MTK%20Hun
- garia&karsi=Gy%C5%91ri%20ETO%20FC&dil=TR&ref=takvim
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=MTK%20Bud
+ apest&karsi=Gy%C5%91ri%20ETO%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:MTK Hungaria - Győri ETO FC
+DESCRIPTION:MTK Budapest - Győri ETO FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

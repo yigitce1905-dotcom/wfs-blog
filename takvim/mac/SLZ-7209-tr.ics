@@ -7,25 +7,26 @@ X-WR-CALNAME:ŽFK Napredak Kruševac maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-slz-7209-zfk-napredak-krusevac-zfk-spartak-jaffa@womenfootballs
- couting.com
+UID:wfs-mac-slz-7209-zfk-napredak-krusevac-zfk-spartak-subotica@womenfootba
+ llscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:ŽFK Napredak Kruševac - ZFK Spartak Jaffa · Super Liga Žene
-DESCRIPTION:Rakip raporu\, ZFK Spartak Jaffa:\nhttps://womenfootballscoutin
- g.com/?lig=SLZ&bolum=rakip&takim=ZFK%20Spartak%20Jaffa&karsi=%C5%BDFK%20Na
- predak%20Kru%C5%A1evac&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, r
- apor son verilerle gelir. Maç günü değişebilir.\nWomen's Football Sco
- uting
-URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=ZFK%20Spar
- tak%20Jaffa&karsi=%C5%BDFK%20Napredak%20Kru%C5%A1evac&dil=TR&ref=takvim
+SUMMARY:ŽFK Napredak Kruševac - ŽFK Spartak Subotica · Super Liga Žene
+DESCRIPTION:Rakip raporu\, ŽFK Spartak Subotica:\nhttps://womenfootballsco
+ uting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Spartak%20Subotica&karsi=%
+ C5%BDFK%20Napredak%20Kru%C5%A1evac&dil=TR&ref=takvim\n\nLinki maçtan önc
+ e açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0Spartak%20Subotica&karsi=%C5%BDFK%20Napredak%20Kru%C5%A1evac&dil=TR&ref=t
+ akvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:ŽFK Napredak Kruševac - ZFK Spartak Jaffa
+DESCRIPTION:ŽFK Napredak Kruševac - ŽFK Spartak Subotica
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -35,19 +36,20 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:ZFK TSC Kanjiza - ŽFK Napredak Kruševac · Super Liga Žene
-DESCRIPTION:Rakip raporu\, ZFK TSC Kanjiza:\nhttps://womenfootballscouting.
- com/?lig=SLZ&bolum=rakip&takim=ZFK%20TSC%20Kanjiza&karsi=%C5%BDFK%20Napred
- ak%20Kru%C5%A1evac&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
- r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
- ng
-URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=ZFK%20TSC%
- 20Kanjiza&karsi=%C5%BDFK%20Napredak%20Kru%C5%A1evac&dil=TR&ref=takvim
+SUMMARY:ŽFK TSC Kanjiža - ŽFK Napredak Kruševac · Super Liga Žene
+DESCRIPTION:Rakip raporu\, ŽFK TSC Kanjiža:\nhttps://womenfootballscoutin
+ g.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20TSC%20Kanji%C5%BEa&karsi=%C5%B
+ DFK%20Napredak%20Kru%C5%A1evac&dil=TR&ref=takvim\n\nLinki maçtan önce a
+ çın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Foo
+ tball Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0TSC%20Kanji%C5%BEa&karsi=%C5%BDFK%20Napredak%20Kru%C5%A1evac&dil=TR&ref=t
+ akvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:ZFK TSC Kanjiza - ŽFK Napredak Kruševac
+DESCRIPTION:ŽFK TSC Kanjiža - ŽFK Napredak Kruševac
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

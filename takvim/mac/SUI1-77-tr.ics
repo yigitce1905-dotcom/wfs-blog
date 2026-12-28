@@ -33,18 +33,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:BSC Young Boys - FC Rapperswil/Jona · AXA Women's Super League
-DESCRIPTION:Rakip raporu\, FC Rapperswil/Jona:\nhttps://womenfootballscouti
- ng.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil%2FJona&karsi=BSC%20Youn
- g%20Boys&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
- erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:BSC Young Boys - FC Rapperswil-Jona · AXA Women's Super League
+DESCRIPTION:Rakip raporu\, FC Rapperswil-Jona:\nhttps://womenfootballscouti
+ ng.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil-Jona&karsi=BSC%20Young%
+ 20Boys&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapp
- erswil%2FJona&karsi=BSC%20Young%20Boys&dil=TR&ref=takvim
+ erswil-Jona&karsi=BSC%20Young%20Boys&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:BSC Young Boys - FC Rapperswil/Jona
+DESCRIPTION:BSC Young Boys - FC Rapperswil-Jona
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -68,24 +68,26 @@ DESCRIPTION:Servette FCCF - BSC Young Boys
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-sui1-77-grasshoppers-zurich-bsc-young-boys@womenfootballscoutin
- g.com
+UID:wfs-mac-sui1-77-grasshopper-club-zurich-bsc-young-boys@womenfootballsco
+ uting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:Grasshoppers Zürich - BSC Young Boys · AXA Women's Super League
-DESCRIPTION:Rakip raporu\, Grasshoppers Zürich:\nhttps://womenfootballscou
- ting.com/?lig=SUI1&bolum=rakip&takim=Grasshoppers%20Z%C3%BCrich&karsi=BSC%
- 20Young%20Boys&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
- n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Grasshopper Club Zürich - BSC Young Boys · AXA Women's Super Leag
+ ue
+DESCRIPTION:Rakip raporu\, Grasshopper Club Zürich:\nhttps://womenfootball
+ scouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopper%20Club%20Z%C3%BCrich&
+ karsi=BSC%20Young%20Boys&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopp
- ers%20Z%C3%BCrich&karsi=BSC%20Young%20Boys&dil=TR&ref=takvim
+ er%20Club%20Z%C3%BCrich&karsi=BSC%20Young%20Boys&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Grasshoppers Zürich - BSC Young Boys
+DESCRIPTION:Grasshopper Club Zürich - BSC Young Boys
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

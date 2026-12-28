@@ -105,13 +105,13 @@ DESCRIPTION:AC Nagano Parceiro - INAC Kobe Leonessa
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-180-inac-kobe-leonessa-ntv-beleza@womenfootballscouting.co
- m
+UID:wfs-mac-japw-180-inac-kobe-leonessa-tokyo-verdy-beleza@womenfootballsco
+ uting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:INAC Kobe Leonessa - NTV Beleza · WE League
+SUMMARY:INAC Kobe Leonessa - Tokyo Verdy Beleza · WE League
 DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
  g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
  outing
@@ -120,7 +120,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:INAC Kobe Leonessa - NTV Beleza
+DESCRIPTION:INAC Kobe Leonessa - Tokyo Verdy Beleza
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -181,35 +181,34 @@ DESCRIPTION:Albirex Niigata - INAC Kobe Leonessa
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-180-inac-kobe-leonessa-urawa-reds-diamonds@womenfootballsc
- outing.com
+UID:wfs-mac-japw-180-inac-kobe-leonessa-urawa-reds@womenfootballscouting.co
+ m
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:INAC Kobe Leonessa - Urawa Reds Diamonds · WE League
-DESCRIPTION:Opponent report\, Urawa Reds Diamonds:\nhttps://womenfootballsc
- outing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&karsi=INAC%
- 20Kobe%20Leonessa&dil=EN&ref=takvim\n\nOpen the link before the match an
- d you get the latest data. The match day may change.\nWomen's Football Sco
- uting
+SUMMARY:INAC Kobe Leonessa - Urawa Reds · WE League
+DESCRIPTION:Opponent report\, Urawa Reds:\nhttps://womenfootballscouting.co
+ m/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds&karsi=INAC%20Kobe%20Leonessa&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
- eds%20Diamonds&karsi=INAC%20Kobe%20Leonessa&dil=EN&ref=takvim
+ eds&karsi=INAC%20Kobe%20Leonessa&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:INAC Kobe Leonessa - Urawa Reds Diamonds
+DESCRIPTION:INAC Kobe Leonessa - Urawa Reds
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-180-jef-united-ichihara-chiba-inac-kobe-leonessa@womenfoot
- ballscouting.com
+UID:wfs-mac-japw-180-jef-united-chiba-inac-kobe-leonessa@womenfootballscout
+ ing.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:JEF United Ichihara Chiba - INAC Kobe Leonessa · WE League
+SUMMARY:JEF United Chiba - INAC Kobe Leonessa · WE League
 DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
  g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
  outing
@@ -218,7 +217,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:JEF United Ichihara Chiba - INAC Kobe Leonessa
+DESCRIPTION:JEF United Chiba - INAC Kobe Leonessa
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Raal la Louviere maçları ve rakip raporları (WFS)
+X-WR-CALNAME:RAAL La Louvière maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -13,18 +13,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:Raal la Louviere - Ladies Genk FC · Women's Pro League
+SUMMARY:RAAL La Louvière - Ladies Genk FC · Women's Pro League
 DESCRIPTION:Rakip raporu\, Ladies Genk FC:\nhttps://womenfootballscouting.c
- om/?lig=SLV&bolum=rakip&takim=Ladies%20Genk%20FC&karsi=Raal%20la%20Louvier
- e&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
- lir. Maç günü değişebilir.\nWomen's Football Scouting
+ om/?lig=SLV&bolum=rakip&takim=Ladies%20Genk%20FC&karsi=RAAL%20La%20Louvi%C
+ 3%A8re&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SLV&bolum=rakip&takim=Ladies%20G
- enk%20FC&karsi=Raal%20la%20Louviere&dil=TR&ref=takvim
+ enk%20FC&karsi=RAAL%20La%20Louvi%C3%A8re&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Raal la Louviere - Ladies Genk FC
+DESCRIPTION:RAAL La Louvière - Ladies Genk FC
 END:VALARM
 END:VEVENT
 END:VCALENDAR

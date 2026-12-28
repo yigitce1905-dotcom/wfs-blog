@@ -13,7 +13,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:Club Necaxa - Tigres de la UANL · Liga MX Femenil (Clausura)
+SUMMARY:Club Necaxa - Tigres de la UANL · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Necaxa:\nhttps://womenfootballscouting.com/
  ?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Tigres%20de%20la%20UANL&di
  l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
@@ -34,7 +34,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:Xolos Tijuana - Tigres de la UANL · Liga MX Femenil (Clausura)
+SUMMARY:Xolos Tijuana - Tigres de la UANL · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Xolos Tijuana:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Tigres%20de%20la%20UAN
  L&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
@@ -54,7 +54,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:Tigres de la UANL - Cruz Azul · Liga MX Femenil (Clausura)
+SUMMARY:Tigres de la UANL - Cruz Azul · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Cruz Azul:\nhttps://womenfootballscouting.com/?l
  ig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Tigres%20de%20la%20UANL&dil=TR
  &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
@@ -74,18 +74,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:Tigres de la UANL - Club Leon · Liga MX Femenil (Clausura)
-DESCRIPTION:Rakip raporu\, Club Leon:\nhttps://womenfootballscouting.com/?l
- ig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Tigres%20de%20la%20UANL&dil=TR
- &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
- ç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Tigres de la UANL - Club León · Liga MX Femenil
+DESCRIPTION:Rakip raporu\, Club León:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Club%20Le%C3%B3n&karsi=Tigres%20de%20la%20UANL&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
- on&karsi=Tigres%20de%20la%20UANL&dil=TR&ref=takvim
+ %C3%B3n&karsi=Tigres%20de%20la%20UANL&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Tigres de la UANL - Club Leon
+DESCRIPTION:Tigres de la UANL - Club León
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -95,7 +95,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:Santos Laguna - Tigres de la UANL · Liga MX Femenil (Clausura)
+SUMMARY:Santos Laguna - Tigres de la UANL · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Santos Laguna:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Tigres%20de%20la%20UAN
  L&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
@@ -116,7 +116,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:CF Pachuca - Tigres de la UANL · Liga MX Femenil (Clausura)
+SUMMARY:CF Pachuca - Tigres de la UANL · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, CF Pachuca:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=Tigres%20de%20la%20UANL&dil=
  TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
@@ -137,8 +137,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:Tigres de la UANL - Club Deportivo Toluca · Liga MX Femenil (Claus
- ura)
+SUMMARY:Tigres de la UANL - Club Deportivo Toluca · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Deportivo Toluca:\nhttps://womenfootballsco
  uting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=Tigr
  es%20de%20la%20UANL&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
@@ -159,7 +158,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:FC Juárez - Tigres de la UANL · Liga MX Femenil (Clausura)
+SUMMARY:FC Juárez - Tigres de la UANL · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, FC Juárez:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Tigres%20de%20la%20UANL&
  dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
@@ -180,7 +179,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-SUMMARY:Tigres de la UANL - Atlas Guadalajara · Liga MX Femenil (Clausura)
+SUMMARY:Tigres de la UANL - Atlas Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlas Guadalajara:\nhttps://womenfootballscoutin
  g.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Tigres%20de%20
  la%20UANL&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
@@ -201,8 +200,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:Tigres de la UANL - Club Deportivo Guadalajara · Liga MX Femenil (
- Clausura)
+SUMMARY:Tigres de la UANL - Club Deportivo Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Deportivo Guadalajara:\nhttps://womenfootba
  llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalajara&
  karsi=Tigres%20de%20la%20UANL&dil=TR&ref=takvim\n\nLinki maçtan önce aç
@@ -224,8 +222,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-SUMMARY:Gallos Blancos de Querétaro - Tigres de la UANL · Liga MX Femeni
- l (Clausura)
+SUMMARY:Gallos Blancos de Querétaro - Tigres de la UANL · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Gallos Blancos de Querétaro:\nhttps://womenfoot
  ballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Quer%
  C3%A9taro&karsi=Tigres%20de%20la%20UANL&dil=TR&ref=takvim\n\nLinki maçta
@@ -248,7 +245,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:Tigres de la UANL - Pumas UNAM · Liga MX Femenil (Clausura)
+SUMMARY:Tigres de la UANL - Pumas UNAM · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Pumas UNAM:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Tigres%20de%20la%20UANL&dil=
  TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
@@ -269,8 +266,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
-SUMMARY:Rayados de Monterrey - Tigres de la UANL · Liga MX Femenil (Clausu
- ra)
+SUMMARY:Rayados de Monterrey - Tigres de la UANL · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Rayados de Monterrey:\nhttps://womenfootballscou
  ting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=Tigres
  %20de%20la%20UANL&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
@@ -292,7 +288,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:Tigres de la UANL - Atlante FC · Liga MX Femenil (Clausura)
+SUMMARY:Tigres de la UANL - Atlante FC · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlante FC:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Tigres%20de%20la%20UANL&dil=
  TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M

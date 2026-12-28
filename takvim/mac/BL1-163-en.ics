@@ -48,24 +48,23 @@ DESCRIPTION:Hamburger SV - VfB Stuttgart 1893
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-bl1-163-rasenballsport-leipzig-hamburger-sv@womenfootballscouti
- ng.com
+UID:wfs-mac-bl1-163-rb-leipzig-hamburger-sv@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:Rasenballsport Leipzig - Hamburger SV · Frauen-Bundesliga
-DESCRIPTION:Opponent report\, Rasenballsport Leipzig:\nhttps://womenfootbal
- lscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=Ha
- mburger%20SV&dil=EN&ref=takvim\n\nOpen the link before the match and you g
- et the latest data. The match day may change.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
- port%20Leipzig&karsi=Hamburger%20SV&dil=EN&ref=takvim
+SUMMARY:RB Leipzig - Hamburger SV · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, RB Leipzig:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=RB%20Leipzig&karsi=Hamburger%20SV&dil=EN&ref=
+ takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=RB%20Leipz
+ ig&karsi=Hamburger%20SV&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Rasenballsport Leipzig - Hamburger SV
+DESCRIPTION:RB Leipzig - Hamburger SV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -89,23 +88,23 @@ DESCRIPTION:Hamburger SV - Werder Bremen
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-bl1-163-1-fc-nuremberg-hamburger-sv@womenfootballscouting.com
+UID:wfs-mac-bl1-163-1-fc-nurnberg-hamburger-sv@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:1. FC Nuremberg - Hamburger SV · Frauen-Bundesliga
-DESCRIPTION:Opponent report\, 1. FC Nuremberg:\nhttps://womenfootballscouti
- ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=Hamburger%20SV
- &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
- t data. The match day may change.\nWomen's Football Scouting
+SUMMARY:1. FC Nürnberg - Hamburger SV · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Nürnberg:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20N%C3%BCrnberg&karsi=Hamburger%
+ 20SV&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
- Nuremberg&karsi=Hamburger%20SV&dil=EN&ref=takvim
+ N%C3%BCrnberg&karsi=Hamburger%20SV&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:1. FC Nuremberg - Hamburger SV
+DESCRIPTION:1. FC Nürnberg - Hamburger SV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

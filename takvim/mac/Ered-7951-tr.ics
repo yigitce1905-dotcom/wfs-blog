@@ -112,24 +112,24 @@ DESCRIPTION:Feyenoord Rotterdam - ADO Den Haag
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ered-7951-fc-zwolle-feyenoord-rotterdam@womenfootballscouting.c
- om
+UID:wfs-mac-ered-7951-pec-zwolle-feyenoord-rotterdam@womenfootballscouting.
+ com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:FC Zwolle - Feyenoord Rotterdam · Vrouwen Eredivisie
-DESCRIPTION:Rakip raporu\, FC Zwolle:\nhttps://womenfootballscouting.com/?l
- ig=Ered&bolum=rakip&takim=FC%20Zwolle&karsi=Feyenoord%20Rotterdam&dil=TR&r
- ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+SUMMARY:PEC Zwolle - Feyenoord Rotterdam · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, PEC Zwolle:\nhttps://womenfootballscouting.com/?
+ lig=Ered&bolum=rakip&takim=PEC%20Zwolle&karsi=Feyenoord%20Rotterdam&dil=TR
+ &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
  ç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=FC%20Zwol
- le&karsi=Feyenoord%20Rotterdam&dil=TR&ref=takvim
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=PEC%20Zwo
+ lle&karsi=Feyenoord%20Rotterdam&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Zwolle - Feyenoord Rotterdam
+DESCRIPTION:PEC Zwolle - Feyenoord Rotterdam
 END:VALARM
 END:VEVENT
 END:VCALENDAR

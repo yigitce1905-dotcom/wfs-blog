@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CP Cacereño matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-alhama-cf-cp-cacereno@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Alhama CF - CP Cacereño · Primera Federación
+DESCRIPTION:Opponent report\, Alhama CF:\nhttps://womenfootballscouting.com
+ /?lig=ESPR&bolum=rakip&takim=Alhama%20CF&karsi=CP%20Cacere%C3%B1o&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Alhama%20
+ CF&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Alhama CF - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-cp-cacereno-cd-tenerife-femenino-b@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:CP Cacereño - CD Tenerife Femenino B · Primera Federación
+DESCRIPTION:Opponent report\, CD Tenerife Femenino B:\nhttps://womenfootbal
+ lscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tenerife%20Femenino%20B&kar
+ si=CP%20Cacere%C3%B1o&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino%20B&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CP Cacereño - CD Tenerife Femenino B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-real-union-de-tenerife-cp-cacereno@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Real Unión de Tenerife - CP Cacereño · Primera Federación
+DESCRIPTION:Opponent report\, Real Unión de Tenerife:\nhttps://womenfootba
+ llscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Uni%C3%B3n%20de%20Teneri
+ fe&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Un
+ i%C3%B3n%20de%20Tenerife&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-cp-cacereno-villarreal-cf@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:CP Cacereño - Villarreal CF · Primera Federación
+DESCRIPTION:Opponent report\, Villarreal CF:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Villarreal%20CF&karsi=CP%20Cacere%C3%B1o&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Villarrea
+ l%20CF&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CP Cacereño - Villarreal CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-sport-extremadura-cp-cacereno@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Sport Extremadura - CP Cacereño · Primera Federación
+DESCRIPTION:Opponent report\, Sport Extremadura:\nhttps://womenfootballscou
+ ting.com/?lig=ESPR&bolum=rakip&takim=Sport%20Extremadura&karsi=CP%20Cacere
+ %C3%B1o&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Sport%20E
+ xtremadura&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sport Extremadura - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-cp-cacereno-fc-barcelona-ii@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:CP Cacereño - FC Barcelona II · Primera Federación
+DESCRIPTION:Opponent report\, FC Barcelona II:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=FC%20Barcelona%20II&karsi=CP%20Cacere%C
+ 3%B1o&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=FC%20Barc
+ elona%20II&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CP Cacereño - FC Barcelona II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-cd-alba-femenino-cp-cacereno@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:CD Alba Femenino - CP Cacereño · Primera Federación
+DESCRIPTION:Opponent report\, CD Alba Femenino:\nhttps://womenfootballscout
+ ing.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba%20Femenino&karsi=CP%20Cacere
+ %C3%B1o&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba
+ %20Femenino&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Alba Femenino - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-cp-cacereno-alhama-cf@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:CP Cacereño - Alhama CF · Primera Federación
+DESCRIPTION:Opponent report\, Alhama CF:\nhttps://womenfootballscouting.com
+ /?lig=ESPR&bolum=rakip&takim=Alhama%20CF&karsi=CP%20Cacere%C3%B1o&dil=EN&r
+ ef=takvim\n\nOpen the link before the match and you get the latest data. T
+ he match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Alhama%20
+ CF&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CP Cacereño - Alhama CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-ca-osasuna-cp-cacereno@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:CA Osasuna - CP Cacereño · Primera Federación
+DESCRIPTION:Opponent report\, CA Osasuna:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=CA%20Osasuna&karsi=CP%20Cacere%C3%B1o&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CA%20Osas
+ una&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-cp-cacereno-real-sociedad-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:CP Cacereño - Real Sociedad B · Primera Federación
+DESCRIPTION:Opponent report\, Real Sociedad B:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=Real%20Sociedad%20B&karsi=CP%20Cacere%C
+ 3%B1o&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20So
+ ciedad%20B&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CP Cacereño - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-cp-cacereno-levante-ud@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:CP Cacereño - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, Levante UD:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=Levante%20UD&karsi=CP%20Cacere%C3%B1o&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Levante%2
+ 0UD&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CP Cacereño - Levante UD
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-cd-tenerife-femenino-b-cp-cacereno@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:CD Tenerife Femenino B - CP Cacereño · Primera Federación
+DESCRIPTION:Opponent report\, CD Tenerife Femenino B:\nhttps://womenfootbal
+ lscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tenerife%20Femenino%20B&kar
+ si=CP%20Cacere%C3%B1o&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino%20B&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Tenerife Femenino B - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-cp-cacereno-athletic-bilbao-ii@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:CP Cacereño - Athletic Bilbao II · Primera Federación
+DESCRIPTION:Opponent report\, Athletic Bilbao II:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Athletic%20Bilbao%20II&karsi=CP%20Ca
+ cere%C3%B1o&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Athletic%
+ 20Bilbao%20II&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CP Cacereño - Athletic Bilbao II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-atletico-madrid-b-cp-cacereno@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Atlético Madrid B - CP Cacereño · Primera Federación
+DESCRIPTION:Opponent report\, Atlético Madrid B:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9tico%20Madrid%20B&karsi=CP%
+ 20Cacere%C3%B1o&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9
+ tico%20Madrid%20B&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-9384-cp-cacereno-real-madrid-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:CP Cacereño - Real Madrid B · Primera Federación
+DESCRIPTION:Opponent report\, Real Madrid B:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Real%20Madrid%20B&karsi=CP%20Cacere%C3%B1
+ o&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Ma
+ drid%20B&karsi=CP%20Cacere%C3%B1o&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CP Cacereño - Real Madrid B
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -13,7 +13,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Rayados de Monterrey - Xolos Tijuana · Liga MX Femenil (Clausura)
+SUMMARY:Rayados de Monterrey - Xolos Tijuana · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Xolos Tijuana:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Rayados%20de%20Monterr
  ey&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
@@ -34,7 +34,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Rayados de Monterrey - Club Puebla · Liga MX Femenil (Clausura)
+SUMMARY:Rayados de Monterrey - Club Puebla · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Puebla:\nhttps://womenfootballscouting.com/
  ?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Rayados%20de%20Monterrey&d
  il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
@@ -55,18 +55,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:Club Leon - Rayados de Monterrey · Liga MX Femenil (Clausura)
-DESCRIPTION:Rakip raporu\, Club Leon:\nhttps://womenfootballscouting.com/?l
- ig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Rayados%20de%20Monterrey&dil=T
- R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
- ç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Club León - Rayados de Monterrey · Liga MX Femenil
+DESCRIPTION:Rakip raporu\, Club León:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Club%20Le%C3%B3n&karsi=Rayados%20de%20Monterrey
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
- on&karsi=Rayados%20de%20Monterrey&dil=TR&ref=takvim
+ %C3%B3n&karsi=Rayados%20de%20Monterrey&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Rayados de Monterrey
+DESCRIPTION:Club León - Rayados de Monterrey
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -77,7 +77,7 @@ SEQUENCE:25
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Rayados de Monterrey - Gallos Blancos de Querétaro · Liga MX Feme
- nil (Clausura)
+ nil
 DESCRIPTION:Rakip raporu\, Gallos Blancos de Querétaro:\nhttps://womenfoot
  ballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Quer%
  C3%A9taro&karsi=Rayados%20de%20Monterrey&dil=TR&ref=takvim\n\nLinki maçta
@@ -100,7 +100,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:Atlante FC - Rayados de Monterrey · Liga MX Femenil (Clausura)
+SUMMARY:Atlante FC - Rayados de Monterrey · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlante FC:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Rayados%20de%20Monterrey&dil
  =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
@@ -121,7 +121,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:Rayados de Monterrey - Santos Laguna · Liga MX Femenil (Clausura)
+SUMMARY:Rayados de Monterrey - Santos Laguna · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Santos Laguna:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Rayados%20de%20Monterr
  ey&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
@@ -142,7 +142,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:Cruz Azul - Rayados de Monterrey · Liga MX Femenil (Clausura)
+SUMMARY:Cruz Azul - Rayados de Monterrey · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Cruz Azul:\nhttps://womenfootballscouting.com/?l
  ig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Rayados%20de%20Monterrey&dil=T
  R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
@@ -163,7 +163,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Club América - Rayados de Monterrey · Liga MX Femenil (Clausura)
+SUMMARY:Club América - Rayados de Monterrey · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club América:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Rayados%20de%20Mon
  terrey&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
@@ -184,7 +184,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-SUMMARY:Rayados de Monterrey - CF Pachuca · Liga MX Femenil (Clausura)
+SUMMARY:Rayados de Monterrey - CF Pachuca · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, CF Pachuca:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=Rayados%20de%20Monterrey&dil
  =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
@@ -206,7 +206,7 @@ SEQUENCE:25
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Club Atlético de San Luis - Rayados de Monterrey · Liga MX Femeni
- l (Clausura)
+ l
 DESCRIPTION:Rakip raporu\, Club Atlético de San Luis:\nhttps://womenfootba
  llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20San
  %20Luis&karsi=Rayados%20de%20Monterrey&dil=TR&ref=takvim\n\nLinki maçta
@@ -229,7 +229,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Rayados de Monterrey - FC Juárez · Liga MX Femenil (Clausura)
+SUMMARY:Rayados de Monterrey - FC Juárez · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, FC Juárez:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Rayados%20de%20Monterrey
  &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
@@ -250,8 +250,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
-SUMMARY:Atlas Guadalajara - Rayados de Monterrey · Liga MX Femenil (Clausu
- ra)
+SUMMARY:Atlas Guadalajara - Rayados de Monterrey · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlas Guadalajara:\nhttps://womenfootballscoutin
  g.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Rayados%20de%2
  0Monterrey&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
@@ -272,8 +271,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
-SUMMARY:Rayados de Monterrey - Tigres de la UANL · Liga MX Femenil (Clausu
- ra)
+SUMMARY:Rayados de Monterrey - Tigres de la UANL · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Tigres de la UANL:\nhttps://womenfootballscoutin
  g.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Rayados%20
  de%20Monterrey&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
@@ -294,8 +292,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:Club Deportivo Toluca - Rayados de Monterrey · Liga MX Femenil (Cl
- ausura)
+SUMMARY:Club Deportivo Toluca - Rayados de Monterrey · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Deportivo Toluca:\nhttps://womenfootballsco
  uting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=Raya
  dos%20de%20Monterrey&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rap

@@ -137,27 +137,24 @@ DESCRIPTION:Deportivo Alavés Gloriosas - RCD Espanyol Barcelona
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-552-valencia-feminas-club-de-futbol-rcd-espanyol-barcelona
- @womenfootballscouting.com
+UID:wfs-mac-esp1-552-valencia-cf-rcd-espanyol-barcelona@womenfootballscouti
+ ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Valencia Féminas Club de Fútbol - RCD Espanyol Barcelona · Lig
- a F
-DESCRIPTION:Opponent report\, Valencia Féminas Club de Fútbol:\nhttps://w
- omenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9min
- as%20Club%20de%20F%C3%BAtbol&karsi=RCD%20Espanyol%20Barcelona&dil=EN&ref=t
- akvim\n\nOpen the link before the match and you get the latest data. The m
- atch day may change.\nWomen's Football Scouting
+SUMMARY:Valencia CF - RCD Espanyol Barcelona · Liga F
+DESCRIPTION:Opponent report\, Valencia CF:\nhttps://womenfootballscouting.c
+ om/?lig=ESP1&bolum=rakip&takim=Valencia%20CF&karsi=RCD%20Espanyol%20Barcel
+ ona&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
- 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=RCD%20Espanyol%20Barcelona&
- dil=EN&ref=takvim
+ 20CF&karsi=RCD%20Espanyol%20Barcelona&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - RCD Espanyol Barcelona
+DESCRIPTION:Valencia CF - RCD Espanyol Barcelona
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -189,18 +186,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:RCD Espanyol Barcelona - SD Éibar · Liga F
-DESCRIPTION:Opponent report\, SD Éibar:\nhttps://womenfootballscouting.com
- /?lig=ESP1&bolum=rakip&takim=SD%20%C3%89ibar&karsi=RCD%20Espanyol%20Barcel
- ona&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
- test data. The match day may change.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20%C3%
- 89ibar&karsi=RCD%20Espanyol%20Barcelona&dil=EN&ref=takvim
+SUMMARY:RCD Espanyol Barcelona - SD Eibar · Liga F
+DESCRIPTION:Opponent report\, SD Eibar:\nhttps://womenfootballscouting.com/
+ ?lig=ESP1&bolum=rakip&takim=SD%20Eibar&karsi=RCD%20Espanyol%20Barcelona&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20Eiba
+ r&karsi=RCD%20Espanyol%20Barcelona&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:RCD Espanyol Barcelona - SD Éibar
+DESCRIPTION:RCD Espanyol Barcelona - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -249,24 +246,24 @@ DESCRIPTION:RCD Espanyol Barcelona - Club Atlético de Madrid
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-552-f-c-sevilla-rcd-espanyol-barcelona@womenfootballscouti
- ng.com
+UID:wfs-mac-esp1-552-sevilla-fc-rcd-espanyol-barcelona@womenfootballscoutin
+ g.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:F.C. Sevilla - RCD Espanyol Barcelona · Liga F
-DESCRIPTION:Opponent report\, F.C. Sevilla:\nhttps://womenfootballscouting.
- com/?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=RCD%20Espanyol%20Barc
- elona&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
- e latest data. The match day may change.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
- villa&karsi=RCD%20Espanyol%20Barcelona&dil=EN&ref=takvim
+SUMMARY:Sevilla FC - RCD Espanyol Barcelona · Liga F
+DESCRIPTION:Opponent report\, Sevilla FC:\nhttps://womenfootballscouting.co
+ m/?lig=ESP1&bolum=rakip&takim=Sevilla%20FC&karsi=RCD%20Espanyol%20Barcelon
+ a&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Sevilla%2
+ 0FC&karsi=RCD%20Espanyol%20Barcelona&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:F.C. Sevilla - RCD Espanyol Barcelona
+DESCRIPTION:Sevilla FC - RCD Espanyol Barcelona
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

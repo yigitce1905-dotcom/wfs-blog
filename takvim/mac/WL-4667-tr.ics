@@ -7,31 +7,10 @@ X-WR-CALNAME:Western Sydney Wanderers maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-wl-4667-western-sydney-wanderers-canberra-united@womenfootballs
- couting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Western Sydney Wanderers - Canberra United · A-League Women
-DESCRIPTION:Rakip raporu\, Canberra United:\nhttps://womenfootballscouting.
- com/?lig=WL&bolum=rakip&takim=Canberra%20United&karsi=Western%20Sydney%20W
- anderers&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
- erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Canberra%20
- United&karsi=Western%20Sydney%20Wanderers&dil=TR&ref=takvim
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2DT14H
-DESCRIPTION:Western Sydney Wanderers - Canberra United
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:wfs-mac-wl-4667-western-sydney-wanderers-adelaide-united@womenfootballs
  couting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Western Sydney Wanderers - Adelaide United · A-League Women
@@ -51,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-4667-melbourne-city-western-sydney-wanderers@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Melbourne City - Western Sydney Wanderers · A-League Women
@@ -72,8 +51,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-4667-melbourne-victory-western-sydney-wanderers@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Melbourne Victory - Western Sydney Wanderers · A-League Women
@@ -93,8 +72,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-4667-central-coast-mariners-western-sydney-wanderers@womenfo
  otballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Central Coast Mariners - Western Sydney Wanderers · A-League Women
@@ -115,8 +94,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-4667-western-sydney-wanderers-sydney-fc@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Western Sydney Wanderers - Sydney FC · A-League Women
@@ -136,8 +115,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-4667-wellington-phoenix-fc-western-sydney-wanderers@womenfoo
  tballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Wellington Phoenix FC - Western Sydney Wanderers · A-League Women
@@ -158,8 +137,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-4667-western-sydney-wanderers-melbourne-city@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Western Sydney Wanderers - Melbourne City · A-League Women

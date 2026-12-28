@@ -70,23 +70,23 @@ DESCRIPTION:FC Badalona Women - Logroño United
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-18067-f-c-sevilla-logrono-united@womenfootballscouting.com
+UID:wfs-mac-esp1-18067-sevilla-fc-logrono-united@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:F.C. Sevilla - Logroño United · Liga F
-DESCRIPTION:Opponent report\, F.C. Sevilla:\nhttps://womenfootballscouting.
- com/?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=Logro%C3%B1o%20United
- &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
- t data. The match day may change.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
- villa&karsi=Logro%C3%B1o%20United&dil=EN&ref=takvim
+SUMMARY:Sevilla FC - Logroño United · Liga F
+DESCRIPTION:Opponent report\, Sevilla FC:\nhttps://womenfootballscouting.co
+ m/?lig=ESP1&bolum=rakip&takim=Sevilla%20FC&karsi=Logro%C3%B1o%20United&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Sevilla%2
+ 0FC&karsi=Logro%C3%B1o%20United&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:F.C. Sevilla - Logroño United
+DESCRIPTION:Sevilla FC - Logroño United
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -138,18 +138,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Logroño United - SD Éibar · Liga F
-DESCRIPTION:Opponent report\, SD Éibar:\nhttps://womenfootballscouting.com
- /?lig=ESP1&bolum=rakip&takim=SD%20%C3%89ibar&karsi=Logro%C3%B1o%20United&d
- il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
- t data. The match day may change.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20%C3%
- 89ibar&karsi=Logro%C3%B1o%20United&dil=EN&ref=takvim
+SUMMARY:Logroño United - SD Eibar · Liga F
+DESCRIPTION:Opponent report\, SD Eibar:\nhttps://womenfootballscouting.com/
+ ?lig=ESP1&bolum=rakip&takim=SD%20Eibar&karsi=Logro%C3%B1o%20United&dil=EN&
+ ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20Eiba
+ r&karsi=Logro%C3%B1o%20United&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Logroño United - SD Éibar
+DESCRIPTION:Logroño United - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -237,26 +237,23 @@ DESCRIPTION:Logroño United - Real Madrid
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-18067-valencia-feminas-club-de-futbol-logrono-united@women
- footballscouting.com
+UID:wfs-mac-esp1-18067-valencia-cf-logrono-united@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:Valencia Féminas Club de Fútbol - Logroño United · Liga F
-DESCRIPTION:Opponent report\, Valencia Féminas Club de Fútbol:\nhttps://w
- omenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9min
- as%20Club%20de%20F%C3%BAtbol&karsi=Logro%C3%B1o%20United&dil=EN&ref=takvim
- \n\nOpen the link before the match and you get the latest data. The matc
- h day may change.\nWomen's Football Scouting
+SUMMARY:Valencia CF - Logroño United · Liga F
+DESCRIPTION:Opponent report\, Valencia CF:\nhttps://womenfootballscouting.c
+ om/?lig=ESP1&bolum=rakip&takim=Valencia%20CF&karsi=Logro%C3%B1o%20United&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
- 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=Logro%C3%B1o%20United&dil=E
- N&ref=takvim
+ 20CF&karsi=Logro%C3%B1o%20United&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - Logroño United
+DESCRIPTION:Valencia CF - Logroño United
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

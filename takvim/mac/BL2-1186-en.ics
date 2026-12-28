@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1. FC Köln II matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl2-1186-sv-meppen-1-fc-koln-ii@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:SV Meppen - 1. FC Köln II · 2. Frauen-Bundesliga
+DESCRIPTION:Opponent report\, SV Meppen:\nhttps://womenfootballscouting.com
+ /?lig=BL2&bolum=rakip&takim=SV%20Meppen&karsi=1.%20FC%20K%C3%B6ln%20II&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=SV%20Meppe
+ n&karsi=1.%20FC%20K%C3%B6ln%20II&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SV Meppen - 1. FC Köln II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl2-1186-fc-viktoria-1889-berlin-1-fc-koln-ii@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:FC Viktoria 1889 Berlin - 1. FC Köln II · 2. Frauen-Bundesliga
+DESCRIPTION:Opponent report\, FC Viktoria 1889 Berlin:\nhttps://womenfootba
+ llscouting.com/?lig=BL2&bolum=rakip&takim=FC%20Viktoria%201889%20Berlin&ka
+ rsi=1.%20FC%20K%C3%B6ln%20II&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=FC%20Vikto
+ ria%201889%20Berlin&karsi=1.%20FC%20K%C3%B6ln%20II&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Viktoria 1889 Berlin - 1. FC Köln II
+END:VALARM
+END:VEVENT
+END:VCALENDAR

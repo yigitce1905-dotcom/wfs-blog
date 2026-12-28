@@ -13,8 +13,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:Club Atlético de San Luis - Atlante FC · Liga MX Femenil (Clausur
- a)
+SUMMARY:Club Atlético de San Luis - Atlante FC · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlante FC:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Club%20Atl%C3%A9tico%20de%20
  San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
@@ -35,19 +34,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Club Atlético de San Luis - Club Leon · Liga MX Femenil (Clausura
- )
-DESCRIPTION:Rakip raporu\, Club Leon:\nhttps://womenfootballscouting.com/?l
- ig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Club%20Atl%C3%A9tico%20de%20Sa
- n%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
- erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Club Atlético de San Luis - Club León · Liga MX Femenil
+DESCRIPTION:Rakip raporu\, Club León:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Club%20Le%C3%B3n&karsi=Club%20Atl%C3%A9tico%20d
+ e%20San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
- on&karsi=Club%20Atl%C3%A9tico%20de%20San%20Luis&dil=TR&ref=takvim
+ %C3%B3n&karsi=Club%20Atl%C3%A9tico%20de%20San%20Luis&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Atlético de San Luis - Club Leon
+DESCRIPTION:Club Atlético de San Luis - Club León
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -57,8 +55,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:Atlas Guadalajara - Club Atlético de San Luis · Liga MX Femenil (
- Clausura)
+SUMMARY:Atlas Guadalajara - Club Atlético de San Luis · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlas Guadalajara:\nhttps://womenfootballscoutin
  g.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Club%20Atl%C3%
  A9tico%20de%20San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın
@@ -80,8 +77,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:Club Atlético de San Luis - Club Necaxa · Liga MX Femenil (Clausu
- ra)
+SUMMARY:Club Atlético de San Luis - Club Necaxa · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Necaxa:\nhttps://womenfootballscouting.com/
  ?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Club%20Atl%C3%A9tico%20de%
  20San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
@@ -102,8 +98,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Club Atlético de San Luis - Pumas UNAM · Liga MX Femenil (Clausur
- a)
+SUMMARY:Club Atlético de San Luis - Pumas UNAM · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Pumas UNAM:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Club%20Atl%C3%A9tico%20de%20
  San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
@@ -124,8 +119,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:Xolos Tijuana - Club Atlético de San Luis · Liga MX Femenil (Clau
- sura)
+SUMMARY:Xolos Tijuana - Club Atlético de San Luis · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Xolos Tijuana:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Club%20Atl%C3%A9tico%2
  0de%20San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
@@ -147,7 +141,7 @@ SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Club Atlético de San Luis - Club Deportivo Guadalajara · Liga M
- X Femenil (Clausura)
+ X Femenil
 DESCRIPTION:Rakip raporu\, Club Deportivo Guadalajara:\nhttps://womenfootba
  llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalajara&
  karsi=Club%20Atl%C3%A9tico%20de%20San%20Luis&dil=TR&ref=takvim\n\nLinki ma
@@ -170,8 +164,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-SUMMARY:Santos Laguna - Club Atlético de San Luis · Liga MX Femenil (Clau
- sura)
+SUMMARY:Santos Laguna - Club Atlético de San Luis · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Santos Laguna:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Club%20Atl%C3%A9tico%2
  0de%20San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
@@ -193,7 +186,7 @@ SEQUENCE:25
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Club Atlético de San Luis - Rayados de Monterrey · Liga MX Femeni
- l (Clausura)
+ l
 DESCRIPTION:Rakip raporu\, Rayados de Monterrey:\nhttps://womenfootballscou
  ting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=Club%2
  0Atl%C3%A9tico%20de%20San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önc
@@ -216,8 +209,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:Club América - Club Atlético de San Luis · Liga MX Femenil (Clau
- sura)
+SUMMARY:Club América - Club Atlético de San Luis · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club América:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Club%20Atl%C3%A9ti
  co%20de%20San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rap
@@ -239,8 +231,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Cruz Azul - Club Atlético de San Luis · Liga MX Femenil (Clausura
- )
+SUMMARY:Cruz Azul - Club Atlético de San Luis · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Cruz Azul:\nhttps://womenfootballscouting.com/?l
  ig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Club%20Atl%C3%A9tico%20de%20Sa
  n%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
@@ -262,7 +253,7 @@ SEQUENCE:25
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Club Deportivo Toluca - Club Atlético de San Luis · Liga MX Femen
- il (Clausura)
+ il
 DESCRIPTION:Rakip raporu\, Club Deportivo Toluca:\nhttps://womenfootballsco
  uting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=Club
  %20Atl%C3%A9tico%20de%20San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önc
@@ -285,8 +276,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:Club Atlético de San Luis - Club Puebla · Liga MX Femenil (Clausu
- ra)
+SUMMARY:Club Atlético de San Luis - Club Puebla · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Puebla:\nhttps://womenfootballscouting.com/
  ?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Club%20Atl%C3%A9tico%20de%
  20San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
@@ -307,8 +297,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:CF Pachuca - Club Atlético de San Luis · Liga MX Femenil (Clausur
- a)
+SUMMARY:CF Pachuca - Club Atlético de San Luis · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, CF Pachuca:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=Club%20Atl%C3%A9tico%20de%20
  San%20Luis&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver

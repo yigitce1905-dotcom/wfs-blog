@@ -1,0 +1,328 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlético Madrid B maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-atletico-madrid-b-real-union-de-tenerife@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Atlético Madrid B - Real Unión de Tenerife · Primera Federación
+DESCRIPTION:Rakip raporu\, Real Unión de Tenerife:\nhttps://womenfootballs
+ couting.com/?lig=ESPR&bolum=rakip&takim=Real%20Uni%C3%B3n%20de%20Tenerife&
+ karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim\n\nLinki maçtan önc
+ e açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Un
+ i%C3%B3n%20de%20Tenerife&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvi
+ m
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-athletic-bilbao-ii-atletico-madrid-b@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Athletic Bilbao II - Atlético Madrid B · Primera Federación
+DESCRIPTION:Rakip raporu\, Athletic Bilbao II:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=Athletic%20Bilbao%20II&karsi=Atl%C3%A9t
+ ico%20Madrid%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
+ on verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Athletic%
+ 20Bilbao%20II&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Athletic Bilbao II - Atlético Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-atletico-madrid-b-real-sociedad-b@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Atlético Madrid B - Real Sociedad B · Primera Federación
+DESCRIPTION:Rakip raporu\, Real Sociedad B:\nhttps://womenfootballscouting.
+ com/?lig=ESPR&bolum=rakip&takim=Real%20Sociedad%20B&karsi=Atl%C3%A9tico%20
+ Madrid%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20So
+ ciedad%20B&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-levante-ud-atletico-madrid-b@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Levante UD - Atlético Madrid B · Primera Federación
+DESCRIPTION:Rakip raporu\, Levante UD:\nhttps://womenfootballscouting.com/?
+ lig=ESPR&bolum=rakip&takim=Levante%20UD&karsi=Atl%C3%A9tico%20Madrid%20B&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Levante%2
+ 0UD&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - Atlético Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-atletico-madrid-b-real-madrid-b@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Atlético Madrid B - Real Madrid B · Primera Federación
+DESCRIPTION:Rakip raporu\, Real Madrid B:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=Real%20Madrid%20B&karsi=Atl%C3%A9tico%20Madr
+ id%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Ma
+ drid%20B&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - Real Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-villarreal-cf-atletico-madrid-b@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Villarreal CF - Atlético Madrid B · Primera Federación
+DESCRIPTION:Rakip raporu\, Villarreal CF:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=Villarreal%20CF&karsi=Atl%C3%A9tico%20Madrid
+ %20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Villarrea
+ l%20CF&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Villarreal CF - Atlético Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-atletico-madrid-b-sport-extremadura@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Atlético Madrid B - Sport Extremadura · Primera Federación
+DESCRIPTION:Rakip raporu\, Sport Extremadura:\nhttps://womenfootballscoutin
+ g.com/?lig=ESPR&bolum=rakip&takim=Sport%20Extremadura&karsi=Atl%C3%A9tico%
+ 20Madrid%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Sport%20E
+ xtremadura&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - Sport Extremadura
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-real-union-de-tenerife-atletico-madrid-b@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Real Unión de Tenerife - Atlético Madrid B · Primera Federación
+DESCRIPTION:Rakip raporu\, Real Unión de Tenerife:\nhttps://womenfootballs
+ couting.com/?lig=ESPR&bolum=rakip&takim=Real%20Uni%C3%B3n%20de%20Tenerife&
+ karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim\n\nLinki maçtan önc
+ e açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
+ s Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Un
+ i%C3%B3n%20de%20Tenerife&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvi
+ m
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - Atlético Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-atletico-madrid-b-athletic-bilbao-ii@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Atlético Madrid B - Athletic Bilbao II · Primera Federación
+DESCRIPTION:Rakip raporu\, Athletic Bilbao II:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=Athletic%20Bilbao%20II&karsi=Atl%C3%A9t
+ ico%20Madrid%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s
+ on verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Athletic%
+ 20Bilbao%20II&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - Athletic Bilbao II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-cd-tenerife-femenino-b-atletico-madrid-b@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:CD Tenerife Femenino B - Atlético Madrid B · Primera Federación
+DESCRIPTION:Rakip raporu\, CD Tenerife Femenino B:\nhttps://womenfootballsc
+ outing.com/?lig=ESPR&bolum=rakip&takim=CD%20Tenerife%20Femenino%20B&karsi=
+ Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino%20B&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Tenerife Femenino B - Atlético Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-fc-barcelona-ii-atletico-madrid-b@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:FC Barcelona II - Atlético Madrid B · Primera Federación
+DESCRIPTION:Rakip raporu\, FC Barcelona II:\nhttps://womenfootballscouting.
+ com/?lig=ESPR&bolum=rakip&takim=FC%20Barcelona%20II&karsi=Atl%C3%A9tico%20
+ Madrid%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=FC%20Barc
+ elona%20II&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Barcelona II - Atlético Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-atletico-madrid-b-ca-osasuna@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Atlético Madrid B - CA Osasuna · Primera Federación
+DESCRIPTION:Rakip raporu\, CA Osasuna:\nhttps://womenfootballscouting.com/?
+ lig=ESPR&bolum=rakip&takim=CA%20Osasuna&karsi=Atl%C3%A9tico%20Madrid%20B&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CA%20Osas
+ una&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - CA Osasuna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-cd-alba-femenino-atletico-madrid-b@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:CD Alba Femenino - Atlético Madrid B · Primera Federación
+DESCRIPTION:Rakip raporu\, CD Alba Femenino:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=CD%20Alba%20Femenino&karsi=Atl%C3%A9tico%
+ 20Madrid%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba
+ %20Femenino&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Alba Femenino - Atlético Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-atletico-madrid-b-cp-cacereno@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Atlético Madrid B - CP Cacereño · Primera Federación
+DESCRIPTION:Rakip raporu\, CP Cacereño:\nhttps://womenfootballscouting.com
+ /?lig=ESPR&bolum=rakip&takim=CP%20Cacere%C3%B1o&karsi=Atl%C3%A9tico%20Madr
+ id%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CP%20Cace
+ re%C3%B1o&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7440-alhama-cf-atletico-madrid-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Alhama CF - Atlético Madrid B · Primera Federación
+DESCRIPTION:Rakip raporu\, Alhama CF:\nhttps://womenfootballscouting.com/?l
+ ig=ESPR&bolum=rakip&takim=Alhama%20CF&karsi=Atl%C3%A9tico%20Madrid%20B&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Alhama%20
+ CF&karsi=Atl%C3%A9tico%20Madrid%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Alhama CF - Atlético Madrid B
+END:VALARM
+END:VEVENT
+END:VCALENDAR

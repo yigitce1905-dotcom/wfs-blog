@@ -90,25 +90,23 @@ DESCRIPTION:1. FC Union Berlin - 1. FC Köln
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-bl1-11-rasenballsport-leipzig-1-fc-union-berlin@womenfootballsc
- outing.com
+UID:wfs-mac-bl1-11-rb-leipzig-1-fc-union-berlin@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:Rasenballsport Leipzig - 1. FC Union Berlin · Frauen-Bundesliga
-DESCRIPTION:Opponent report\, Rasenballsport Leipzig:\nhttps://womenfootbal
- lscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=1.
- %20FC%20Union%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the matc
- h and you get the latest data. The match day may change.\nWomen's Footbal
- l Scouting
-URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
- port%20Leipzig&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+SUMMARY:RB Leipzig - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, RB Leipzig:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=RB%20Leipzig&karsi=1.%20FC%20Union%20Berlin&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=RB%20Leipz
+ ig&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Rasenballsport Leipzig - 1. FC Union Berlin
+DESCRIPTION:RB Leipzig - 1. FC Union Berlin
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -134,24 +132,25 @@ DESCRIPTION:1. FC Union Berlin - VfB Stuttgart 1893
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-bl1-11-1-fc-nuremberg-1-fc-union-berlin@womenfootballscouting.c
- om
+UID:wfs-mac-bl1-11-1-fc-nurnberg-1-fc-union-berlin@womenfootballscouting.co
+ m
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:1. FC Nuremberg - 1. FC Union Berlin · Frauen-Bundesliga
-DESCRIPTION:Opponent report\, 1. FC Nuremberg:\nhttps://womenfootballscouti
- ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=1.%20FC%20Unio
- n%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
- t the latest data. The match day may change.\nWomen's Football Scouting
+SUMMARY:1. FC Nürnberg - 1. FC Union Berlin · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Nürnberg:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20N%C3%BCrnberg&karsi=1.%20FC%20
+ Union%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
 URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
- Nuremberg&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
+ N%C3%BCrnberg&karsi=1.%20FC%20Union%20Berlin&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:1. FC Nuremberg - 1. FC Union Berlin
+DESCRIPTION:1. FC Nürnberg - 1. FC Union Berlin
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

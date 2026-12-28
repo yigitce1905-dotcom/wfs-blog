@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SG 99 Andernach maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl2-5083-sg-99-andernach-fc-viktoria-1889-berlin@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:SG 99 Andernach - FC Viktoria 1889 Berlin · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, FC Viktoria 1889 Berlin:\nhttps://womenfootballs
+ couting.com/?lig=BL2&bolum=rakip&takim=FC%20Viktoria%201889%20Berlin&karsi
+ =SG%2099%20Andernach&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rap
+ or son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scout
+ ing
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=FC%20Vikto
+ ria%201889%20Berlin&karsi=SG%2099%20Andernach&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SG 99 Andernach - FC Viktoria 1889 Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl2-5083-tsg-1899-hoffenheim-ii-sg-99-andernach@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:TSG 1899 Hoffenheim II - SG 99 Andernach · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, TSG 1899 Hoffenheim II:\nhttps://womenfootballsc
+ outing.com/?lig=BL2&bolum=rakip&takim=TSG%201899%20Hoffenheim%20II&karsi=S
+ G%2099%20Andernach&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=TSG%201899
+ %20Hoffenheim%20II&karsi=SG%2099%20Andernach&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:TSG 1899 Hoffenheim II - SG 99 Andernach
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -112,26 +112,24 @@ DESCRIPTION:Logroño United - CD Tenerife Femenino
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-16818-cd-tenerife-femenino-valencia-feminas-club-de-futbol
- @womenfootballscouting.com
+UID:wfs-mac-esp1-16818-cd-tenerife-femenino-valencia-cf@womenfootballscouti
+ ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:CD Tenerife Femenino - Valencia Féminas Club de Fútbol · Liga F
-DESCRIPTION:Rakip raporu\, Valencia Féminas Club de Fútbol:\nhttps://wome
- nfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9minas%
- 20Club%20de%20F%C3%BAtbol&karsi=CD%20Tenerife%20Femenino&dil=TR&ref=takvim
- \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
- ğişebilir.\nWomen's Football Scouting
+SUMMARY:CD Tenerife Femenino - Valencia CF · Liga F
+DESCRIPTION:Rakip raporu\, Valencia CF:\nhttps://womenfootballscouting.com/
+ ?lig=ESP1&bolum=rakip&takim=Valencia%20CF&karsi=CD%20Tenerife%20Femenino&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
- 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=CD%20Tenerife%20Femenino&di
- l=TR&ref=takvim
+ 20CF&karsi=CD%20Tenerife%20Femenino&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:CD Tenerife Femenino - Valencia Féminas Club de Fútbol
+DESCRIPTION:CD Tenerife Femenino - Valencia CF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -158,24 +156,24 @@ DESCRIPTION:Deportivo Alavés Gloriosas - CD Tenerife Femenino
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-16818-f-c-sevilla-cd-tenerife-femenino@womenfootballscouti
- ng.com
+UID:wfs-mac-esp1-16818-sevilla-fc-cd-tenerife-femenino@womenfootballscoutin
+ g.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:F.C. Sevilla - CD Tenerife Femenino · Liga F
-DESCRIPTION:Rakip raporu\, F.C. Sevilla:\nhttps://womenfootballscouting.com
- /?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=CD%20Tenerife%20Femenino
- &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
- ir. Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
- villa&karsi=CD%20Tenerife%20Femenino&dil=TR&ref=takvim
+SUMMARY:Sevilla FC - CD Tenerife Femenino · Liga F
+DESCRIPTION:Rakip raporu\, Sevilla FC:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Sevilla%20FC&karsi=CD%20Tenerife%20Femenino&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Sevilla%2
+ 0FC&karsi=CD%20Tenerife%20Femenino&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:F.C. Sevilla - CD Tenerife Femenino
+DESCRIPTION:Sevilla FC - CD Tenerife Femenino
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -270,18 +268,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:SD Éibar - CD Tenerife Femenino · Liga F
-DESCRIPTION:Rakip raporu\, SD Éibar:\nhttps://womenfootballscouting.com/?l
- ig=ESP1&bolum=rakip&takim=SD%20%C3%89ibar&karsi=CD%20Tenerife%20Femenino&d
- il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
- . Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20%C3%
- 89ibar&karsi=CD%20Tenerife%20Femenino&dil=TR&ref=takvim
+SUMMARY:SD Eibar - CD Tenerife Femenino · Liga F
+DESCRIPTION:Rakip raporu\, SD Eibar:\nhttps://womenfootballscouting.com/?li
+ g=ESP1&bolum=rakip&takim=SD%20Eibar&karsi=CD%20Tenerife%20Femenino&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20Eiba
+ r&karsi=CD%20Tenerife%20Femenino&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SD Éibar - CD Tenerife Femenino
+DESCRIPTION:SD Eibar - CD Tenerife Femenino
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

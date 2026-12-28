@@ -8,8 +8,8 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-wl-75-brisbane-roar-perth-glory@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Brisbane Roar - Perth Glory · A-League Women
@@ -28,8 +28,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-75-sydney-fc-brisbane-roar@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Sydney FC - Brisbane Roar · A-League Women
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-75-brisbane-roar-adelaide-united@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Brisbane Roar - Adelaide United · A-League Women
@@ -67,30 +67,29 @@ DESCRIPTION:Brisbane Roar - Adelaide United
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-wl-75-newcastle-united-jets-brisbane-roar@womenfootballscouting
- .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+UID:wfs-mac-wl-75-newcastle-jets-brisbane-roar@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:Newcastle United Jets - Brisbane Roar · A-League Women
-DESCRIPTION:Rakip raporu\, Newcastle United Jets:\nhttps://womenfootballsco
- uting.com/?lig=WL&bolum=rakip&takim=Newcastle%20United%20Jets&karsi=Brisba
- ne%20Roar&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
- lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Newcastle Jets - Brisbane Roar · A-League Women
+DESCRIPTION:Rakip raporu\, Newcastle Jets:\nhttps://womenfootballscouting.c
+ om/?lig=WL&bolum=rakip&takim=Newcastle%20Jets&karsi=Brisbane%20Roar&dil=TR
+ &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Newcastle%2
- 0United%20Jets&karsi=Brisbane%20Roar&dil=TR&ref=takvim
+ 0Jets&karsi=Brisbane%20Roar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Newcastle United Jets - Brisbane Roar
+DESCRIPTION:Newcastle Jets - Brisbane Roar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-75-melbourne-victory-brisbane-roar@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Melbourne Victory - Brisbane Roar · A-League Women
@@ -109,8 +108,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-75-brisbane-roar-canberra-united@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Brisbane Roar - Canberra United · A-League Women
@@ -129,8 +128,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-75-perth-glory-brisbane-roar@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Perth Glory - Brisbane Roar · A-League Women

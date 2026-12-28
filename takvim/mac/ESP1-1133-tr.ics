@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SD Éibar maçları ve rakip raporları (WFS)
+X-WR-CALNAME:SD Eibar maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -12,18 +12,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:SD Éibar - FC Barcelona · Liga F
+SUMMARY:SD Eibar - FC Barcelona · Liga F
 DESCRIPTION:Rakip raporu\, FC Barcelona:\nhttps://womenfootballscouting.com
- /?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=SD%20%C3%89ibar&dil=TR&r
- ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
- ç günü değişebilir.\nWomen's Football Scouting
+ /?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=SD%20Eibar&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Barc
- elona&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ elona&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SD Éibar - FC Barcelona
+DESCRIPTION:SD Eibar - FC Barcelona
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -33,42 +33,38 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:RC Deportivo A Coruña - SD Éibar · Liga F
+SUMMARY:RC Deportivo A Coruña - SD Eibar · Liga F
 DESCRIPTION:Rakip raporu\, RC Deportivo A Coruña:\nhttps://womenfootballsc
  outing.com/?lig=ESP1&bolum=rakip&takim=RC%20Deportivo%20A%20Coru%C3%B1a&ka
- rsi=SD%20%C3%89ibar&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
- r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
- ng
+ rsi=SD%20Eibar&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RC%20Depo
- rtivo%20A%20Coru%C3%B1a&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ rtivo%20A%20Coru%C3%B1a&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:RC Deportivo A Coruña - SD Éibar
+DESCRIPTION:RC Deportivo A Coruña - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1133-sd-eibar-valencia-feminas-club-de-futbol@womenfootbal
- lscouting.com
+UID:wfs-mac-esp1-1133-sd-eibar-valencia-cf@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:SD Éibar - Valencia Féminas Club de Fútbol · Liga F
-DESCRIPTION:Rakip raporu\, Valencia Féminas Club de Fútbol:\nhttps://wome
- nfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9minas%
- 20Club%20de%20F%C3%BAtbol&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim\n\nLink
- i maçtan önce açın\, rapor son verilerle gelir. Maç günü değişebi
- lir.\nWomen's Football Scouting
+SUMMARY:SD Eibar - Valencia CF · Liga F
+DESCRIPTION:Rakip raporu\, Valencia CF:\nhttps://womenfootballscouting.com/
+ ?lig=ESP1&bolum=rakip&takim=Valencia%20CF&karsi=SD%20Eibar&dil=TR&ref=takv
+ im\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
- 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=SD%20%C3%89ibar&dil=TR&ref=
- takvim
+ 20CF&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SD Éibar - Valencia Féminas Club de Fútbol
+DESCRIPTION:SD Eibar - Valencia CF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -77,18 +73,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:Real Sociedad - SD Éibar · Liga F
+SUMMARY:Real Sociedad - SD Eibar · Liga F
 DESCRIPTION:Rakip raporu\, Real Sociedad:\nhttps://womenfootballscouting.co
- m/?lig=ESP1&bolum=rakip&takim=Real%20Sociedad&karsi=SD%20%C3%89ibar&dil=TR
- &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
- ç günü değişebilir.\nWomen's Football Scouting
+ m/?lig=ESP1&bolum=rakip&takim=Real%20Sociedad&karsi=SD%20Eibar&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20So
- ciedad&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ ciedad&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Real Sociedad - SD Éibar
+DESCRIPTION:Real Sociedad - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -97,18 +93,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:Madrid CFF - SD Éibar · Liga F
+SUMMARY:Madrid CFF - SD Eibar · Liga F
 DESCRIPTION:Rakip raporu\, Madrid CFF:\nhttps://womenfootballscouting.com/?
- lig=ESP1&bolum=rakip&takim=Madrid%20CFF&karsi=SD%20%C3%89ibar&dil=TR&ref=t
- akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
+ lig=ESP1&bolum=rakip&takim=Madrid%20CFF&karsi=SD%20Eibar&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Madrid%20
- CFF&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ CFF&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Madrid CFF - SD Éibar
+DESCRIPTION:Madrid CFF - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -117,18 +113,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:SD Éibar - Granada CF · Liga F
+SUMMARY:SD Eibar - Granada CF · Liga F
 DESCRIPTION:Rakip raporu\, Granada CF:\nhttps://womenfootballscouting.com/?
- lig=ESP1&bolum=rakip&takim=Granada%20CF&karsi=SD%20%C3%89ibar&dil=TR&ref=t
- akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
+ lig=ESP1&bolum=rakip&takim=Granada%20CF&karsi=SD%20Eibar&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Granada%2
- 0CF&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ 0CF&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SD Éibar - Granada CF
+DESCRIPTION:SD Eibar - Granada CF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -137,18 +133,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Logroño United - SD Éibar · Liga F
+SUMMARY:Logroño United - SD Eibar · Liga F
 DESCRIPTION:Rakip raporu\, Logroño United:\nhttps://womenfootballscouting.
- com/?lig=ESP1&bolum=rakip&takim=Logro%C3%B1o%20United&karsi=SD%20%C3%89iba
- r&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
- lir. Maç günü değişebilir.\nWomen's Football Scouting
+ com/?lig=ESP1&bolum=rakip&takim=Logro%C3%B1o%20United&karsi=SD%20Eibar&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Logro%C3%
- B1o%20United&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ B1o%20United&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Logroño United - SD Éibar
+DESCRIPTION:Logroño United - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -157,18 +153,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:SD Éibar - Real Madrid · Liga F
+SUMMARY:SD Eibar - Real Madrid · Liga F
 DESCRIPTION:Rakip raporu\, Real Madrid:\nhttps://womenfootballscouting.com/
- ?lig=ESP1&bolum=rakip&takim=Real%20Madrid&karsi=SD%20%C3%89ibar&dil=TR&ref
- =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
- ünü değişebilir.\nWomen's Football Scouting
+ ?lig=ESP1&bolum=rakip&takim=Real%20Madrid&karsi=SD%20Eibar&dil=TR&ref=takv
+ im\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20Ma
- drid&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ drid&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SD Éibar - Real Madrid
+DESCRIPTION:SD Eibar - Real Madrid
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -178,18 +174,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:RCD Espanyol Barcelona - SD Éibar · Liga F
+SUMMARY:RCD Espanyol Barcelona - SD Eibar · Liga F
 DESCRIPTION:Rakip raporu\, RCD Espanyol Barcelona:\nhttps://womenfootballsc
  outing.com/?lig=ESP1&bolum=rakip&takim=RCD%20Espanyol%20Barcelona&karsi=SD
- %20%C3%89ibar&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
- n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ %20Eibar&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RCD%20Esp
- anyol%20Barcelona&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ anyol%20Barcelona&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:RCD Espanyol Barcelona - SD Éibar
+DESCRIPTION:RCD Espanyol Barcelona - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -199,19 +195,19 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:SD Éibar - Deportivo Alavés Gloriosas · Liga F
+SUMMARY:SD Eibar - Deportivo Alavés Gloriosas · Liga F
 DESCRIPTION:Rakip raporu\, Deportivo Alavés Gloriosas:\nhttps://womenfootb
  allscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo%20Alav%C3%A9s%20Glor
- iosas&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim\n\nLinki maçtan önce açı
- n\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
+ iosas&karsi=SD%20Eibar&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, r
+ apor son verilerle gelir. Maç günü değişebilir.\nWomen's Football Sco
+ uting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo
- %20Alav%C3%A9s%20Gloriosas&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ %20Alav%C3%A9s%20Gloriosas&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SD Éibar - Deportivo Alavés Gloriosas
+DESCRIPTION:SD Eibar - Deportivo Alavés Gloriosas
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -220,18 +216,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:FC Barcelona - SD Éibar · Liga F
+SUMMARY:FC Barcelona - SD Eibar · Liga F
 DESCRIPTION:Rakip raporu\, FC Barcelona:\nhttps://womenfootballscouting.com
- /?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=SD%20%C3%89ibar&dil=TR&r
- ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
- ç günü değişebilir.\nWomen's Football Scouting
+ /?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=SD%20Eibar&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Barc
- elona&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ elona&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Barcelona - SD Éibar
+DESCRIPTION:FC Barcelona - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -241,19 +237,19 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:Club Atlético de Madrid - SD Éibar · Liga F
+SUMMARY:Club Atlético de Madrid - SD Eibar · Liga F
 DESCRIPTION:Rakip raporu\, Club Atlético de Madrid:\nhttps://womenfootball
  scouting.com/?lig=ESP1&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20Madri
- d&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim\n\nLinki maçtan önce açın
- \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
+ d&karsi=SD%20Eibar&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Club%20At
- l%C3%A9tico%20de%20Madrid&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ l%C3%A9tico%20de%20Madrid&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Atlético de Madrid - SD Éibar
+DESCRIPTION:Club Atlético de Madrid - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -263,18 +259,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:SD Éibar - CD Tenerife Femenino · Liga F
+SUMMARY:SD Eibar - CD Tenerife Femenino · Liga F
 DESCRIPTION:Rakip raporu\, CD Tenerife Femenino:\nhttps://womenfootballscou
- ting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tenerife%20Femenino&karsi=SD%20%
- C3%89ibar&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
- lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ ting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tenerife%20Femenino&karsi=SD%20E
+ ibar&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tene
- rife%20Femenino&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ rife%20Femenino&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SD Éibar - CD Tenerife Femenino
+DESCRIPTION:SD Eibar - CD Tenerife Femenino
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -283,38 +279,38 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:Athletic Bilbao - SD Éibar · Liga F
+SUMMARY:Athletic Bilbao - SD Eibar · Liga F
 DESCRIPTION:Rakip raporu\, Athletic Bilbao:\nhttps://womenfootballscouting.
- com/?lig=ESP1&bolum=rakip&takim=Athletic%20Bilbao&karsi=SD%20%C3%89ibar&di
- l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
- . Maç günü değişebilir.\nWomen's Football Scouting
+ com/?lig=ESP1&bolum=rakip&takim=Athletic%20Bilbao&karsi=SD%20Eibar&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Athletic%
- 20Bilbao&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ 20Bilbao&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Athletic Bilbao - SD Éibar
+DESCRIPTION:Athletic Bilbao - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1133-sd-eibar-f-c-sevilla@womenfootballscouting.com
+UID:wfs-mac-esp1-1133-sd-eibar-sevilla-fc@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
-SUMMARY:SD Éibar - F.C. Sevilla · Liga F
-DESCRIPTION:Rakip raporu\, F.C. Sevilla:\nhttps://womenfootballscouting.com
- /?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=SD%20%C3%89ibar&dil=TR&r
- ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
- ç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
- villa&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+SUMMARY:SD Eibar - Sevilla FC · Liga F
+DESCRIPTION:Rakip raporu\, Sevilla FC:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Sevilla%20FC&karsi=SD%20Eibar&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Sevilla%2
+ 0FC&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SD Éibar - F.C. Sevilla
+DESCRIPTION:SD Eibar - Sevilla FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -323,18 +319,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:FC Badalona Women - SD Éibar · Liga F
+SUMMARY:FC Badalona Women - SD Eibar · Liga F
 DESCRIPTION:Rakip raporu\, FC Badalona Women:\nhttps://womenfootballscoutin
- g.com/?lig=ESP1&bolum=rakip&takim=FC%20Badalona%20Women&karsi=SD%20%C3%89i
- bar&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
- e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ g.com/?lig=ESP1&bolum=rakip&takim=FC%20Badalona%20Women&karsi=SD%20Eibar&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Bada
- lona%20Women&karsi=SD%20%C3%89ibar&dil=TR&ref=takvim
+ lona%20Women&karsi=SD%20Eibar&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Badalona Women - SD Éibar
+DESCRIPTION:FC Badalona Women - SD Eibar
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -13,18 +13,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:FC St. Gallen 1879 - FC Rapperswil/Jona · AXA Women's Super League
-DESCRIPTION:Rakip raporu\, FC Rapperswil/Jona:\nhttps://womenfootballscouti
- ng.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil%2FJona&karsi=FC%20St.%2
- 0Gallen%201879&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
- n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:FC St. Gallen 1879 - FC Rapperswil-Jona · AXA Women's Super League
+DESCRIPTION:Rakip raporu\, FC Rapperswil-Jona:\nhttps://womenfootballscouti
+ ng.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil-Jona&karsi=FC%20St.%20G
+ allen%201879&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapp
- erswil%2FJona&karsi=FC%20St.%20Gallen%201879&dil=TR&ref=takvim
+ erswil-Jona&karsi=FC%20St.%20Gallen%201879&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC St. Gallen 1879 - FC Rapperswil/Jona
+DESCRIPTION:FC St. Gallen 1879 - FC Rapperswil-Jona
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

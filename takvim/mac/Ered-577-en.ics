@@ -3,128 +3,128 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FC Zwolle matches and opponent reports (WFS)
+X-WR-CALNAME:PEC Zwolle matches and opponent reports (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-ered-577-fc-zwolle-afc-ajax@womenfootballscouting.com
+UID:wfs-mac-ered-577-pec-zwolle-afc-ajax@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:FC Zwolle - AFC Ajax · Vrouwen Eredivisie
+SUMMARY:PEC Zwolle - AFC Ajax · Vrouwen Eredivisie
 DESCRIPTION:Opponent report\, AFC Ajax:\nhttps://womenfootballscouting.com/
- ?lig=Ered&bolum=rakip&takim=AFC%20Ajax&karsi=FC%20Zwolle&dil=EN&ref=takvim
- \n\nOpen the link before the match and you get the latest data. The matc
+ ?lig=Ered&bolum=rakip&takim=AFC%20Ajax&karsi=PEC%20Zwolle&dil=EN&ref=takvi
+ m\n\nOpen the link before the match and you get the latest data. The matc
  h day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=AFC%20Aja
- x&karsi=FC%20Zwolle&dil=EN&ref=takvim
+ x&karsi=PEC%20Zwolle&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Zwolle - AFC Ajax
+DESCRIPTION:PEC Zwolle - AFC Ajax
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ered-577-sc-heerenveen-fc-zwolle@womenfootballscouting.com
+UID:wfs-mac-ered-577-sc-heerenveen-pec-zwolle@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:SC Heerenveen - FC Zwolle · Vrouwen Eredivisie
+SUMMARY:SC Heerenveen - PEC Zwolle · Vrouwen Eredivisie
 DESCRIPTION:Opponent report\, SC Heerenveen:\nhttps://womenfootballscouting
- .com/?lig=Ered&bolum=rakip&takim=SC%20Heerenveen&karsi=FC%20Zwolle&dil=EN&
- ref=takvim\n\nOpen the link before the match and you get the latest data
+ .com/?lig=Ered&bolum=rakip&takim=SC%20Heerenveen&karsi=PEC%20Zwolle&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
  . The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=SC%20Heer
- enveen&karsi=FC%20Zwolle&dil=EN&ref=takvim
+ enveen&karsi=PEC%20Zwolle&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SC Heerenveen - FC Zwolle
+DESCRIPTION:SC Heerenveen - PEC Zwolle
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ered-577-fc-zwolle-az-alkmaar@womenfootballscouting.com
+UID:wfs-mac-ered-577-pec-zwolle-az-alkmaar@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:FC Zwolle - AZ Alkmaar · Vrouwen Eredivisie
+SUMMARY:PEC Zwolle - AZ Alkmaar · Vrouwen Eredivisie
 DESCRIPTION:Opponent report\, AZ Alkmaar:\nhttps://womenfootballscouting.co
- m/?lig=Ered&bolum=rakip&takim=AZ%20Alkmaar&karsi=FC%20Zwolle&dil=EN&ref=ta
- kvim\n\nOpen the link before the match and you get the latest data. The ma
- tch day may change.\nWomen's Football Scouting
+ m/?lig=Ered&bolum=rakip&takim=AZ%20Alkmaar&karsi=PEC%20Zwolle&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=AZ%20Alkm
- aar&karsi=FC%20Zwolle&dil=EN&ref=takvim
+ aar&karsi=PEC%20Zwolle&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Zwolle - AZ Alkmaar
+DESCRIPTION:PEC Zwolle - AZ Alkmaar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ered-577-de-graafschap-fc-zwolle@womenfootballscouting.com
+UID:wfs-mac-ered-577-de-graafschap-pec-zwolle@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:De Graafschap - FC Zwolle · Vrouwen Eredivisie
+SUMMARY:De Graafschap - PEC Zwolle · Vrouwen Eredivisie
 DESCRIPTION:Opponent report\, De Graafschap:\nhttps://womenfootballscouting
- .com/?lig=Ered&bolum=rakip&takim=De%20Graafschap&karsi=FC%20Zwolle&dil=EN&
- ref=takvim\n\nOpen the link before the match and you get the latest data
+ .com/?lig=Ered&bolum=rakip&takim=De%20Graafschap&karsi=PEC%20Zwolle&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
  . The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=De%20Graa
- fschap&karsi=FC%20Zwolle&dil=EN&ref=takvim
+ fschap&karsi=PEC%20Zwolle&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:De Graafschap - FC Zwolle
+DESCRIPTION:De Graafschap - PEC Zwolle
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ered-577-fc-twente-fc-zwolle@womenfootballscouting.com
+UID:wfs-mac-ered-577-fc-twente-pec-zwolle@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:FC Twente - FC Zwolle · Vrouwen Eredivisie
+SUMMARY:FC Twente - PEC Zwolle · Vrouwen Eredivisie
 DESCRIPTION:Opponent report\, FC Twente:\nhttps://womenfootballscouting.com
- /?lig=Ered&bolum=rakip&takim=FC%20Twente&karsi=FC%20Zwolle&dil=EN&ref=takv
- im\n\nOpen the link before the match and you get the latest data. The matc
- h day may change.\nWomen's Football Scouting
+ /?lig=Ered&bolum=rakip&takim=FC%20Twente&karsi=PEC%20Zwolle&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The mat
+ ch day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=FC%20Twen
- te&karsi=FC%20Zwolle&dil=EN&ref=takvim
+ te&karsi=PEC%20Zwolle&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Twente - FC Zwolle
+DESCRIPTION:FC Twente - PEC Zwolle
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ered-577-fc-zwolle-feyenoord-rotterdam@womenfootballscouting.co
- m
+UID:wfs-mac-ered-577-pec-zwolle-feyenoord-rotterdam@womenfootballscouting.c
+ om
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:FC Zwolle - Feyenoord Rotterdam · Vrouwen Eredivisie
+SUMMARY:PEC Zwolle - Feyenoord Rotterdam · Vrouwen Eredivisie
 DESCRIPTION:Opponent report\, Feyenoord Rotterdam:\nhttps://womenfootballsc
- outing.com/?lig=Ered&bolum=rakip&takim=Feyenoord%20Rotterdam&karsi=FC%20Zw
- olle&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
- atest data. The match day may change.\nWomen's Football Scouting
+ outing.com/?lig=Ered&bolum=rakip&takim=Feyenoord%20Rotterdam&karsi=PEC%20Z
+ wolle&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=Feyenoord
- %20Rotterdam&karsi=FC%20Zwolle&dil=EN&ref=takvim
+ %20Rotterdam&karsi=PEC%20Zwolle&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Zwolle - Feyenoord Rotterdam
+DESCRIPTION:PEC Zwolle - Feyenoord Rotterdam
 END:VALARM
 END:VEVENT
 END:VCALENDAR

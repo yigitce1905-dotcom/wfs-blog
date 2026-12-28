@@ -34,38 +34,40 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:Honvéd FC - Diósgyöri VTK · Női NB I
-DESCRIPTION:Opponent report\, Diósgyöri VTK:\nhttps://womenfootballscouti
- ng.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C3%B6ri%20VTK&karsi=Honv%C3
+SUMMARY:Honvéd FC - Diósgyőri VTK · Női NB I
+DESCRIPTION:Opponent report\, Diósgyőri VTK:\nhttps://womenfootballscouti
+ ng.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C5%91ri%20VTK&karsi=Honv%C3
  %A9d%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
  t the latest data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3s
- gy%C3%B6ri%20VTK&karsi=Honv%C3%A9d%20FC&dil=EN&ref=takvim
+ gy%C5%91ri%20VTK&karsi=Honv%C3%A9d%20FC&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Honvéd FC - Diósgyöri VTK
+DESCRIPTION:Honvéd FC - Diósgyőri VTK
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-12023-puskas-fc-honved-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-12023-puskas-akademia-fc-honved-fc@womenfootballscouting.c
+ om
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:Puskas FC - Honvéd FC · Női NB I
-DESCRIPTION:Opponent report\, Puskas FC:\nhttps://womenfootballscouting.com
- /?lig=UNG1&bolum=rakip&takim=Puskas%20FC&karsi=Honv%C3%A9d%20FC&dil=EN&ref
- =takvim\n\nOpen the link before the match and you get the latest data. Th
- e match day may change.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Puskas%20
- FC&karsi=Honv%C3%A9d%20FC&dil=EN&ref=takvim
+SUMMARY:Puskás Akadémia FC - Honvéd FC · Női NB I
+DESCRIPTION:Opponent report\, Puskás Akadémia FC:\nhttps://womenfootballs
+ couting.com/?lig=UNG1&bolum=rakip&takim=Pusk%C3%A1s%20Akad%C3%A9mia%20FC&k
+ arsi=Honv%C3%A9d%20FC&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Pusk%C3%A
+ 1s%20Akad%C3%A9mia%20FC&karsi=Honv%C3%A9d%20FC&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Puskas FC - Honvéd FC
+DESCRIPTION:Puskás Akadémia FC - Honvéd FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -94,38 +96,38 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Honvéd FC - Fehervar FC · Női NB I
-DESCRIPTION:Opponent report\, Fehervar FC:\nhttps://womenfootballscouting.c
- om/?lig=UNG1&bolum=rakip&takim=Fehervar%20FC&karsi=Honv%C3%A9d%20FC&dil=EN
- &ref=takvim\n\nOpen the link before the match and you get the latest data
- . The match day may change.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Fehervar%
- 20FC&karsi=Honv%C3%A9d%20FC&dil=EN&ref=takvim
+SUMMARY:Honvéd FC - Fehérvár FC · Női NB I
+DESCRIPTION:Opponent report\, Fehérvár FC:\nhttps://womenfootballscouting
+ .com/?lig=UNG1&bolum=rakip&takim=Feh%C3%A9rv%C3%A1r%20FC&karsi=Honv%C3%A9d
+ %20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Feh%C3%A9
+ rv%C3%A1r%20FC&karsi=Honv%C3%A9d%20FC&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Honvéd FC - Fehervar FC
+DESCRIPTION:Honvéd FC - Fehérvár FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-12023-szent-mihaly-kft-honved-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-12023-szent-mihaly-fc-honved-fc@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:Szent Mihaly KFT - Honvéd FC · Női NB I
-DESCRIPTION:Opponent report\, Szent Mihaly KFT:\nhttps://womenfootballscout
- ing.com/?lig=UNG1&bolum=rakip&takim=Szent%20Mihaly%20KFT&karsi=Honv%C3%A9d
- %20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
- e latest data. The match day may change.\nWomen's Football Scouting
+SUMMARY:Szent Mihály FC - Honvéd FC · Női NB I
+DESCRIPTION:Opponent report\, Szent Mihály FC:\nhttps://womenfootballscout
+ ing.com/?lig=UNG1&bolum=rakip&takim=Szent%20Mih%C3%A1ly%20FC&karsi=Honv%C3
+ %A9d%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Szent%20M
- ihaly%20KFT&karsi=Honv%C3%A9d%20FC&dil=EN&ref=takvim
+ ih%C3%A1ly%20FC&karsi=Honv%C3%A9d%20FC&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Szent Mihaly KFT - Honvéd FC
+DESCRIPTION:Szent Mihály FC - Honvéd FC
 END:VALARM
 END:VEVENT
 END:VCALENDAR

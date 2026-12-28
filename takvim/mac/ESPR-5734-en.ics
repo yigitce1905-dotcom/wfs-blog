@@ -1,0 +1,324 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CD Alba Femenino matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-ca-osasuna-cd-alba-femenino@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:CA Osasuna - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, CA Osasuna:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=CA%20Osasuna&karsi=CD%20Alba%20Femenino&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CA%20Osas
+ una&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-sport-extremadura-cd-alba-femenino@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Sport Extremadura - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, Sport Extremadura:\nhttps://womenfootballscou
+ ting.com/?lig=ESPR&bolum=rakip&takim=Sport%20Extremadura&karsi=CD%20Alba%2
+ 0Femenino&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Sport%20E
+ xtremadura&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sport Extremadura - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-cd-alba-femenino-alhama-cf@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:CD Alba Femenino - Alhama CF · Primera Federación
+DESCRIPTION:Opponent report\, Alhama CF:\nhttps://womenfootballscouting.com
+ /?lig=ESPR&bolum=rakip&takim=Alhama%20CF&karsi=CD%20Alba%20Femenino&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Alhama%20
+ CF&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Alba Femenino - Alhama CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-fc-barcelona-ii-cd-alba-femenino@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:FC Barcelona II - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, FC Barcelona II:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=FC%20Barcelona%20II&karsi=CD%20Alba%20F
+ emenino&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=FC%20Barc
+ elona%20II&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Barcelona II - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-cd-alba-femenino-villarreal-cf@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:CD Alba Femenino - Villarreal CF · Primera Federación
+DESCRIPTION:Opponent report\, Villarreal CF:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Villarreal%20CF&karsi=CD%20Alba%20Femenin
+ o&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Villarrea
+ l%20CF&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Alba Femenino - Villarreal CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-levante-ud-cd-alba-femenino@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Levante UD - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, Levante UD:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=Levante%20UD&karsi=CD%20Alba%20Femenino&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Levante%2
+ 0UD&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-cd-alba-femenino-cp-cacereno@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:CD Alba Femenino - CP Cacereño · Primera Federación
+DESCRIPTION:Opponent report\, CP Cacereño:\nhttps://womenfootballscouting.
+ com/?lig=ESPR&bolum=rakip&takim=CP%20Cacere%C3%B1o&karsi=CD%20Alba%20Femen
+ ino&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CP%20Cace
+ re%C3%B1o&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Alba Femenino - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-real-madrid-b-cd-alba-femenino@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Real Madrid B - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, Real Madrid B:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Real%20Madrid%20B&karsi=CD%20Alba%20Femen
+ ino&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
+ test data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Ma
+ drid%20B&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Madrid B - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-cd-alba-femenino-sport-extremadura@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:CD Alba Femenino - Sport Extremadura · Primera Federación
+DESCRIPTION:Opponent report\, Sport Extremadura:\nhttps://womenfootballscou
+ ting.com/?lig=ESPR&bolum=rakip&takim=Sport%20Extremadura&karsi=CD%20Alba%2
+ 0Femenino&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Sport%20E
+ xtremadura&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Alba Femenino - Sport Extremadura
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-cd-alba-femenino-ca-osasuna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:CD Alba Femenino - CA Osasuna · Primera Federación
+DESCRIPTION:Opponent report\, CA Osasuna:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=CA%20Osasuna&karsi=CD%20Alba%20Femenino&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CA%20Osas
+ una&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Alba Femenino - CA Osasuna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-real-sociedad-b-cd-alba-femenino@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Real Sociedad B - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, Real Sociedad B:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=Real%20Sociedad%20B&karsi=CD%20Alba%20F
+ emenino&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20So
+ ciedad%20B&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad B - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-real-union-de-tenerife-cd-alba-femenino@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Real Unión de Tenerife - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, Real Unión de Tenerife:\nhttps://womenfootba
+ llscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Uni%C3%B3n%20de%20Teneri
+ fe&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim\n\nOpen the link before th
+ e match and you get the latest data. The match day may change.\nWomen's Fo
+ otball Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Un
+ i%C3%B3n%20de%20Tenerife&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-cd-alba-femenino-atletico-madrid-b@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:CD Alba Femenino - Atlético Madrid B · Primera Federación
+DESCRIPTION:Opponent report\, Atlético Madrid B:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9tico%20Madrid%20B&karsi=CD%
+ 20Alba%20Femenino&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9
+ tico%20Madrid%20B&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Alba Femenino - Atlético Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-cd-tenerife-femenino-b-cd-alba-femenino@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:CD Tenerife Femenino B - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, CD Tenerife Femenino B:\nhttps://womenfootbal
+ lscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tenerife%20Femenino%20B&kar
+ si=CD%20Alba%20Femenino&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino%20B&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Tenerife Femenino B - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-5734-cd-alba-femenino-athletic-bilbao-ii@womenfootballscou
+ ting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:CD Alba Femenino - Athletic Bilbao II · Primera Federación
+DESCRIPTION:Opponent report\, Athletic Bilbao II:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Athletic%20Bilbao%20II&karsi=CD%20Al
+ ba%20Femenino&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Athletic%
+ 20Bilbao%20II&karsi=CD%20Alba%20Femenino&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Alba Femenino - Athletic Bilbao II
+END:VALARM
+END:VEVENT
+END:VCALENDAR

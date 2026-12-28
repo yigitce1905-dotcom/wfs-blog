@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-wl-226-canberra-united-melbourne-victory@womenfootballscouting.
  com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Canberra United - Melbourne Victory · A-League Women
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-226-melbourne-victory-western-sydney-wanderers@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Melbourne Victory - Western Sydney Wanderers · A-League Women
@@ -52,8 +52,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-226-melbourne-victory-central-coast-mariners@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Melbourne Victory - Central Coast Mariners · A-League Women
@@ -72,8 +72,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-226-sydney-fc-melbourne-victory@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Sydney FC - Melbourne Victory · A-League Women
@@ -93,8 +93,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-226-melbourne-victory-brisbane-roar@womenfootballscouting.co
  m
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Melbourne Victory - Brisbane Roar · A-League Women
@@ -114,8 +114,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-226-adelaide-united-melbourne-victory@womenfootballscouting.
  com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Adelaide United - Melbourne Victory · A-League Women
@@ -133,24 +133,24 @@ DESCRIPTION:Adelaide United - Melbourne Victory
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-wl-226-newcastle-united-jets-melbourne-victory@womenfootballsco
- uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+UID:wfs-mac-wl-226-newcastle-jets-melbourne-victory@womenfootballscouting.c
+ om
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:Newcastle United Jets - Melbourne Victory · A-League Women
-DESCRIPTION:Rakip raporu\, Newcastle United Jets:\nhttps://womenfootballsco
- uting.com/?lig=WL&bolum=rakip&takim=Newcastle%20United%20Jets&karsi=Melbou
- rne%20Victory&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
- n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Newcastle Jets - Melbourne Victory · A-League Women
+DESCRIPTION:Rakip raporu\, Newcastle Jets:\nhttps://womenfootballscouting.c
+ om/?lig=WL&bolum=rakip&takim=Newcastle%20Jets&karsi=Melbourne%20Victory&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=WL&bolum=rakip&takim=Newcastle%2
- 0United%20Jets&karsi=Melbourne%20Victory&dil=TR&ref=takvim
+ 0Jets&karsi=Melbourne%20Victory&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Newcastle United Jets - Melbourne Victory
+DESCRIPTION:Newcastle Jets - Melbourne Victory
 END:VALARM
 END:VEVENT
 END:VCALENDAR

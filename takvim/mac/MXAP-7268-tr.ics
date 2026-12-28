@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Club Leon maçları ve rakip raporları (WFS)
+X-WR-CALNAME:Club León maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -13,20 +13,19 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Club Leon - Club Deportivo Guadalajara · Liga MX Femenil (Clausura
- )
+SUMMARY:Club León - Club Deportivo Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Deportivo Guadalajara:\nhttps://womenfootba
  llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalajara&
- karsi=Club%20Leon&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
- r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
- ng
+ karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, r
+ apor son verilerle gelir. Maç günü değişebilir.\nWomen's Football Sco
+ uting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
- portivo%20Guadalajara&karsi=Club%20Leon&dil=TR&ref=takvim
+ portivo%20Guadalajara&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Club Deportivo Guadalajara
+DESCRIPTION:Club León - Club Deportivo Guadalajara
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -36,20 +35,19 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Club Atlético de San Luis - Club Leon · Liga MX Femenil (Clausura
- )
+SUMMARY:Club Atlético de San Luis - Club León · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Atlético de San Luis:\nhttps://womenfootba
  llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20San
- %20Luis&karsi=Club%20Leon&dil=TR&ref=takvim\n\nLinki maçtan önce açın
- \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
+ %20Luis&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim\n\nLinki maçtan önce a
+ çın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Foo
+ tball Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20At
- l%C3%A9tico%20de%20San%20Luis&karsi=Club%20Leon&dil=TR&ref=takvim
+ l%C3%A9tico%20de%20San%20Luis&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Atlético de San Luis - Club Leon
+DESCRIPTION:Club Atlético de San Luis - Club León
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -59,18 +57,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:Club Leon - Rayados de Monterrey · Liga MX Femenil (Clausura)
+SUMMARY:Club León - Rayados de Monterrey · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Rayados de Monterrey:\nhttps://womenfootballscou
  ting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=Club%2
- 0Leon&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
- e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ 0Le%C3%B3n&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
+ ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Rayados%2
- 0de%20Monterrey&karsi=Club%20Leon&dil=TR&ref=takvim
+ 0de%20Monterrey&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Rayados de Monterrey
+DESCRIPTION:Club León - Rayados de Monterrey
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -79,18 +77,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:Tigres de la UANL - Club Leon · Liga MX Femenil (Clausura)
+SUMMARY:Tigres de la UANL - Club León · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Tigres de la UANL:\nhttps://womenfootballscoutin
- g.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Club%20Leo
- n&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
- lir. Maç günü değişebilir.\nWomen's Football Scouting
+ g.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Club%20Le%
+ C3%B3n&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20
- de%20la%20UANL&karsi=Club%20Leon&dil=TR&ref=takvim
+ de%20la%20UANL&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Tigres de la UANL - Club Leon
+DESCRIPTION:Tigres de la UANL - Club León
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -100,18 +98,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:Club Leon - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+SUMMARY:Club León - Club Deportivo Toluca · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Deportivo Toluca:\nhttps://womenfootballsco
  uting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=Club
- %20Leon&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
- rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ %20Le%C3%B3n&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20De
- portivo%20Toluca&karsi=Club%20Leon&dil=TR&ref=takvim
+ portivo%20Toluca&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Club Deportivo Toluca
+DESCRIPTION:Club León - Club Deportivo Toluca
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -121,20 +119,19 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:Gallos Blancos de Querétaro - Club Leon · Liga MX Femenil (Clausu
- ra)
+SUMMARY:Gallos Blancos de Querétaro - Club León · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Gallos Blancos de Querétaro:\nhttps://womenfoot
  ballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Quer%
- C3%A9taro&karsi=Club%20Leon&dil=TR&ref=takvim\n\nLinki maçtan önce açı
- n\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
+ C3%A9taro&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim\n\nLinki maçtan önc
+ e açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
+ s Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20
- Blancos%20de%20Quer%C3%A9taro&karsi=Club%20Leon&dil=TR&ref=takvim
+ Blancos%20de%20Quer%C3%A9taro&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Gallos Blancos de Querétaro - Club Leon
+DESCRIPTION:Gallos Blancos de Querétaro - Club León
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -143,18 +140,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:Club Leon - Atlas Guadalajara · Liga MX Femenil (Clausura)
+SUMMARY:Club León - Atlas Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlas Guadalajara:\nhttps://womenfootballscoutin
- g.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Club%20Leon&di
- l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
- . Maç günü değişebilir.\nWomen's Football Scouting
+ g.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Club%20Le%C3%B
+ 3n&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlas%20G
- uadalajara&karsi=Club%20Leon&dil=TR&ref=takvim
+ uadalajara&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Atlas Guadalajara
+DESCRIPTION:Club León - Atlas Guadalajara
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -163,18 +160,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-SUMMARY:Club Leon - Santos Laguna · Liga MX Femenil (Clausura)
+SUMMARY:Club León - Santos Laguna · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Santos Laguna:\nhttps://womenfootballscouting.co
- m/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Club%20Leon&dil=TR&ref
- =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
- ünü değişebilir.\nWomen's Football Scouting
+ m/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Club%20Le%C3%B3n&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Santos%20
- Laguna&karsi=Club%20Leon&dil=TR&ref=takvim
+ Laguna&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Santos Laguna
+DESCRIPTION:Club León - Santos Laguna
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -183,18 +180,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-SUMMARY:Club América - Club Leon · Liga MX Femenil (Clausura)
+SUMMARY:Club América - Club León · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club América:\nhttps://womenfootballscouting.co
- m/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Club%20Leon&dil=TR
- &ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
- ç günü değişebilir.\nWomen's Football Scouting
+ m/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Club%20Le%C3%B3n&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Am
- %C3%A9rica&karsi=Club%20Leon&dil=TR&ref=takvim
+ %C3%A9rica&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club América - Club Leon
+DESCRIPTION:Club América - Club León
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -203,18 +200,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
-SUMMARY:Club Leon - Xolos Tijuana · Liga MX Femenil (Clausura)
+SUMMARY:Club León - Xolos Tijuana · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Xolos Tijuana:\nhttps://womenfootballscouting.co
- m/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Club%20Leon&dil=TR&ref
- =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
- ünü değişebilir.\nWomen's Football Scouting
+ m/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Club%20Le%C3%B3n&dil=T
+ R&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Xolos%20T
- ijuana&karsi=Club%20Leon&dil=TR&ref=takvim
+ ijuana&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Xolos Tijuana
+DESCRIPTION:Club León - Xolos Tijuana
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -223,18 +220,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Atlante FC - Club Leon · Liga MX Femenil (Clausura)
+SUMMARY:Atlante FC - Club León · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlante FC:\nhttps://womenfootballscouting.com/?
- lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Club%20Leon&dil=TR&ref=takvi
- m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
- eğişebilir.\nWomen's Football Scouting
+ lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Club%20Le%C3%B3n&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Atlante%2
- 0FC&karsi=Club%20Leon&dil=TR&ref=takvim
+ 0FC&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Atlante FC - Club Leon
+DESCRIPTION:Atlante FC - Club León
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -243,18 +240,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:Club Necaxa - Club Leon · Liga MX Femenil (Clausura)
+SUMMARY:Club Necaxa - Club León · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Necaxa:\nhttps://womenfootballscouting.com/
- ?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Club%20Leon&dil=TR&ref=tak
- vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
+ ?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Club%20Le%C3%B3n&dil=TR&re
+ f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Ne
- caxa&karsi=Club%20Leon&dil=TR&ref=takvim
+ caxa&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Necaxa - Club Leon
+DESCRIPTION:Club Necaxa - Club León
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -263,18 +260,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
-SUMMARY:Club Leon - Cruz Azul · Liga MX Femenil (Clausura)
+SUMMARY:Club León - Cruz Azul · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Cruz Azul:\nhttps://womenfootballscouting.com/?l
- ig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Club%20Leon&dil=TR&ref=takvim
- \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
- ğişebilir.\nWomen's Football Scouting
+ ig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Club%20Le%C3%B3n&dil=TR&ref=ta
+ kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Cruz%20Az
- ul&karsi=Club%20Leon&dil=TR&ref=takvim
+ ul&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Cruz Azul
+DESCRIPTION:Club León - Cruz Azul
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -283,18 +280,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
-SUMMARY:FC Juárez - Club Leon · Liga MX Femenil (Clausura)
+SUMMARY:FC Juárez - Club León · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, FC Juárez:\nhttps://womenfootballscouting.com/?
- lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Club%20Leon&dil=TR&ref=t
- akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
+ lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Club%20Le%C3%B3n&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C
- 3%A1rez&karsi=Club%20Leon&dil=TR&ref=takvim
+ 3%A1rez&karsi=Club%20Le%C3%B3n&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Juárez - Club Leon
+DESCRIPTION:FC Juárez - Club León
 END:VALARM
 END:VEVENT
 END:VCALENDAR

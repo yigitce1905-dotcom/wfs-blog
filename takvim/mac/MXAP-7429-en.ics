@@ -13,7 +13,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Club Deportivo Toluca - Club América · Liga MX Femenil (Clausura)
+SUMMARY:Club Deportivo Toluca - Club América · Liga MX Femenil
 DESCRIPTION:Opponent report\, Club América:\nhttps://womenfootballscouting
  .com/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Club%20Deportiv
  o%20Toluca&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
@@ -35,7 +35,7 @@ SEQUENCE:25
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Club Deportivo Guadalajara - Club Deportivo Toluca · Liga MX Femen
- il (Clausura)
+ il
 DESCRIPTION:Opponent report\, Club Deportivo Guadalajara:\nhttps://womenfoo
  tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalaja
  ra&karsi=Club%20Deportivo%20Toluca&dil=EN&ref=takvim\n\nOpen the link befo
@@ -57,7 +57,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:Club Deportivo Toluca - Atlante FC · Liga MX Femenil (Clausura)
+SUMMARY:Club Deportivo Toluca - Atlante FC · Liga MX Femenil
 DESCRIPTION:Opponent report\, Atlante FC:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Club%20Deportivo%20Toluca
  &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
@@ -78,7 +78,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:Pumas UNAM - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+SUMMARY:Pumas UNAM - Club Deportivo Toluca · Liga MX Femenil
 DESCRIPTION:Opponent report\, Pumas UNAM:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Club%20Deportivo%20Toluca
  &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
@@ -99,18 +99,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:Club Leon - Club Deportivo Toluca · Liga MX Femenil (Clausura)
-DESCRIPTION:Opponent report\, Club Leon:\nhttps://womenfootballscouting.com
- /?lig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Club%20Deportivo%20Toluca&d
- il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
- t data. The match day may change.\nWomen's Football Scouting
+SUMMARY:Club León - Club Deportivo Toluca · Liga MX Femenil
+DESCRIPTION:Opponent report\, Club León:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Club%20Le%C3%B3n&karsi=Club%20Deportivo%20To
+ luca&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
+ atest data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
- on&karsi=Club%20Deportivo%20Toluca&dil=EN&ref=takvim
+ %C3%B3n&karsi=Club%20Deportivo%20Toluca&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Club Deportivo Toluca
+DESCRIPTION:Club León - Club Deportivo Toluca
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -120,7 +120,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:Club Deportivo Toluca - Cruz Azul · Liga MX Femenil (Clausura)
+SUMMARY:Club Deportivo Toluca - Cruz Azul · Liga MX Femenil
 DESCRIPTION:Opponent report\, Cruz Azul:\nhttps://womenfootballscouting.com
  /?lig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Club%20Deportivo%20Toluca&d
  il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
@@ -141,8 +141,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:Tigres de la UANL - Club Deportivo Toluca · Liga MX Femenil (Claus
- ura)
+SUMMARY:Tigres de la UANL - Club Deportivo Toluca · Liga MX Femenil
 DESCRIPTION:Opponent report\, Tigres de la UANL:\nhttps://womenfootballscou
  ting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Club%20
  Deportivo%20Toluca&dil=EN&ref=takvim\n\nOpen the link before the match an
@@ -165,7 +164,7 @@ SEQUENCE:25
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Club Deportivo Toluca - Gallos Blancos de Querétaro · Liga MX Fem
- enil (Clausura)
+ enil
 DESCRIPTION:Opponent report\, Gallos Blancos de Querétaro:\nhttps://womenf
  ootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Qu
  er%C3%A9taro&karsi=Club%20Deportivo%20Toluca&dil=EN&ref=takvim\n\nOpen th
@@ -188,7 +187,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-SUMMARY:Club Deportivo Toluca - Club Necaxa · Liga MX Femenil (Clausura)
+SUMMARY:Club Deportivo Toluca - Club Necaxa · Liga MX Femenil
 DESCRIPTION:Opponent report\, Club Necaxa:\nhttps://womenfootballscouting.c
  om/?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Club%20Deportivo%20Tolu
  ca&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
@@ -209,7 +208,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:Club Puebla - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+SUMMARY:Club Puebla - Club Deportivo Toluca · Liga MX Femenil
 DESCRIPTION:Opponent report\, Club Puebla:\nhttps://womenfootballscouting.c
  om/?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Club%20Deportivo%20Tolu
  ca&dil=EN&ref=takvim\n\nOpen the link before the match and you get the lat
@@ -230,7 +229,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-SUMMARY:Santos Laguna - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+SUMMARY:Santos Laguna - Club Deportivo Toluca · Liga MX Femenil
 DESCRIPTION:Opponent report\, Santos Laguna:\nhttps://womenfootballscouting
  .com/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Club%20Deportivo%20
  Toluca&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
@@ -252,7 +251,7 @@ SEQUENCE:25
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Club Deportivo Toluca - Club Atlético de San Luis · Liga MX Femen
- il (Clausura)
+ il
 DESCRIPTION:Opponent report\, Club Atlético de San Luis:\nhttps://womenfoo
  tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20
  San%20Luis&karsi=Club%20Deportivo%20Toluca&dil=EN&ref=takvim\n\nOpen the l
@@ -275,7 +274,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
-SUMMARY:FC Juárez - Club Deportivo Toluca · Liga MX Femenil (Clausura)
+SUMMARY:FC Juárez - Club Deportivo Toluca · Liga MX Femenil
 DESCRIPTION:Opponent report\, FC Juárez:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Club%20Deportivo%20To
  luca&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
@@ -296,8 +295,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:Club Deportivo Toluca - Rayados de Monterrey · Liga MX Femenil (Cl
- ausura)
+SUMMARY:Club Deportivo Toluca - Rayados de Monterrey · Liga MX Femenil
 DESCRIPTION:Opponent report\, Rayados de Monterrey:\nhttps://womenfootballs
  couting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=Clu
  b%20Deportivo%20Toluca&dil=EN&ref=takvim\n\nOpen the link before the matc

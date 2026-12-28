@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Viktoria 1889 Berlin matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl2-212-sg-99-andernach-fc-viktoria-1889-berlin@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:SG 99 Andernach - FC Viktoria 1889 Berlin · 2. Frauen-Bundesliga
+DESCRIPTION:Opponent report\, SG 99 Andernach:\nhttps://womenfootballscouti
+ ng.com/?lig=BL2&bolum=rakip&takim=SG%2099%20Andernach&karsi=FC%20Viktoria%
+ 201889%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=SG%2099%20
+ Andernach&karsi=FC%20Viktoria%201889%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SG 99 Andernach - FC Viktoria 1889 Berlin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl2-212-fc-viktoria-1889-berlin-1-fc-koln-ii@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:FC Viktoria 1889 Berlin - 1. FC Köln II · 2. Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Köln II:\nhttps://womenfootballscoutin
+ g.com/?lig=BL2&bolum=rakip&takim=1.%20FC%20K%C3%B6ln%20II&karsi=FC%20Vikto
+ ria%201889%20Berlin&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=1.%20FC%20
+ K%C3%B6ln%20II&karsi=FC%20Viktoria%201889%20Berlin&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Viktoria 1889 Berlin - 1. FC Köln II
+END:VALARM
+END:VEVENT
+END:VCALENDAR

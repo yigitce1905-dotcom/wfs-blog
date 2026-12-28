@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FC Rapperswil/Jona maçları ve rakip raporları (WFS)
+X-WR-CALNAME:FC Rapperswil-Jona maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -13,18 +13,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:FC St. Gallen 1879 - FC Rapperswil/Jona · AXA Women's Super League
+SUMMARY:FC St. Gallen 1879 - FC Rapperswil-Jona · AXA Women's Super League
 DESCRIPTION:Rakip raporu\, FC St. Gallen 1879:\nhttps://womenfootballscouti
  ng.com/?lig=SUI1&bolum=rakip&takim=FC%20St.%20Gallen%201879&karsi=FC%20Rap
- perswil%2FJona&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
- n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ perswil-Jona&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
+ erilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20St.%
- 20Gallen%201879&karsi=FC%20Rapperswil%2FJona&dil=TR&ref=takvim
+ 20Gallen%201879&karsi=FC%20Rapperswil-Jona&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC St. Gallen 1879 - FC Rapperswil/Jona
+DESCRIPTION:FC St. Gallen 1879 - FC Rapperswil-Jona
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -34,18 +34,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:BSC Young Boys - FC Rapperswil/Jona · AXA Women's Super League
+SUMMARY:BSC Young Boys - FC Rapperswil-Jona · AXA Women's Super League
 DESCRIPTION:Rakip raporu\, BSC Young Boys:\nhttps://womenfootballscouting.c
- om/?lig=SUI1&bolum=rakip&takim=BSC%20Young%20Boys&karsi=FC%20Rapperswil%2F
- Jona&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
- e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ om/?lig=SUI1&bolum=rakip&takim=BSC%20Young%20Boys&karsi=FC%20Rapperswil-Jo
+ na&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=BSC%20You
- ng%20Boys&karsi=FC%20Rapperswil%2FJona&dil=TR&ref=takvim
+ ng%20Boys&karsi=FC%20Rapperswil-Jona&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:BSC Young Boys - FC Rapperswil/Jona
+DESCRIPTION:BSC Young Boys - FC Rapperswil-Jona
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -55,18 +55,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:FC Rapperswil/Jona - Yverdon-Sport FC · AXA Women's Super League
+SUMMARY:FC Rapperswil-Jona - Yverdon-Sport FC · AXA Women's Super League
 DESCRIPTION:Rakip raporu\, Yverdon-Sport FC:\nhttps://womenfootballscouting
- .com/?lig=SUI1&bolum=rakip&takim=Yverdon-Sport%20FC&karsi=FC%20Rapperswil%
- 2FJona&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
- le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ .com/?lig=SUI1&bolum=rakip&takim=Yverdon-Sport%20FC&karsi=FC%20Rapperswil-
+ Jona&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Yverdon-S
- port%20FC&karsi=FC%20Rapperswil%2FJona&dil=TR&ref=takvim
+ port%20FC&karsi=FC%20Rapperswil-Jona&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Rapperswil/Jona - Yverdon-Sport FC
+DESCRIPTION:FC Rapperswil-Jona - Yverdon-Sport FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -75,18 +75,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:FC Rapperswil/Jona - FC Basel · AXA Women's Super League
+SUMMARY:FC Rapperswil-Jona - FC Basel · AXA Women's Super League
 DESCRIPTION:Rakip raporu\, FC Basel:\nhttps://womenfootballscouting.com/?li
- g=SUI1&bolum=rakip&takim=FC%20Basel&karsi=FC%20Rapperswil%2FJona&dil=TR&re
- f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
- ünü değişebilir.\nWomen's Football Scouting
+ g=SUI1&bolum=rakip&takim=FC%20Basel&karsi=FC%20Rapperswil-Jona&dil=TR&ref=
+ takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gü
+ nü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Base
- l&karsi=FC%20Rapperswil%2FJona&dil=TR&ref=takvim
+ l&karsi=FC%20Rapperswil-Jona&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Rapperswil/Jona - FC Basel
+DESCRIPTION:FC Rapperswil-Jona - FC Basel
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -95,18 +95,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:FC Zürich - FC Rapperswil/Jona · AXA Women's Super League
+SUMMARY:FC Zürich - FC Rapperswil-Jona · AXA Women's Super League
 DESCRIPTION:Rakip raporu\, FC Zürich:\nhttps://womenfootballscouting.com/?
- lig=SUI1&bolum=rakip&takim=FC%20Z%C3%BCrich&karsi=FC%20Rapperswil%2FJona&d
- il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ lig=SUI1&bolum=rakip&takim=FC%20Z%C3%BCrich&karsi=FC%20Rapperswil-Jona&dil
+ =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
  . Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Z%C3
- %BCrich&karsi=FC%20Rapperswil%2FJona&dil=TR&ref=takvim
+ %BCrich&karsi=FC%20Rapperswil-Jona&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Zürich - FC Rapperswil/Jona
+DESCRIPTION:FC Zürich - FC Rapperswil-Jona
 END:VALARM
 END:VEVENT
 END:VCALENDAR

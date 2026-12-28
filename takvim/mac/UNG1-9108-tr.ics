@@ -3,127 +3,136 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Puskas FC maçları ve rakip raporları (WFS)
+X-WR-CALNAME:Puskás Akadémia FC maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-ung1-9108-diosgyori-vtk-puskas-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-9108-diosgyori-vtk-puskas-akademia-fc@womenfootballscoutin
+ g.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Diósgyöri VTK - Puskas FC · Női NB I
-DESCRIPTION:Rakip raporu\, Diósgyöri VTK:\nhttps://womenfootballscouting.
- com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C3%B6ri%20VTK&karsi=Puskas%20F
- C&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
- lir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Diósgyőri VTK - Puskás Akadémia FC · Női NB I
+DESCRIPTION:Rakip raporu\, Diósgyőri VTK:\nhttps://womenfootballscouting.
+ com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C5%91ri%20VTK&karsi=Pusk%C3%A1
+ s%20Akad%C3%A9mia%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, r
+ apor son verilerle gelir. Maç günü değişebilir.\nWomen's Football Sco
+ uting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3s
- gy%C3%B6ri%20VTK&karsi=Puskas%20FC&dil=TR&ref=takvim
+ gy%C5%91ri%20VTK&karsi=Pusk%C3%A1s%20Akad%C3%A9mia%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Diósgyöri VTK - Puskas FC
+DESCRIPTION:Diósgyőri VTK - Puskás Akadémia FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-9108-puskas-fc-taksony-se@womenfootballscouting.com
+UID:wfs-mac-ung1-9108-puskas-akademia-fc-taksony-se@womenfootballscouting.c
+ om
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:Puskas FC - Taksony SE · Női NB I
+SUMMARY:Puskás Akadémia FC - Taksony SE · Női NB I
 DESCRIPTION:Rakip raporu\, Taksony SE:\nhttps://womenfootballscouting.com/?
- lig=UNG1&bolum=rakip&takim=Taksony%20SE&karsi=Puskas%20FC&dil=TR&ref=takvi
- m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
- eğişebilir.\nWomen's Football Scouting
+ lig=UNG1&bolum=rakip&takim=Taksony%20SE&karsi=Pusk%C3%A1s%20Akad%C3%A9mia%
+ 20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Taksony%2
- 0SE&karsi=Puskas%20FC&dil=TR&ref=takvim
+ 0SE&karsi=Pusk%C3%A1s%20Akad%C3%A9mia%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Puskas FC - Taksony SE
+DESCRIPTION:Puskás Akadémia FC - Taksony SE
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-9108-puskas-fc-honved-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-9108-puskas-akademia-fc-honved-fc@womenfootballscouting.co
+ m
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:Puskas FC - Honvéd FC · Női NB I
+SUMMARY:Puskás Akadémia FC - Honvéd FC · Női NB I
 DESCRIPTION:Rakip raporu\, Honvéd FC:\nhttps://womenfootballscouting.com/?
- lig=UNG1&bolum=rakip&takim=Honv%C3%A9d%20FC&karsi=Puskas%20FC&dil=TR&ref=t
- akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
+ lig=UNG1&bolum=rakip&takim=Honv%C3%A9d%20FC&karsi=Pusk%C3%A1s%20Akad%C3%A9
+ mia%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Honv%C3%A
- 9d%20FC&karsi=Puskas%20FC&dil=TR&ref=takvim
+ 9d%20FC&karsi=Pusk%C3%A1s%20Akad%C3%A9mia%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Puskas FC - Honvéd FC
+DESCRIPTION:Puskás Akadémia FC - Honvéd FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-9108-fehervar-fc-puskas-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-9108-fehervar-fc-puskas-akademia-fc@womenfootballscouting.
+ com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Fehervar FC - Puskas FC · Női NB I
-DESCRIPTION:Rakip raporu\, Fehervar FC:\nhttps://womenfootballscouting.com/
- ?lig=UNG1&bolum=rakip&takim=Fehervar%20FC&karsi=Puskas%20FC&dil=TR&ref=tak
- vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Fehervar%
- 20FC&karsi=Puskas%20FC&dil=TR&ref=takvim
+SUMMARY:Fehérvár FC - Puskás Akadémia FC · Női NB I
+DESCRIPTION:Rakip raporu\, Fehérvár FC:\nhttps://womenfootballscouting.co
+ m/?lig=UNG1&bolum=rakip&takim=Feh%C3%A9rv%C3%A1r%20FC&karsi=Pusk%C3%A1s%20
+ Akad%C3%A9mia%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Feh%C3%A9
+ rv%C3%A1r%20FC&karsi=Pusk%C3%A1s%20Akad%C3%A9mia%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Fehervar FC - Puskas FC
+DESCRIPTION:Fehérvár FC - Puskás Akadémia FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-9108-szent-mihaly-kft-puskas-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-9108-szent-mihaly-fc-puskas-akademia-fc@womenfootballscout
+ ing.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Szent Mihaly KFT - Puskas FC · Női NB I
-DESCRIPTION:Rakip raporu\, Szent Mihaly KFT:\nhttps://womenfootballscouting
- .com/?lig=UNG1&bolum=rakip&takim=Szent%20Mihaly%20KFT&karsi=Puskas%20FC&di
- l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
- . Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Szent Mihály FC - Puskás Akadémia FC · Női NB I
+DESCRIPTION:Rakip raporu\, Szent Mihály FC:\nhttps://womenfootballscouting
+ .com/?lig=UNG1&bolum=rakip&takim=Szent%20Mih%C3%A1ly%20FC&karsi=Pusk%C3%A1
+ s%20Akad%C3%A9mia%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, r
+ apor son verilerle gelir. Maç günü değişebilir.\nWomen's Football Sco
+ uting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Szent%20M
- ihaly%20KFT&karsi=Puskas%20FC&dil=TR&ref=takvim
+ ih%C3%A1ly%20FC&karsi=Pusk%C3%A1s%20Akad%C3%A9mia%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Szent Mihaly KFT - Puskas FC
+DESCRIPTION:Szent Mihály FC - Puskás Akadémia FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-9108-mtk-hungaria-puskas-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-9108-mtk-budapest-puskas-akademia-fc@womenfootballscouting
+ .com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:MTK Hungaria - Puskas FC · Női NB I
-DESCRIPTION:Rakip raporu\, MTK Hungaria:\nhttps://womenfootballscouting.com
- /?lig=UNG1&bolum=rakip&takim=MTK%20Hungaria&karsi=Puskas%20FC&dil=TR&ref=t
- akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=MTK%20Hun
- garia&karsi=Puskas%20FC&dil=TR&ref=takvim
+SUMMARY:MTK Budapest - Puskás Akadémia FC · Női NB I
+DESCRIPTION:Rakip raporu\, MTK Budapest:\nhttps://womenfootballscouting.com
+ /?lig=UNG1&bolum=rakip&takim=MTK%20Budapest&karsi=Pusk%C3%A1s%20Akad%C3%A9
+ mia%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=MTK%20Bud
+ apest&karsi=Pusk%C3%A1s%20Akad%C3%A9mia%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:MTK Hungaria - Puskas FC
+DESCRIPTION:MTK Budapest - Puskás Akadémia FC
 END:VALARM
 END:VEVENT
 END:VCALENDAR

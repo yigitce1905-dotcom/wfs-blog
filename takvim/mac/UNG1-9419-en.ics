@@ -117,19 +117,19 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:Szekszárdi UFC - Diósgyöri VTK · Női NB I
-DESCRIPTION:Opponent report\, Diósgyöri VTK:\nhttps://womenfootballscouti
- ng.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C3%B6ri%20VTK&karsi=Szeksz%
+SUMMARY:Szekszárdi UFC - Diósgyőri VTK · Női NB I
+DESCRIPTION:Opponent report\, Diósgyőri VTK:\nhttps://womenfootballscouti
+ ng.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C5%91ri%20VTK&karsi=Szeksz%
  C3%A1rdi%20UFC&dil=EN&ref=takvim\n\nOpen the link before the match and yo
  u get the latest data. The match day may change.\nWomen's Football Scoutin
  g
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3s
- gy%C3%B6ri%20VTK&karsi=Szeksz%C3%A1rdi%20UFC&dil=EN&ref=takvim
+ gy%C5%91ri%20VTK&karsi=Szeksz%C3%A1rdi%20UFC&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Szekszárdi UFC - Diósgyöri VTK
+DESCRIPTION:Szekszárdi UFC - Diósgyőri VTK
 END:VALARM
 END:VEVENT
 END:VCALENDAR

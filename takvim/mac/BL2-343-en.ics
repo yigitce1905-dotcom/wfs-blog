@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Meppen matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl2-343-sv-meppen-1-fc-koln-ii@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:SV Meppen - 1. FC Köln II · 2. Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Köln II:\nhttps://womenfootballscoutin
+ g.com/?lig=BL2&bolum=rakip&takim=1.%20FC%20K%C3%B6ln%20II&karsi=SV%20Meppe
+ n&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=1.%20FC%20
+ K%C3%B6ln%20II&karsi=SV%20Meppen&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SV Meppen - 1. FC Köln II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl2-343-eintracht-frankfurt-ii-sv-meppen@womenfootballscouting.
+ com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Eintracht Frankfurt II - SV Meppen · 2. Frauen-Bundesliga
+DESCRIPTION:Opponent report\, Eintracht Frankfurt II:\nhttps://womenfootbal
+ lscouting.com/?lig=BL2&bolum=rakip&takim=Eintracht%20Frankfurt%20II&karsi=
+ SV%20Meppen&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=Eintracht%
+ 20Frankfurt%20II&karsi=SV%20Meppen&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt II - SV Meppen
+END:VALARM
+END:VEVENT
+END:VCALENDAR

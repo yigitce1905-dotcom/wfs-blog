@@ -49,24 +49,24 @@ DESCRIPTION:Hamburger SV - VfB Stuttgart 1893
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-bl1-7384-vfb-stuttgart-1893-1-fc-nuremberg@womenfootballscoutin
- g.com
+UID:wfs-mac-bl1-7384-vfb-stuttgart-1893-1-fc-nurnberg@womenfootballscouting
+ .com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:VfB Stuttgart 1893 - 1. FC Nuremberg · Frauen-Bundesliga
-DESCRIPTION:Opponent report\, 1. FC Nuremberg:\nhttps://womenfootballscouti
- ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=VfB%20Stuttgar
- t%201893&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
- he latest data. The match day may change.\nWomen's Football Scouting
+SUMMARY:VfB Stuttgart 1893 - 1. FC Nürnberg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Nürnberg:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20N%C3%BCrnberg&karsi=VfB%20Stut
+ tgart%201893&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
- Nuremberg&karsi=VfB%20Stuttgart%201893&dil=EN&ref=takvim
+ N%C3%BCrnberg&karsi=VfB%20Stuttgart%201893&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:VfB Stuttgart 1893 - 1. FC Nuremberg
+DESCRIPTION:VfB Stuttgart 1893 - 1. FC Nürnberg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -240,25 +240,24 @@ DESCRIPTION:VfB Stuttgart 1893 - SC Freiburg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-bl1-7384-rasenballsport-leipzig-vfb-stuttgart-1893@womenfootbal
- lscouting.com
+UID:wfs-mac-bl1-7384-rb-leipzig-vfb-stuttgart-1893@womenfootballscouting.co
+ m
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:Rasenballsport Leipzig - VfB Stuttgart 1893 · Frauen-Bundesliga
-DESCRIPTION:Opponent report\, Rasenballsport Leipzig:\nhttps://womenfootbal
- lscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=Vf
- B%20Stuttgart%201893&dil=EN&ref=takvim\n\nOpen the link before the match a
- nd you get the latest data. The match day may change.\nWomen's Football Sc
- outing
-URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
- port%20Leipzig&karsi=VfB%20Stuttgart%201893&dil=EN&ref=takvim
+SUMMARY:RB Leipzig - VfB Stuttgart 1893 · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, RB Leipzig:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=RB%20Leipzig&karsi=VfB%20Stuttgart%201893&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=RB%20Leipz
+ ig&karsi=VfB%20Stuttgart%201893&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Rasenballsport Leipzig - VfB Stuttgart 1893
+DESCRIPTION:RB Leipzig - VfB Stuttgart 1893
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

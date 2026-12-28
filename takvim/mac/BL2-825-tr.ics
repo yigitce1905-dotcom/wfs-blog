@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VfL Bochum maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl2-825-hertha-bsc-berlin-vfl-bochum@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Hertha BSC Berlin - VfL Bochum · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Hertha BSC Berlin:\nhttps://womenfootballscoutin
+ g.com/?lig=BL2&bolum=rakip&takim=Hertha%20BSC%20Berlin&karsi=VfL%20Bochum&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=Hertha%20B
+ SC%20Berlin&karsi=VfL%20Bochum&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hertha BSC Berlin - VfL Bochum
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl2-825-eintracht-frankfurt-ii-vfl-bochum@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Eintracht Frankfurt II - VfL Bochum · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Eintracht Frankfurt II:\nhttps://womenfootballsc
+ outing.com/?lig=BL2&bolum=rakip&takim=Eintracht%20Frankfurt%20II&karsi=VfL
+ %20Bochum&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=Eintracht%
+ 20Frankfurt%20II&karsi=VfL%20Bochum&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Eintracht Frankfurt II - VfL Bochum
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl2-825-vfl-bochum-sc-sand@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:VfL Bochum - SC Sand · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SC Sand:\nhttps://womenfootballscouting.com/?lig
+ =BL2&bolum=rakip&takim=SC%20Sand&karsi=VfL%20Bochum&dil=TR&ref=takvim\n\nL
+ inki maçtan önce açın\, rapor son verilerle gelir. Maç günü değiş
+ ebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=SC%20Sand&
+ karsi=VfL%20Bochum&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:VfL Bochum - SC Sand
+END:VALARM
+END:VEVENT
+END:VCALENDAR

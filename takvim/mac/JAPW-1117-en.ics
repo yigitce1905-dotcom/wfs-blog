@@ -26,33 +26,33 @@ DESCRIPTION:AS Elfen Saitama - Albirex Niigata
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-1117-as-elfen-saitama-urawa-reds-diamonds@womenfootballsco
- uting.com
+UID:wfs-mac-japw-1117-as-elfen-saitama-urawa-reds@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:AS Elfen Saitama - Urawa Reds Diamonds · WE League
-DESCRIPTION:Opponent report\, Urawa Reds Diamonds:\nhttps://womenfootballsc
- outing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=EN&ref=
- takvim\n\nOpen the link before the match and you get the latest data. Th
- e match day may change.\nWomen's Football Scouting
+SUMMARY:AS Elfen Saitama - Urawa Reds · WE League
+DESCRIPTION:Opponent report\, Urawa Reds:\nhttps://womenfootballscouting.co
+ m/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds&dil=EN&ref=takvim\n\nOpen the l
+ ink before the match and you get the latest data. The match day may change
+ .\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
- eds%20Diamonds&dil=EN&ref=takvim
+ eds&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:AS Elfen Saitama - Urawa Reds Diamonds
+DESCRIPTION:AS Elfen Saitama - Urawa Reds
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-1117-as-elfen-saitama-ntv-beleza@womenfootballscouting.com
+UID:wfs-mac-japw-1117-as-elfen-saitama-tokyo-verdy-beleza@womenfootballscou
+ ting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:AS Elfen Saitama - NTV Beleza · WE League
+SUMMARY:AS Elfen Saitama - Tokyo Verdy Beleza · WE League
 DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
  g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
  outing
@@ -61,7 +61,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:AS Elfen Saitama - NTV Beleza
+DESCRIPTION:AS Elfen Saitama - Tokyo Verdy Beleza
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -145,13 +145,13 @@ DESCRIPTION:AS Elfen Saitama - RB Omiya Ardija Women
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-1117-jef-united-ichihara-chiba-as-elfen-saitama@womenfootb
- allscouting.com
+UID:wfs-mac-japw-1117-jef-united-chiba-as-elfen-saitama@womenfootballscouti
+ ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:JEF United Ichihara Chiba - AS Elfen Saitama · WE League
+SUMMARY:JEF United Chiba - AS Elfen Saitama · WE League
 DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
  g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
  outing
@@ -160,7 +160,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:JEF United Ichihara Chiba - AS Elfen Saitama
+DESCRIPTION:JEF United Chiba - AS Elfen Saitama
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

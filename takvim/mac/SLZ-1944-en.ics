@@ -3,71 +3,74 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ZFK Spartak Jaffa matches and opponent reports (WFS)
+X-WR-CALNAME:ŽFK Spartak Subotica matches and opponent reports (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-slz-1944-zfk-napredak-krusevac-zfk-spartak-jaffa@womenfootballs
- couting.com
+UID:wfs-mac-slz-1944-zfk-napredak-krusevac-zfk-spartak-subotica@womenfootba
+ llscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:ŽFK Napredak Kruševac - ZFK Spartak Jaffa · Super Liga Žene
+SUMMARY:ŽFK Napredak Kruševac - ŽFK Spartak Subotica · Super Liga Žene
 DESCRIPTION:Opponent report\, ŽFK Napredak Kruševac:\nhttps://womenfootba
  llscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Napredak%20Kru%C5%A1e
- vac&karsi=ZFK%20Spartak%20Jaffa&dil=EN&ref=takvim\n\nOpen the link befor
- e the match and you get the latest data. The match day may change.\nWomen'
- s Football Scouting
+ vac&karsi=%C5%BDFK%20Spartak%20Subotica&dil=EN&ref=takvim\n\nOpen the lin
+ k before the match and you get the latest data. The match day may change.
+ \nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
- 0Napredak%20Kru%C5%A1evac&karsi=ZFK%20Spartak%20Jaffa&dil=EN&ref=takvim
+ 0Napredak%20Kru%C5%A1evac&karsi=%C5%BDFK%20Spartak%20Subotica&dil=EN&ref=t
+ akvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:ŽFK Napredak Kruševac - ZFK Spartak Jaffa
+DESCRIPTION:ŽFK Napredak Kruševac - ŽFK Spartak Subotica
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-slz-1944-zfk-vojvodina-zfk-spartak-jaffa@womenfootballscouting.
- com
+UID:wfs-mac-slz-1944-zfk-vojvodina-zfk-spartak-subotica@womenfootballscouti
+ ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:ŽFK Vojvodina - ZFK Spartak Jaffa · Super Liga Žene
+SUMMARY:ŽFK Vojvodina - ŽFK Spartak Subotica · Super Liga Žene
 DESCRIPTION:Opponent report\, ŽFK Vojvodina:\nhttps://womenfootballscoutin
- g.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Vojvodina&karsi=ZFK%20Spartak%
- 20Jaffa&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
- e latest data. The match day may change.\nWomen's Football Scouting
+ g.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Vojvodina&karsi=%C5%BDFK%20Spa
+ rtak%20Subotica&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
 URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
- 0Vojvodina&karsi=ZFK%20Spartak%20Jaffa&dil=EN&ref=takvim
+ 0Vojvodina&karsi=%C5%BDFK%20Spartak%20Subotica&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:ŽFK Vojvodina - ZFK Spartak Jaffa
+DESCRIPTION:ŽFK Vojvodina - ŽFK Spartak Subotica
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-slz-1944-zfk-spartak-jaffa-red-star-belgrade@womenfootballscout
- ing.com
+UID:wfs-mac-slz-1944-zfk-spartak-subotica-red-star-belgrade@womenfootballsc
+ outing.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:ZFK Spartak Jaffa - Red Star Belgrade · Super Liga Žene
+SUMMARY:ŽFK Spartak Subotica - Red Star Belgrade · Super Liga Žene
 DESCRIPTION:Opponent report\, Red Star Belgrade:\nhttps://womenfootballscou
- ting.com/?lig=SLZ&bolum=rakip&takim=Red%20Star%20Belgrade&karsi=ZFK%20Spar
- tak%20Jaffa&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
- t the latest data. The match day may change.\nWomen's Football Scouting
+ ting.com/?lig=SLZ&bolum=rakip&takim=Red%20Star%20Belgrade&karsi=%C5%BDFK%2
+ 0Spartak%20Subotica&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
 URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=Red%20Star
- %20Belgrade&karsi=ZFK%20Spartak%20Jaffa&dil=EN&ref=takvim
+ %20Belgrade&karsi=%C5%BDFK%20Spartak%20Subotica&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:ZFK Spartak Jaffa - Red Star Belgrade
+DESCRIPTION:ŽFK Spartak Subotica - Red Star Belgrade
 END:VALARM
 END:VEVENT
 END:VCALENDAR

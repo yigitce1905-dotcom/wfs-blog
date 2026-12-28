@@ -1,0 +1,339 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Unión de Tenerife matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-atletico-madrid-b-real-union-de-tenerife@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Atlético Madrid B - Real Unión de Tenerife · Primera Federación
+DESCRIPTION:Opponent report\, Atlético Madrid B:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9tico%20Madrid%20B&karsi=Rea
+ l%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link before t
+ he match and you get the latest data. The match day may change.\nWomen's F
+ ootball Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9
+ tico%20Madrid%20B&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvi
+ m
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-alhama-cf-real-union-de-tenerife@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Alhama CF - Real Unión de Tenerife · Primera Federación
+DESCRIPTION:Opponent report\, Alhama CF:\nhttps://womenfootballscouting.com
+ /?lig=ESPR&bolum=rakip&takim=Alhama%20CF&karsi=Real%20Uni%C3%B3n%20de%20Te
+ nerife&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Alhama%20
+ CF&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Alhama CF - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-real-union-de-tenerife-cp-cacereno@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Real Unión de Tenerife - CP Cacereño · Primera Federación
+DESCRIPTION:Opponent report\, CP Cacereño:\nhttps://womenfootballscouting.
+ com/?lig=ESPR&bolum=rakip&takim=CP%20Cacere%C3%B1o&karsi=Real%20Uni%C3%B3n
+ %20de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link before the match and y
+ ou get the latest data. The match day may change.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CP%20Cace
+ re%C3%B1o&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-real-madrid-b-real-union-de-tenerife@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Real Madrid B - Real Unión de Tenerife · Primera Federación
+DESCRIPTION:Opponent report\, Real Madrid B:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Real%20Madrid%20B&karsi=Real%20Uni%C3%B3n
+ %20de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link before the match and y
+ ou get the latest data. The match day may change.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Ma
+ drid%20B&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Madrid B - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-real-union-de-tenerife-levante-ud@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Real Unión de Tenerife - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, Levante UD:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=Levante%20UD&karsi=Real%20Uni%C3%B3n%20de%20
+ Tenerife&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Levante%2
+ 0UD&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - Levante UD
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-real-union-de-tenerife-athletic-bilbao-ii@womenfootba
+ llscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Real Unión de Tenerife - Athletic Bilbao II · Primera Federación
+DESCRIPTION:Opponent report\, Athletic Bilbao II:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Athletic%20Bilbao%20II&karsi=Real%20
+ Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link before the m
+ atch and you get the latest data. The match day may change.\nWomen's Footb
+ all Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Athletic%
+ 20Bilbao%20II&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - Athletic Bilbao II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-cd-tenerife-femenino-b-real-union-de-tenerife@womenfo
+ otballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:CD Tenerife Femenino B - Real Unión de Tenerife · Primera Federac
+ ión
+DESCRIPTION:Opponent report\, CD Tenerife Femenino B:\nhttps://womenfootbal
+ lscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tenerife%20Femenino%20B&kar
+ si=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link be
+ fore the match and you get the latest data. The match day may change.\nWom
+ en's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino%20B&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=tak
+ vim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Tenerife Femenino B - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-real-union-de-tenerife-atletico-madrid-b@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Real Unión de Tenerife - Atlético Madrid B · Primera Federación
+DESCRIPTION:Opponent report\, Atlético Madrid B:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9tico%20Madrid%20B&karsi=Rea
+ l%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link before t
+ he match and you get the latest data. The match day may change.\nWomen's F
+ ootball Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9
+ tico%20Madrid%20B&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvi
+ m
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - Atlético Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-real-sociedad-b-real-union-de-tenerife@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Real Sociedad B - Real Unión de Tenerife · Primera Federación
+DESCRIPTION:Opponent report\, Real Sociedad B:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=Real%20Sociedad%20B&karsi=Real%20Uni%C3
+ %B3n%20de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link before the match a
+ nd you get the latest data. The match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20So
+ ciedad%20B&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad B - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-real-union-de-tenerife-fc-barcelona-ii@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Real Unión de Tenerife - FC Barcelona II · Primera Federación
+DESCRIPTION:Opponent report\, FC Barcelona II:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=FC%20Barcelona%20II&karsi=Real%20Uni%C3
+ %B3n%20de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link before the match a
+ nd you get the latest data. The match day may change.\nWomen's Football Sc
+ outing
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=FC%20Barc
+ elona%20II&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - FC Barcelona II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-sport-extremadura-real-union-de-tenerife@womenfootbal
+ lscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Sport Extremadura - Real Unión de Tenerife · Primera Federación
+DESCRIPTION:Opponent report\, Sport Extremadura:\nhttps://womenfootballscou
+ ting.com/?lig=ESPR&bolum=rakip&takim=Sport%20Extremadura&karsi=Real%20Uni%
+ C3%B3n%20de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Sport%20E
+ xtremadura&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sport Extremadura - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-real-union-de-tenerife-cd-alba-femenino@womenfootball
+ scouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Real Unión de Tenerife - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, CD Alba Femenino:\nhttps://womenfootballscout
+ ing.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba%20Femenino&karsi=Real%20Uni%
+ C3%B3n%20de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba
+ %20Femenino&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-ca-osasuna-real-union-de-tenerife@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:CA Osasuna - Real Unión de Tenerife · Primera Federación
+DESCRIPTION:Opponent report\, CA Osasuna:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=CA%20Osasuna&karsi=Real%20Uni%C3%B3n%20de%20
+ Tenerife&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CA%20Osas
+ una&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-real-union-de-tenerife-alhama-cf@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Real Unión de Tenerife - Alhama CF · Primera Federación
+DESCRIPTION:Opponent report\, Alhama CF:\nhttps://womenfootballscouting.com
+ /?lig=ESPR&bolum=rakip&takim=Alhama%20CF&karsi=Real%20Uni%C3%B3n%20de%20Te
+ nerife&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Alhama%20
+ CF&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - Alhama CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-8326-villarreal-cf-real-union-de-tenerife@womenfootballsco
+ uting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Villarreal CF - Real Unión de Tenerife · Primera Federación
+DESCRIPTION:Opponent report\, Villarreal CF:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Villarreal%20CF&karsi=Real%20Uni%C3%B3n%2
+ 0de%20Tenerife&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Villarrea
+ l%20CF&karsi=Real%20Uni%C3%B3n%20de%20Tenerife&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Villarreal CF - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+END:VCALENDAR

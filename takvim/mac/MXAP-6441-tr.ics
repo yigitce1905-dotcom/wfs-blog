@@ -13,19 +13,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Club Leon - Club Deportivo Guadalajara · Liga MX Femenil (Clausura
- )
-DESCRIPTION:Rakip raporu\, Club Leon:\nhttps://womenfootballscouting.com/?l
- ig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Club%20Deportivo%20Guadalajara
- &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
- ir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Club León - Club Deportivo Guadalajara · Liga MX Femenil
+DESCRIPTION:Rakip raporu\, Club León:\nhttps://womenfootballscouting.com/?
+ lig=MXAP&bolum=rakip&takim=Club%20Le%C3%B3n&karsi=Club%20Deportivo%20Guada
+ lajara&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
- on&karsi=Club%20Deportivo%20Guadalajara&dil=TR&ref=takvim
+ %C3%B3n&karsi=Club%20Deportivo%20Guadalajara&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Club Deportivo Guadalajara
+DESCRIPTION:Club León - Club Deportivo Guadalajara
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -36,7 +35,7 @@ SEQUENCE:25
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Club Deportivo Guadalajara - Club Deportivo Toluca · Liga MX Femen
- il (Clausura)
+ il
 DESCRIPTION:Rakip raporu\, Club Deportivo Toluca:\nhttps://womenfootballsco
  uting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Toluca&karsi=Club
  %20Deportivo%20Guadalajara&dil=TR&ref=takvim\n\nLinki maçtan önce açın
@@ -58,8 +57,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:Santos Laguna - Club Deportivo Guadalajara · Liga MX Femenil (Clau
- sura)
+SUMMARY:Santos Laguna - Club Deportivo Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Santos Laguna:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Club%20Deportivo%20Gua
  dalajara&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
@@ -80,8 +78,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:Club Necaxa - Club Deportivo Guadalajara · Liga MX Femenil (Clausu
- ra)
+SUMMARY:Club Necaxa - Club Deportivo Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Necaxa:\nhttps://womenfootballscouting.com/
  ?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Club%20Deportivo%20Guadala
  jara&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
@@ -102,8 +99,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:Club Deportivo Guadalajara - CF Pachuca · Liga MX Femenil (Clausur
- a)
+SUMMARY:Club Deportivo Guadalajara - CF Pachuca · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, CF Pachuca:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=Club%20Deportivo%20Guadalaja
  ra&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
@@ -124,8 +120,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Club Deportivo Guadalajara - Xolos Tijuana · Liga MX Femenil (Clau
- sura)
+SUMMARY:Club Deportivo Guadalajara - Xolos Tijuana · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Xolos Tijuana:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Club%20Deportivo%20Gua
  dalajara&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
@@ -146,8 +141,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:Pumas UNAM - Club Deportivo Guadalajara · Liga MX Femenil (Clausur
- a)
+SUMMARY:Pumas UNAM - Club Deportivo Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Pumas UNAM:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Club%20Deportivo%20Guadalaja
  ra&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
@@ -169,7 +163,7 @@ SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Club Atlético de San Luis - Club Deportivo Guadalajara · Liga M
- X Femenil (Clausura)
+ X Femenil
 DESCRIPTION:Rakip raporu\, Club Atlético de San Luis:\nhttps://womenfootba
  llscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20San
  %20Luis&karsi=Club%20Deportivo%20Guadalajara&dil=TR&ref=takvim\n\nLinki ma
@@ -192,8 +186,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:Club Deportivo Guadalajara - Cruz Azul · Liga MX Femenil (Clausura
- )
+SUMMARY:Club Deportivo Guadalajara - Cruz Azul · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Cruz Azul:\nhttps://womenfootballscouting.com/?l
  ig=MXAP&bolum=rakip&takim=Cruz%20Azul&karsi=Club%20Deportivo%20Guadalajara
  &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
@@ -214,8 +207,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:Tigres de la UANL - Club Deportivo Guadalajara · Liga MX Femenil (
- Clausura)
+SUMMARY:Tigres de la UANL - Club Deportivo Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Tigres de la UANL:\nhttps://womenfootballscoutin
  g.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Club%20Dep
  ortivo%20Guadalajara&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rap
@@ -237,8 +229,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Club Deportivo Guadalajara - Club Puebla · Liga MX Femenil (Clausu
- ra)
+SUMMARY:Club Deportivo Guadalajara - Club Puebla · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club Puebla:\nhttps://womenfootballscouting.com/
  ?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Club%20Deportivo%20Guadala
  jara&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
@@ -259,8 +250,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:Club Deportivo Guadalajara - Atlante FC · Liga MX Femenil (Clausur
- a)
+SUMMARY:Club Deportivo Guadalajara - Atlante FC · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlante FC:\nhttps://womenfootballscouting.com/?
  lig=MXAP&bolum=rakip&takim=Atlante%20FC&karsi=Club%20Deportivo%20Guadalaja
  ra&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
@@ -281,8 +271,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:Club América - Club Deportivo Guadalajara · Liga MX Femenil (Clau
- sura)
+SUMMARY:Club América - Club Deportivo Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Club América:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Club%20Deportivo%2
  0Guadalajara&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son v
@@ -303,8 +292,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:Club Deportivo Guadalajara - Atlas Guadalajara · Liga MX Femenil (
- Clausura)
+SUMMARY:Club Deportivo Guadalajara - Atlas Guadalajara · Liga MX Femenil
 DESCRIPTION:Rakip raporu\, Atlas Guadalajara:\nhttps://womenfootballscoutin
  g.com/?lig=MXAP&bolum=rakip&takim=Atlas%20Guadalajara&karsi=Club%20Deporti
  vo%20Guadalajara&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor s

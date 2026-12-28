@@ -55,18 +55,19 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:ŽFK Mašinac - ZFK TSC Kanjiza · Super Liga Žene
-DESCRIPTION:Rakip raporu\, ZFK TSC Kanjiza:\nhttps://womenfootballscouting.
- com/?lig=SLZ&bolum=rakip&takim=ZFK%20TSC%20Kanjiza&karsi=%C5%BDFK%20Ma%C5%
- A1inac&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
- le gelir. Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=ZFK%20TSC%
- 20Kanjiza&karsi=%C5%BDFK%20Ma%C5%A1inac&dil=TR&ref=takvim
+SUMMARY:ŽFK Mašinac - ŽFK TSC Kanjiža · Super Liga Žene
+DESCRIPTION:Rakip raporu\, ŽFK TSC Kanjiža:\nhttps://womenfootballscoutin
+ g.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20TSC%20Kanji%C5%BEa&karsi=%C5%B
+ DFK%20Ma%C5%A1inac&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0TSC%20Kanji%C5%BEa&karsi=%C5%BDFK%20Ma%C5%A1inac&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:ŽFK Mašinac - ZFK TSC Kanjiza
+DESCRIPTION:ŽFK Mašinac - ŽFK TSC Kanjiža
 END:VALARM
 END:VEVENT
 END:VCALENDAR

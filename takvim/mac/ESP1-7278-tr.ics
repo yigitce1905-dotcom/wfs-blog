@@ -34,39 +34,39 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:RC Deportivo A Coruña - SD Éibar · Liga F
-DESCRIPTION:Rakip raporu\, SD Éibar:\nhttps://womenfootballscouting.com/?l
- ig=ESP1&bolum=rakip&takim=SD%20%C3%89ibar&karsi=RC%20Deportivo%20A%20Coru%
- C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
- le gelir. Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20%C3%
- 89ibar&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+SUMMARY:RC Deportivo A Coruña - SD Eibar · Liga F
+DESCRIPTION:Rakip raporu\, SD Eibar:\nhttps://womenfootballscouting.com/?li
+ g=ESP1&bolum=rakip&takim=SD%20Eibar&karsi=RC%20Deportivo%20A%20Coru%C3%B1a
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20Eiba
+ r&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:RC Deportivo A Coruña - SD Éibar
+DESCRIPTION:RC Deportivo A Coruña - SD Eibar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-7278-f-c-sevilla-rc-deportivo-a-coruna@womenfootballscouti
- ng.com
+UID:wfs-mac-esp1-7278-sevilla-fc-rc-deportivo-a-coruna@womenfootballscoutin
+ g.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:F.C. Sevilla - RC Deportivo A Coruña · Liga F
-DESCRIPTION:Rakip raporu\, F.C. Sevilla:\nhttps://womenfootballscouting.com
- /?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=RC%20Deportivo%20A%20Cor
- u%C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
- erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
- villa&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
+SUMMARY:Sevilla FC - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, Sevilla FC:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Sevilla%20FC&karsi=RC%20Deportivo%20A%20Coru%C3
+ %B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Sevilla%2
+ 0FC&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:F.C. Sevilla - RC Deportivo A Coruña
+DESCRIPTION:Sevilla FC - RC Deportivo A Coruña
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -287,27 +287,24 @@ DESCRIPTION:RC Deportivo A Coruña - Logroño United
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-7278-valencia-feminas-club-de-futbol-rc-deportivo-a-coruna
- @womenfootballscouting.com
+UID:wfs-mac-esp1-7278-valencia-cf-rc-deportivo-a-coruna@womenfootballscouti
+ ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:Valencia Féminas Club de Fútbol - RC Deportivo A Coruña · Lig
- a F
-DESCRIPTION:Rakip raporu\, Valencia Féminas Club de Fútbol:\nhttps://wome
- nfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%20F%C3%A9minas%
- 20Club%20de%20F%C3%BAtbol&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&re
- f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
- ünü değişebilir.\nWomen's Football Scouting
+SUMMARY:Valencia CF - RC Deportivo A Coruña · Liga F
+DESCRIPTION:Rakip raporu\, Valencia CF:\nhttps://womenfootballscouting.com/
+ ?lig=ESP1&bolum=rakip&takim=Valencia%20CF&karsi=RC%20Deportivo%20A%20Coru%
+ C3%B1a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Valencia%
- 20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&karsi=RC%20Deportivo%20A%20Coru%C
- 3%B1a&dil=TR&ref=takvim
+ 20CF&karsi=RC%20Deportivo%20A%20Coru%C3%B1a&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - RC Deportivo A Coruña
+DESCRIPTION:Valencia CF - RC Deportivo A Coruña
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

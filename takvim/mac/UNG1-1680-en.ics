@@ -7,24 +7,24 @@ X-WR-CALNAME:Pécsi Mecsek FC matches and opponent reports (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-ung1-1680-pecsi-mecsek-fc-mtk-hungaria@womenfootballscouting.co
+UID:wfs-mac-ung1-1680-pecsi-mecsek-fc-mtk-budapest@womenfootballscouting.co
  m
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Pécsi Mecsek FC - MTK Hungaria · Női NB I
-DESCRIPTION:Opponent report\, MTK Hungaria:\nhttps://womenfootballscouting.
- com/?lig=UNG1&bolum=rakip&takim=MTK%20Hungaria&karsi=P%C3%A9csi%20Mecsek%2
+SUMMARY:Pécsi Mecsek FC - MTK Budapest · Női NB I
+DESCRIPTION:Opponent report\, MTK Budapest:\nhttps://womenfootballscouting.
+ com/?lig=UNG1&bolum=rakip&takim=MTK%20Budapest&karsi=P%C3%A9csi%20Mecsek%2
  0FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
  test data. The match day may change.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=MTK%20Hun
- garia&karsi=P%C3%A9csi%20Mecsek%20FC&dil=EN&ref=takvim
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=MTK%20Bud
+ apest&karsi=P%C3%A9csi%20Mecsek%20FC&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Pécsi Mecsek FC - MTK Hungaria
+DESCRIPTION:Pécsi Mecsek FC - MTK Budapest
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

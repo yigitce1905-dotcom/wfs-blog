@@ -12,7 +12,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:Atlas Guadalajara - FC Juárez · Liga MX Femenil (Clausura)
+SUMMARY:Atlas Guadalajara - FC Juárez · Liga MX Femenil
 DESCRIPTION:Opponent report\, FC Juárez:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=FC%20Ju%C3%A1rez&karsi=Atlas%20Guadalajara&d
  il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
@@ -33,7 +33,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:Santos Laguna - Atlas Guadalajara · Liga MX Femenil (Clausura)
+SUMMARY:Santos Laguna - Atlas Guadalajara · Liga MX Femenil
 DESCRIPTION:Opponent report\, Santos Laguna:\nhttps://womenfootballscouting
  .com/?lig=MXAP&bolum=rakip&takim=Santos%20Laguna&karsi=Atlas%20Guadalajara
  &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
@@ -54,8 +54,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:Atlas Guadalajara - Club Atlético de San Luis · Liga MX Femenil (
- Clausura)
+SUMMARY:Atlas Guadalajara - Club Atlético de San Luis · Liga MX Femenil
 DESCRIPTION:Opponent report\, Club Atlético de San Luis:\nhttps://womenfoo
  tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20
  San%20Luis&karsi=Atlas%20Guadalajara&dil=EN&ref=takvim\n\nOpen the link be
@@ -77,7 +76,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:CF Pachuca - Atlas Guadalajara · Liga MX Femenil (Clausura)
+SUMMARY:CF Pachuca - Atlas Guadalajara · Liga MX Femenil
 DESCRIPTION:Opponent report\, CF Pachuca:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=CF%20Pachuca&karsi=Atlas%20Guadalajara&dil=E
  N&ref=takvim\n\nOpen the link before the match and you get the latest data
@@ -98,7 +97,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:Atlas Guadalajara - Club América · Liga MX Femenil (Clausura)
+SUMMARY:Atlas Guadalajara - Club América · Liga MX Femenil
 DESCRIPTION:Opponent report\, Club América:\nhttps://womenfootballscouting
  .com/?lig=MXAP&bolum=rakip&takim=Club%20Am%C3%A9rica&karsi=Atlas%20Guadala
  jara&dil=EN&ref=takvim\n\nOpen the link before the match and you get the l
@@ -119,7 +118,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:Club Puebla - Atlas Guadalajara · Liga MX Femenil (Clausura)
+SUMMARY:Club Puebla - Atlas Guadalajara · Liga MX Femenil
 DESCRIPTION:Opponent report\, Club Puebla:\nhttps://womenfootballscouting.c
  om/?lig=MXAP&bolum=rakip&takim=Club%20Puebla&karsi=Atlas%20Guadalajara&dil
  =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
@@ -139,18 +138,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:Club Leon - Atlas Guadalajara · Liga MX Femenil (Clausura)
-DESCRIPTION:Opponent report\, Club Leon:\nhttps://womenfootballscouting.com
- /?lig=MXAP&bolum=rakip&takim=Club%20Leon&karsi=Atlas%20Guadalajara&dil=EN&
- ref=takvim\n\nOpen the link before the match and you get the latest data
- . The match day may change.\nWomen's Football Scouting
+SUMMARY:Club León - Atlas Guadalajara · Liga MX Femenil
+DESCRIPTION:Opponent report\, Club León:\nhttps://womenfootballscouting.co
+ m/?lig=MXAP&bolum=rakip&takim=Club%20Le%C3%B3n&karsi=Atlas%20Guadalajara&d
+ il=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Le
- on&karsi=Atlas%20Guadalajara&dil=EN&ref=takvim
+ %C3%B3n&karsi=Atlas%20Guadalajara&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Club Leon - Atlas Guadalajara
+DESCRIPTION:Club León - Atlas Guadalajara
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -160,7 +159,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:Atlas Guadalajara - Pumas UNAM · Liga MX Femenil (Clausura)
+SUMMARY:Atlas Guadalajara - Pumas UNAM · Liga MX Femenil
 DESCRIPTION:Opponent report\, Pumas UNAM:\nhttps://womenfootballscouting.co
  m/?lig=MXAP&bolum=rakip&takim=Pumas%20UNAM&karsi=Atlas%20Guadalajara&dil=E
  N&ref=takvim\n\nOpen the link before the match and you get the latest data
@@ -181,7 +180,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-SUMMARY:Tigres de la UANL - Atlas Guadalajara · Liga MX Femenil (Clausura)
+SUMMARY:Tigres de la UANL - Atlas Guadalajara · Liga MX Femenil
 DESCRIPTION:Opponent report\, Tigres de la UANL:\nhttps://womenfootballscou
  ting.com/?lig=MXAP&bolum=rakip&takim=Tigres%20de%20la%20UANL&karsi=Atlas%2
  0Guadalajara&dil=EN&ref=takvim\n\nOpen the link before the match and you g
@@ -202,8 +201,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Atlas Guadalajara - Gallos Blancos de Querétaro · Liga MX Femeni
- l (Clausura)
+SUMMARY:Atlas Guadalajara - Gallos Blancos de Querétaro · Liga MX Femenil
 DESCRIPTION:Opponent report\, Gallos Blancos de Querétaro:\nhttps://womenf
  ootballscouting.com/?lig=MXAP&bolum=rakip&takim=Gallos%20Blancos%20de%20Qu
  er%C3%A9taro&karsi=Atlas%20Guadalajara&dil=EN&ref=takvim\n\nOpen the lin
@@ -225,7 +223,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-SUMMARY:Xolos Tijuana - Atlas Guadalajara · Liga MX Femenil (Clausura)
+SUMMARY:Xolos Tijuana - Atlas Guadalajara · Liga MX Femenil
 DESCRIPTION:Opponent report\, Xolos Tijuana:\nhttps://womenfootballscouting
  .com/?lig=MXAP&bolum=rakip&takim=Xolos%20Tijuana&karsi=Atlas%20Guadalajara
  &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
@@ -246,8 +244,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
-SUMMARY:Atlas Guadalajara - Rayados de Monterrey · Liga MX Femenil (Clausu
- ra)
+SUMMARY:Atlas Guadalajara - Rayados de Monterrey · Liga MX Femenil
 DESCRIPTION:Opponent report\, Rayados de Monterrey:\nhttps://womenfootballs
  couting.com/?lig=MXAP&bolum=rakip&takim=Rayados%20de%20Monterrey&karsi=Atl
  as%20Guadalajara&dil=EN&ref=takvim\n\nOpen the link before the match and y
@@ -269,7 +266,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:Atlas Guadalajara - Club Necaxa · Liga MX Femenil (Clausura)
+SUMMARY:Atlas Guadalajara - Club Necaxa · Liga MX Femenil
 DESCRIPTION:Opponent report\, Club Necaxa:\nhttps://womenfootballscouting.c
  om/?lig=MXAP&bolum=rakip&takim=Club%20Necaxa&karsi=Atlas%20Guadalajara&dil
  =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
@@ -290,8 +287,7 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:Club Deportivo Guadalajara - Atlas Guadalajara · Liga MX Femenil (
- Clausura)
+SUMMARY:Club Deportivo Guadalajara - Atlas Guadalajara · Liga MX Femenil
 DESCRIPTION:Opponent report\, Club Deportivo Guadalajara:\nhttps://womenfoo
  tballscouting.com/?lig=MXAP&bolum=rakip&takim=Club%20Deportivo%20Guadalaja
  ra&karsi=Atlas%20Guadalajara&dil=EN&ref=takvim\n\nOpen the link before th

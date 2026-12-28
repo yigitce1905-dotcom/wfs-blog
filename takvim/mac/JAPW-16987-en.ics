@@ -66,13 +66,13 @@ DESCRIPTION:RB Omiya Ardija Women - Sanfrecce Hiroshima Regina
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-16987-rb-omiya-ardija-women-jef-united-ichihara-chiba@wome
- nfootballscouting.com
+UID:wfs-mac-japw-16987-rb-omiya-ardija-women-jef-united-chiba@womenfootball
+ scouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:RB Omiya Ardija Women - JEF United Ichihara Chiba · WE League
+SUMMARY:RB Omiya Ardija Women - JEF United Chiba · WE League
 DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
  g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
  outing
@@ -81,7 +81,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:RB Omiya Ardija Women - JEF United Ichihara Chiba
+DESCRIPTION:RB Omiya Ardija Women - JEF United Chiba
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -163,13 +163,13 @@ DESCRIPTION:Cerezo Osaka - RB Omiya Ardija Women
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-16987-rb-omiya-ardija-women-ntv-beleza@womenfootballscouti
- ng.com
+UID:wfs-mac-japw-16987-rb-omiya-ardija-women-tokyo-verdy-beleza@womenfootba
+ llscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:RB Omiya Ardija Women - NTV Beleza · WE League
+SUMMARY:RB Omiya Ardija Women - Tokyo Verdy Beleza · WE League
 DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
  g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
  outing
@@ -178,7 +178,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:RB Omiya Ardija Women - NTV Beleza
+DESCRIPTION:RB Omiya Ardija Women - Tokyo Verdy Beleza
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -201,24 +201,24 @@ DESCRIPTION:Mynavi Sendai - RB Omiya Ardija Women
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-16987-urawa-reds-diamonds-rb-omiya-ardija-women@womenfootb
- allscouting.com
+UID:wfs-mac-japw-16987-urawa-reds-rb-omiya-ardija-women@womenfootballscouti
+ ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:Urawa Reds Diamonds - RB Omiya Ardija Women · WE League
-DESCRIPTION:Opponent report\, Urawa Reds Diamonds:\nhttps://womenfootballsc
- outing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=EN&ref=
- takvim\n\nOpen the link before the match and you get the latest data. Th
- e match day may change.\nWomen's Football Scouting
+SUMMARY:Urawa Reds - RB Omiya Ardija Women · WE League
+DESCRIPTION:Opponent report\, Urawa Reds:\nhttps://womenfootballscouting.co
+ m/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds&dil=EN&ref=takvim\n\nOpen the l
+ ink before the match and you get the latest data. The match day may change
+ .\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
- eds%20Diamonds&dil=EN&ref=takvim
+ eds&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Urawa Reds Diamonds - RB Omiya Ardija Women
+DESCRIPTION:Urawa Reds - RB Omiya Ardija Women
 END:VALARM
 END:VEVENT
 END:VCALENDAR

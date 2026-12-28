@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Fehervar FC maçları ve rakip raporları (WFS)
+X-WR-CALNAME:Fehérvár FC maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -12,18 +12,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Újpest FC - Fehervar FC · Női NB I
+SUMMARY:Újpest FC - Fehérvár FC · Női NB I
 DESCRIPTION:Rakip raporu\, Újpest FC:\nhttps://womenfootballscouting.com/?
- lig=UNG1&bolum=rakip&takim=%C3%9Ajpest%20FC&karsi=Fehervar%20FC&dil=TR&ref
- =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
- ünü değişebilir.\nWomen's Football Scouting
+ lig=UNG1&bolum=rakip&takim=%C3%9Ajpest%20FC&karsi=Feh%C3%A9rv%C3%A1r%20FC&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=%C3%9Ajpe
- st%20FC&karsi=Fehervar%20FC&dil=TR&ref=takvim
+ st%20FC&karsi=Feh%C3%A9rv%C3%A1r%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Újpest FC - Fehervar FC
+DESCRIPTION:Újpest FC - Fehérvár FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -33,18 +33,19 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:Fehervar FC - Ferencváros Budapest · Női NB I
+SUMMARY:Fehérvár FC - Ferencváros Budapest · Női NB I
 DESCRIPTION:Rakip raporu\, Ferencváros Budapest:\nhttps://womenfootballsco
  uting.com/?lig=UNG1&bolum=rakip&takim=Ferencv%C3%A1ros%20Budapest&karsi=Fe
- hervar%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
- rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ h%C3%A9rv%C3%A1r%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, ra
+ por son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scou
+ ting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Ferencv%C
- 3%A1ros%20Budapest&karsi=Fehervar%20FC&dil=TR&ref=takvim
+ 3%A1ros%20Budapest&karsi=Feh%C3%A9rv%C3%A1r%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Fehervar FC - Ferencváros Budapest
+DESCRIPTION:Fehérvár FC - Ferencváros Budapest
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -53,38 +54,40 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:Diósgyöri VTK - Fehervar FC · Női NB I
-DESCRIPTION:Rakip raporu\, Diósgyöri VTK:\nhttps://womenfootballscouting.
- com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C3%B6ri%20VTK&karsi=Fehervar%2
- 0FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
- e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Diósgyőri VTK - Fehérvár FC · Női NB I
+DESCRIPTION:Rakip raporu\, Diósgyőri VTK:\nhttps://womenfootballscouting.
+ com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C5%91ri%20VTK&karsi=Feh%C3%A9r
+ v%C3%A1r%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3s
- gy%C3%B6ri%20VTK&karsi=Fehervar%20FC&dil=TR&ref=takvim
+ gy%C5%91ri%20VTK&karsi=Feh%C3%A9rv%C3%A1r%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Diósgyöri VTK - Fehervar FC
+DESCRIPTION:Diósgyőri VTK - Fehérvár FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-9109-fehervar-fc-puskas-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-9109-fehervar-fc-puskas-akademia-fc@womenfootballscouting.
+ com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Fehervar FC - Puskas FC · Női NB I
-DESCRIPTION:Rakip raporu\, Puskas FC:\nhttps://womenfootballscouting.com/?l
- ig=UNG1&bolum=rakip&takim=Puskas%20FC&karsi=Fehervar%20FC&dil=TR&ref=takvi
- m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
- eğişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Puskas%20
- FC&karsi=Fehervar%20FC&dil=TR&ref=takvim
+SUMMARY:Fehérvár FC - Puskás Akadémia FC · Női NB I
+DESCRIPTION:Rakip raporu\, Puskás Akadémia FC:\nhttps://womenfootballscou
+ ting.com/?lig=UNG1&bolum=rakip&takim=Pusk%C3%A1s%20Akad%C3%A9mia%20FC&kars
+ i=Feh%C3%A9rv%C3%A1r%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Pusk%C3%A
+ 1s%20Akad%C3%A9mia%20FC&karsi=Feh%C3%A9rv%C3%A1r%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Fehervar FC - Puskas FC
+DESCRIPTION:Fehérvár FC - Puskás Akadémia FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -93,18 +96,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Honvéd FC - Fehervar FC · Női NB I
+SUMMARY:Honvéd FC - Fehérvár FC · Női NB I
 DESCRIPTION:Rakip raporu\, Honvéd FC:\nhttps://womenfootballscouting.com/?
- lig=UNG1&bolum=rakip&takim=Honv%C3%A9d%20FC&karsi=Fehervar%20FC&dil=TR&ref
- =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
- ünü değişebilir.\nWomen's Football Scouting
+ lig=UNG1&bolum=rakip&takim=Honv%C3%A9d%20FC&karsi=Feh%C3%A9rv%C3%A1r%20FC&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Honv%C3%A
- 9d%20FC&karsi=Fehervar%20FC&dil=TR&ref=takvim
+ 9d%20FC&karsi=Feh%C3%A9rv%C3%A1r%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Honvéd FC - Fehervar FC
+DESCRIPTION:Honvéd FC - Fehérvár FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -113,18 +116,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:Fehervar FC - Taksony SE · Női NB I
+SUMMARY:Fehérvár FC - Taksony SE · Női NB I
 DESCRIPTION:Rakip raporu\, Taksony SE:\nhttps://womenfootballscouting.com/?
- lig=UNG1&bolum=rakip&takim=Taksony%20SE&karsi=Fehervar%20FC&dil=TR&ref=tak
- vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
+ lig=UNG1&bolum=rakip&takim=Taksony%20SE&karsi=Feh%C3%A9rv%C3%A1r%20FC&dil=
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Taksony%2
- 0SE&karsi=Fehervar%20FC&dil=TR&ref=takvim
+ 0SE&karsi=Feh%C3%A9rv%C3%A1r%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Fehervar FC - Taksony SE
+DESCRIPTION:Fehérvár FC - Taksony SE
 END:VALARM
 END:VEVENT
 END:VCALENDAR

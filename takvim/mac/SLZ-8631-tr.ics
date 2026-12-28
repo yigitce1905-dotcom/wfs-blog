@@ -30,24 +30,25 @@ DESCRIPTION:ŽFK Radnički 1923 Kragujevac - ŽFK Vojvodina
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-slz-8631-zfk-vojvodina-zfk-spartak-jaffa@womenfootballscouting.
- com
+UID:wfs-mac-slz-8631-zfk-vojvodina-zfk-spartak-subotica@womenfootballscouti
+ ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:ŽFK Vojvodina - ZFK Spartak Jaffa · Super Liga Žene
-DESCRIPTION:Rakip raporu\, ZFK Spartak Jaffa:\nhttps://womenfootballscoutin
- g.com/?lig=SLZ&bolum=rakip&takim=ZFK%20Spartak%20Jaffa&karsi=%C5%BDFK%20Vo
- jvodina&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
- rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=ZFK%20Spar
- tak%20Jaffa&karsi=%C5%BDFK%20Vojvodina&dil=TR&ref=takvim
+SUMMARY:ŽFK Vojvodina - ŽFK Spartak Subotica · Super Liga Žene
+DESCRIPTION:Rakip raporu\, ŽFK Spartak Subotica:\nhttps://womenfootballsco
+ uting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20Spartak%20Subotica&karsi=%
+ C5%BDFK%20Vojvodina&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0Spartak%20Subotica&karsi=%C5%BDFK%20Vojvodina&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:ŽFK Vojvodina - ZFK Spartak Jaffa
+DESCRIPTION:ŽFK Vojvodina - ŽFK Spartak Subotica
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

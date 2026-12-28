@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Carl Zeiss Jena maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl2-6695-fc-carl-zeiss-jena-fc-ingolstadt-04@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:FC Carl Zeiss Jena - FC Ingolstadt 04 · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, FC Ingolstadt 04:\nhttps://womenfootballscouting
+ .com/?lig=BL2&bolum=rakip&takim=FC%20Ingolstadt%2004&karsi=FC%20Carl%20Zei
+ ss%20Jena&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=FC%20Ingol
+ stadt%2004&karsi=FC%20Carl%20Zeiss%20Jena&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Carl Zeiss Jena - FC Ingolstadt 04
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl2-6695-turbine-potsdam-fc-carl-zeiss-jena@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Turbine Potsdam - FC Carl Zeiss Jena · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Turbine Potsdam:\nhttps://womenfootballscouting.
+ com/?lig=BL2&bolum=rakip&takim=Turbine%20Potsdam&karsi=FC%20Carl%20Zeiss%2
+ 0Jena&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=Turbine%20
+ Potsdam&karsi=FC%20Carl%20Zeiss%20Jena&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Turbine Potsdam - FC Carl Zeiss Jena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

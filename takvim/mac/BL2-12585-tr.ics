@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hertha BSC Berlin maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl2-12585-hertha-bsc-berlin-vfl-bochum@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Hertha BSC Berlin - VfL Bochum · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, VfL Bochum:\nhttps://womenfootballscouting.com/?
+ lig=BL2&bolum=rakip&takim=VfL%20Bochum&karsi=Hertha%20BSC%20Berlin&dil=TR&
+ ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=VfL%20Boch
+ um&karsi=Hertha%20BSC%20Berlin&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hertha BSC Berlin - VfL Bochum
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl2-12585-hertha-bsc-berlin-turbine-potsdam@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Hertha BSC Berlin - Turbine Potsdam · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, Turbine Potsdam:\nhttps://womenfootballscouting.
+ com/?lig=BL2&bolum=rakip&takim=Turbine%20Potsdam&karsi=Hertha%20BSC%20Berl
+ in&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=Turbine%20
+ Potsdam&karsi=Hertha%20BSC%20Berlin&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Hertha BSC Berlin - Turbine Potsdam
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl2-12585-fc-ingolstadt-04-hertha-bsc-berlin@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:FC Ingolstadt 04 - Hertha BSC Berlin · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, FC Ingolstadt 04:\nhttps://womenfootballscouting
+ .com/?lig=BL2&bolum=rakip&takim=FC%20Ingolstadt%2004&karsi=Hertha%20BSC%20
+ Berlin&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veriler
+ le gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=FC%20Ingol
+ stadt%2004&karsi=Hertha%20BSC%20Berlin&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Ingolstadt 04 - Hertha BSC Berlin
+END:VALARM
+END:VEVENT
+END:VCALENDAR

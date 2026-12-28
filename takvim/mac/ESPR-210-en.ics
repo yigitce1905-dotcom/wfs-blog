@@ -1,0 +1,314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Levante UD matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-real-madrid-b-levante-ud@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Real Madrid B - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, Real Madrid B:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Real%20Madrid%20B&karsi=Levante%20UD&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Ma
+ drid%20B&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Madrid B - Levante UD
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-levante-ud-ca-osasuna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Levante UD - CA Osasuna · Primera Federación
+DESCRIPTION:Opponent report\, CA Osasuna:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=CA%20Osasuna&karsi=Levante%20UD&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CA%20Osas
+ una&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - CA Osasuna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-cd-tenerife-femenino-b-levante-ud@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:CD Tenerife Femenino B - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, CD Tenerife Femenino B:\nhttps://womenfootbal
+ lscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tenerife%20Femenino%20B&kar
+ si=Levante%20UD&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino%20B&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Tenerife Femenino B - Levante UD
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-levante-ud-atletico-madrid-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Levante UD - Atlético Madrid B · Primera Federación
+DESCRIPTION:Opponent report\, Atlético Madrid B:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9tico%20Madrid%20B&karsi=Lev
+ ante%20UD&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9
+ tico%20Madrid%20B&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - Atlético Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-real-union-de-tenerife-levante-ud@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Real Unión de Tenerife - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, Real Unión de Tenerife:\nhttps://womenfootba
+ llscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Uni%C3%B3n%20de%20Teneri
+ fe&karsi=Levante%20UD&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Un
+ i%C3%B3n%20de%20Tenerife&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Unión de Tenerife - Levante UD
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-levante-ud-cd-alba-femenino@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Levante UD - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, CD Alba Femenino:\nhttps://womenfootballscout
+ ing.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba%20Femenino&karsi=Levante%20U
+ D&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba
+ %20Femenino&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-athletic-bilbao-ii-levante-ud@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Athletic Bilbao II - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, Athletic Bilbao II:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Athletic%20Bilbao%20II&karsi=Levante
+ %20UD&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Athletic%
+ 20Bilbao%20II&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Athletic Bilbao II - Levante UD
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-levante-ud-real-sociedad-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Levante UD - Real Sociedad B · Primera Federación
+DESCRIPTION:Opponent report\, Real Sociedad B:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=Real%20Sociedad%20B&karsi=Levante%20UD&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20So
+ ciedad%20B&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-levante-ud-real-madrid-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Levante UD - Real Madrid B · Primera Federación
+DESCRIPTION:Opponent report\, Real Madrid B:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Real%20Madrid%20B&karsi=Levante%20UD&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Ma
+ drid%20B&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - Real Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-villarreal-cf-levante-ud@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Villarreal CF - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, Villarreal CF:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Villarreal%20CF&karsi=Levante%20UD&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Villarrea
+ l%20CF&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Villarreal CF - Levante UD
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-cp-cacereno-levante-ud@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:CP Cacereño - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, CP Cacereño:\nhttps://womenfootballscouting.
+ com/?lig=ESPR&bolum=rakip&takim=CP%20Cacere%C3%B1o&karsi=Levante%20UD&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CP%20Cace
+ re%C3%B1o&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CP Cacereño - Levante UD
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-levante-ud-alhama-cf@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Levante UD - Alhama CF · Primera Federación
+DESCRIPTION:Opponent report\, Alhama CF:\nhttps://womenfootballscouting.com
+ /?lig=ESPR&bolum=rakip&takim=Alhama%20CF&karsi=Levante%20UD&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The mat
+ ch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Alhama%20
+ CF&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - Alhama CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-sport-extremadura-levante-ud@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sport Extremadura - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, Sport Extremadura:\nhttps://womenfootballscou
+ ting.com/?lig=ESPR&bolum=rakip&takim=Sport%20Extremadura&karsi=Levante%20U
+ D&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Sport%20E
+ xtremadura&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sport Extremadura - Levante UD
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-levante-ud-fc-barcelona-ii@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Levante UD - FC Barcelona II · Primera Federación
+DESCRIPTION:Opponent report\, FC Barcelona II:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=FC%20Barcelona%20II&karsi=Levante%20UD&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=FC%20Barc
+ elona%20II&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - FC Barcelona II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-210-ca-osasuna-levante-ud@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:CA Osasuna - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, CA Osasuna:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=CA%20Osasuna&karsi=Levante%20UD&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CA%20Osas
+ una&karsi=Levante%20UD&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - Levante UD
+END:VALARM
+END:VEVENT
+END:VCALENDAR

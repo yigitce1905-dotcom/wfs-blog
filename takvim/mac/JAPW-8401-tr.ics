@@ -7,24 +7,24 @@ X-WR-CALNAME:Sanfrecce Hiroshima Regina maçları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-japw-8401-sanfrecce-hiroshima-regina-urawa-reds-diamonds@womenf
- ootballscouting.com
+UID:wfs-mac-japw-8401-sanfrecce-hiroshima-regina-urawa-reds@womenfootballsc
+ outing.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:Sanfrecce Hiroshima Regina - Urawa Reds Diamonds · WE League
-DESCRIPTION:Rakip raporu\, Urawa Reds Diamonds:\nhttps://womenfootballscout
- ing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=TR&ref=tak
- vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
+SUMMARY:Sanfrecce Hiroshima Regina - Urawa Reds · WE League
+DESCRIPTION:Rakip raporu\, Urawa Reds:\nhttps://womenfootballscouting.com/?
+ lig=JAPW&bolum=rakip&takim=Urawa%20Reds&dil=TR&ref=takvim\n\nLinki maçta
+ n önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWo
+ men's Football Scouting
 URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
- eds%20Diamonds&dil=TR&ref=takvim
+ eds&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Sanfrecce Hiroshima Regina - Urawa Reds Diamonds
+DESCRIPTION:Sanfrecce Hiroshima Regina - Urawa Reds
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -104,13 +104,13 @@ DESCRIPTION:Mynavi Sendai - Sanfrecce Hiroshima Regina
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-8401-jef-united-ichihara-chiba-sanfrecce-hiroshima-regina@
- womenfootballscouting.com
+UID:wfs-mac-japw-8401-jef-united-chiba-sanfrecce-hiroshima-regina@womenfoot
+ ballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:JEF United Ichihara Chiba - Sanfrecce Hiroshima Regina · WE League
+SUMMARY:JEF United Chiba - Sanfrecce Hiroshima Regina · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -119,7 +119,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:JEF United Ichihara Chiba - Sanfrecce Hiroshima Regina
+DESCRIPTION:JEF United Chiba - Sanfrecce Hiroshima Regina
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -184,13 +184,13 @@ DESCRIPTION:Nojima Stella Kanagawa - Sanfrecce Hiroshima Regina
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-8401-ntv-beleza-sanfrecce-hiroshima-regina@womenfootballsc
- outing.com
+UID:wfs-mac-japw-8401-tokyo-verdy-beleza-sanfrecce-hiroshima-regina@womenfo
+ otballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:NTV Beleza - Sanfrecce Hiroshima Regina · WE League
+SUMMARY:Tokyo Verdy Beleza - Sanfrecce Hiroshima Regina · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -199,7 +199,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:NTV Beleza - Sanfrecce Hiroshima Regina
+DESCRIPTION:Tokyo Verdy Beleza - Sanfrecce Hiroshima Regina
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

@@ -26,13 +26,13 @@ DESCRIPTION:Cerezo Osaka - AC Nagano Parceiro
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-2263-ntv-beleza-ac-nagano-parceiro@womenfootballscouting.c
- om
+UID:wfs-mac-japw-2263-tokyo-verdy-beleza-ac-nagano-parceiro@womenfootballsc
+ outing.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:NTV Beleza - AC Nagano Parceiro · WE League
+SUMMARY:Tokyo Verdy Beleza - AC Nagano Parceiro · WE League
 DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
  g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
  outing
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:NTV Beleza - AC Nagano Parceiro
+DESCRIPTION:Tokyo Verdy Beleza - AC Nagano Parceiro
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -124,13 +124,13 @@ DESCRIPTION:RB Omiya Ardija Women - AC Nagano Parceiro
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-2263-ac-nagano-parceiro-jef-united-ichihara-chiba@womenfoo
- tballscouting.com
+UID:wfs-mac-japw-2263-ac-nagano-parceiro-jef-united-chiba@womenfootballscou
+ ting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:AC Nagano Parceiro - JEF United Ichihara Chiba · WE League
+SUMMARY:AC Nagano Parceiro - JEF United Chiba · WE League
 DESCRIPTION:WE League\, league page:\nhttps://womenfootballscouting.com/?li
  g=JAPW&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Football Sc
  outing
@@ -139,7 +139,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:AC Nagano Parceiro - JEF United Ichihara Chiba
+DESCRIPTION:AC Nagano Parceiro - JEF United Chiba
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -162,25 +162,24 @@ DESCRIPTION:AC Nagano Parceiro - Sanfrecce Hiroshima Regina
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-2263-urawa-reds-diamonds-ac-nagano-parceiro@womenfootballs
- couting.com
+UID:wfs-mac-japw-2263-urawa-reds-ac-nagano-parceiro@womenfootballscouting.c
+ om
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:Urawa Reds Diamonds - AC Nagano Parceiro · WE League
-DESCRIPTION:Opponent report\, Urawa Reds Diamonds:\nhttps://womenfootballsc
- outing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&karsi=AC%20
- Nagano%20Parceiro&dil=EN&ref=takvim\n\nOpen the link before the match an
- d you get the latest data. The match day may change.\nWomen's Football Sco
- uting
+SUMMARY:Urawa Reds - AC Nagano Parceiro · WE League
+DESCRIPTION:Opponent report\, Urawa Reds:\nhttps://womenfootballscouting.co
+ m/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds&karsi=AC%20Nagano%20Parceiro&di
+ l=EN&ref=takvim\n\nOpen the link before the match and you get the latest d
+ ata. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
- eds%20Diamonds&karsi=AC%20Nagano%20Parceiro&dil=EN&ref=takvim
+ eds&karsi=AC%20Nagano%20Parceiro&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Urawa Reds Diamonds - AC Nagano Parceiro
+DESCRIPTION:Urawa Reds - AC Nagano Parceiro
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

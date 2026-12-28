@@ -3,131 +3,133 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Szent Mihaly KFT maçları ve rakip raporları (WFS)
+X-WR-CALNAME:Szent Mihály FC maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-ung1-7166-gyori-eto-fc-szent-mihaly-kft@womenfootballscouting.c
- om
+UID:wfs-mac-ung1-7166-gyori-eto-fc-szent-mihaly-fc@womenfootballscouting.co
+ m
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Győri ETO FC - Szent Mihaly KFT · Női NB I
+SUMMARY:Győri ETO FC - Szent Mihály FC · Női NB I
 DESCRIPTION:Rakip raporu\, Győri ETO FC:\nhttps://womenfootballscouting.co
- m/?lig=UNG1&bolum=rakip&takim=Gy%C5%91ri%20ETO%20FC&karsi=Szent%20Mihaly%2
- 0KFT&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
- e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ m/?lig=UNG1&bolum=rakip&takim=Gy%C5%91ri%20ETO%20FC&karsi=Szent%20Mih%C3%A
+ 1ly%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veril
+ erle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Gy%C5%91r
- i%20ETO%20FC&karsi=Szent%20Mihaly%20KFT&dil=TR&ref=takvim
+ i%20ETO%20FC&karsi=Szent%20Mih%C3%A1ly%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Győri ETO FC - Szent Mihaly KFT
+DESCRIPTION:Győri ETO FC - Szent Mihály FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-7166-szent-mihaly-kft-ujpest-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-7166-szent-mihaly-fc-ujpest-fc@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:Szent Mihaly KFT - Újpest FC · Női NB I
+SUMMARY:Szent Mihály FC - Újpest FC · Női NB I
 DESCRIPTION:Rakip raporu\, Újpest FC:\nhttps://womenfootballscouting.com/?
- lig=UNG1&bolum=rakip&takim=%C3%9Ajpest%20FC&karsi=Szent%20Mihaly%20KFT&dil
- =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
- . Maç günü değişebilir.\nWomen's Football Scouting
+ lig=UNG1&bolum=rakip&takim=%C3%9Ajpest%20FC&karsi=Szent%20Mih%C3%A1ly%20FC
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=%C3%9Ajpe
- st%20FC&karsi=Szent%20Mihaly%20KFT&dil=TR&ref=takvim
+ st%20FC&karsi=Szent%20Mih%C3%A1ly%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Szent Mihaly KFT - Újpest FC
+DESCRIPTION:Szent Mihály FC - Újpest FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-7166-ferencvaros-budapest-szent-mihaly-kft@womenfootballsc
- outing.com
+UID:wfs-mac-ung1-7166-ferencvaros-budapest-szent-mihaly-fc@womenfootballsco
+ uting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:Ferencváros Budapest - Szent Mihaly KFT · Női NB I
+SUMMARY:Ferencváros Budapest - Szent Mihály FC · Női NB I
 DESCRIPTION:Rakip raporu\, Ferencváros Budapest:\nhttps://womenfootballsco
  uting.com/?lig=UNG1&bolum=rakip&takim=Ferencv%C3%A1ros%20Budapest&karsi=Sz
- ent%20Mihaly%20KFT&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
- r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
- ng
+ ent%20Mih%C3%A1ly%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, r
+ apor son verilerle gelir. Maç günü değişebilir.\nWomen's Football Sco
+ uting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Ferencv%C
- 3%A1ros%20Budapest&karsi=Szent%20Mihaly%20KFT&dil=TR&ref=takvim
+ 3%A1ros%20Budapest&karsi=Szent%20Mih%C3%A1ly%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Ferencváros Budapest - Szent Mihaly KFT
+DESCRIPTION:Ferencváros Budapest - Szent Mihály FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-7166-szent-mihaly-kft-diosgyori-vtk@womenfootballscouting.
- com
+UID:wfs-mac-ung1-7166-szent-mihaly-fc-diosgyori-vtk@womenfootballscouting.c
+ om
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Szent Mihaly KFT - Diósgyöri VTK · Női NB I
-DESCRIPTION:Rakip raporu\, Diósgyöri VTK:\nhttps://womenfootballscouting.
- com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C3%B6ri%20VTK&karsi=Szent%20Mi
- haly%20KFT&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ver
- ilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Szent Mihály FC - Diósgyőri VTK · Női NB I
+DESCRIPTION:Rakip raporu\, Diósgyőri VTK:\nhttps://womenfootballscouting.
+ com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3sgy%C5%91ri%20VTK&karsi=Szent%20Mi
+ h%C3%A1ly%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Di%C3%B3s
- gy%C3%B6ri%20VTK&karsi=Szent%20Mihaly%20KFT&dil=TR&ref=takvim
+ gy%C5%91ri%20VTK&karsi=Szent%20Mih%C3%A1ly%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Szent Mihaly KFT - Diósgyöri VTK
+DESCRIPTION:Szent Mihály FC - Diósgyőri VTK
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-7166-szent-mihaly-kft-puskas-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-7166-szent-mihaly-fc-puskas-akademia-fc@womenfootballscout
+ ing.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Szent Mihaly KFT - Puskas FC · Női NB I
-DESCRIPTION:Rakip raporu\, Puskas FC:\nhttps://womenfootballscouting.com/?l
- ig=UNG1&bolum=rakip&takim=Puskas%20FC&karsi=Szent%20Mihaly%20KFT&dil=TR&re
- f=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
- ünü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Puskas%20
- FC&karsi=Szent%20Mihaly%20KFT&dil=TR&ref=takvim
+SUMMARY:Szent Mihály FC - Puskás Akadémia FC · Női NB I
+DESCRIPTION:Rakip raporu\, Puskás Akadémia FC:\nhttps://womenfootballscou
+ ting.com/?lig=UNG1&bolum=rakip&takim=Pusk%C3%A1s%20Akad%C3%A9mia%20FC&kars
+ i=Szent%20Mih%C3%A1ly%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Pusk%C3%A
+ 1s%20Akad%C3%A9mia%20FC&karsi=Szent%20Mih%C3%A1ly%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Szent Mihaly KFT - Puskas FC
+DESCRIPTION:Szent Mihály FC - Puskás Akadémia FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-7166-szent-mihaly-kft-honved-fc@womenfootballscouting.com
+UID:wfs-mac-ung1-7166-szent-mihaly-fc-honved-fc@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:Szent Mihaly KFT - Honvéd FC · Női NB I
+SUMMARY:Szent Mihály FC - Honvéd FC · Női NB I
 DESCRIPTION:Rakip raporu\, Honvéd FC:\nhttps://womenfootballscouting.com/?
- lig=UNG1&bolum=rakip&takim=Honv%C3%A9d%20FC&karsi=Szent%20Mihaly%20KFT&dil
- =TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
- . Maç günü değişebilir.\nWomen's Football Scouting
+ lig=UNG1&bolum=rakip&takim=Honv%C3%A9d%20FC&karsi=Szent%20Mih%C3%A1ly%20FC
+ &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
+ ir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Honv%C3%A
- 9d%20FC&karsi=Szent%20Mihaly%20KFT&dil=TR&ref=takvim
+ 9d%20FC&karsi=Szent%20Mih%C3%A1ly%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Szent Mihaly KFT - Honvéd FC
+DESCRIPTION:Szent Mihály FC - Honvéd FC
 END:VALARM
 END:VEVENT
 END:VCALENDAR

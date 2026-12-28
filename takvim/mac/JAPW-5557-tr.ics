@@ -104,24 +104,24 @@ DESCRIPTION:Nojima Stella Kanagawa - Cerezo Osaka
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-5557-nojima-stella-kanagawa-urawa-reds-diamonds@womenfootb
- allscouting.com
+UID:wfs-mac-japw-5557-nojima-stella-kanagawa-urawa-reds@womenfootballscouti
+ ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Nojima Stella Kanagawa - Urawa Reds Diamonds · WE League
-DESCRIPTION:Rakip raporu\, Urawa Reds Diamonds:\nhttps://womenfootballscout
- ing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=TR&ref=tak
- vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
+SUMMARY:Nojima Stella Kanagawa - Urawa Reds · WE League
+DESCRIPTION:Rakip raporu\, Urawa Reds:\nhttps://womenfootballscouting.com/?
+ lig=JAPW&bolum=rakip&takim=Urawa%20Reds&dil=TR&ref=takvim\n\nLinki maçta
+ n önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWo
+ men's Football Scouting
 URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
- eds%20Diamonds&dil=TR&ref=takvim
+ eds&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Nojima Stella Kanagawa - Urawa Reds Diamonds
+DESCRIPTION:Nojima Stella Kanagawa - Urawa Reds
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -184,13 +184,13 @@ DESCRIPTION:Nojima Stella Kanagawa - Sanfrecce Hiroshima Regina
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-5557-nojima-stella-kanagawa-jef-united-ichihara-chiba@wome
- nfootballscouting.com
+UID:wfs-mac-japw-5557-nojima-stella-kanagawa-jef-united-chiba@womenfootball
+ scouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:Nojima Stella Kanagawa - JEF United Ichihara Chiba · WE League
+SUMMARY:Nojima Stella Kanagawa - JEF United Chiba · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -199,17 +199,17 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Nojima Stella Kanagawa - JEF United Ichihara Chiba
+DESCRIPTION:Nojima Stella Kanagawa - JEF United Chiba
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-5557-ntv-beleza-nojima-stella-kanagawa@womenfootballscouti
- ng.com
+UID:wfs-mac-japw-5557-tokyo-verdy-beleza-nojima-stella-kanagawa@womenfootba
+ llscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:NTV Beleza - Nojima Stella Kanagawa · WE League
+SUMMARY:Tokyo Verdy Beleza - Nojima Stella Kanagawa · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -218,7 +218,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:NTV Beleza - Nojima Stella Kanagawa
+DESCRIPTION:Tokyo Verdy Beleza - Nojima Stella Kanagawa
 END:VALARM
 END:VEVENT
 END:VCALENDAR

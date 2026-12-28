@@ -3,380 +3,336 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Valencia Féminas Club de Fútbol maçları ve rakip raporlar
- ı (WFS)
+X-WR-CALNAME:Valencia CF maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-f-c-sevilla-valencia-feminas-club-de-futbol@womenfoot
- ballscouting.com
+UID:wfs-mac-esp1-1143-sevilla-fc-valencia-cf@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:F.C. Sevilla - Valencia Féminas Club de Fútbol · Liga F
-DESCRIPTION:Rakip raporu\, F.C. Sevilla:\nhttps://womenfootballscouting.com
- /?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=Valencia%20F%C3%A9minas%
- 20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçtan önce açın
- \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
- villa&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=t
- akvim
+SUMMARY:Sevilla FC - Valencia CF · Liga F
+DESCRIPTION:Rakip raporu\, Sevilla FC:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Sevilla%20FC&karsi=Valencia%20CF&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Sevilla%2
+ 0FC&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:F.C. Sevilla - Valencia Féminas Club de Fútbol
+DESCRIPTION:Sevilla FC - Valencia CF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-valencia-feminas-club-de-futbol-real-madrid@womenfoot
- ballscouting.com
+UID:wfs-mac-esp1-1143-valencia-cf-real-madrid@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Valencia Féminas Club de Fútbol - Real Madrid · Liga F
+SUMMARY:Valencia CF - Real Madrid · Liga F
 DESCRIPTION:Rakip raporu\, Real Madrid:\nhttps://womenfootballscouting.com/
- ?lig=ESP1&bolum=rakip&takim=Real%20Madrid&karsi=Valencia%20F%C3%A9minas%20
- Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçtan önce açın
- \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
+ ?lig=ESP1&bolum=rakip&takim=Real%20Madrid&karsi=Valencia%20CF&dil=TR&ref=t
+ akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20Ma
- drid&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=ta
- kvim
+ drid&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - Real Madrid
+DESCRIPTION:Valencia CF - Real Madrid
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-sd-eibar-valencia-feminas-club-de-futbol@womenfootbal
- lscouting.com
+UID:wfs-mac-esp1-1143-sd-eibar-valencia-cf@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:SD Éibar - Valencia Féminas Club de Fútbol · Liga F
-DESCRIPTION:Rakip raporu\, SD Éibar:\nhttps://womenfootballscouting.com/?l
- ig=ESP1&bolum=rakip&takim=SD%20%C3%89ibar&karsi=Valencia%20F%C3%A9minas%20
- Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçtan önce açın
- \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20%C3%
- 89ibar&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=
- takvim
+SUMMARY:SD Eibar - Valencia CF · Liga F
+DESCRIPTION:Rakip raporu\, SD Eibar:\nhttps://womenfootballscouting.com/?li
+ g=ESP1&bolum=rakip&takim=SD%20Eibar&karsi=Valencia%20CF&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=SD%20Eiba
+ r&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:SD Éibar - Valencia Féminas Club de Fútbol
+DESCRIPTION:SD Eibar - Valencia CF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-valencia-feminas-club-de-futbol-athletic-bilbao@women
- footballscouting.com
+UID:wfs-mac-esp1-1143-valencia-cf-athletic-bilbao@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:Valencia Féminas Club de Fútbol - Athletic Bilbao · Liga F
+SUMMARY:Valencia CF - Athletic Bilbao · Liga F
 DESCRIPTION:Rakip raporu\, Athletic Bilbao:\nhttps://womenfootballscouting.
- com/?lig=ESP1&bolum=rakip&takim=Athletic%20Bilbao&karsi=Valencia%20F%C3%A9
- minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçtan önce a
- çın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Foo
- tball Scouting
+ com/?lig=ESP1&bolum=rakip&takim=Athletic%20Bilbao&karsi=Valencia%20CF&dil=
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Athletic%
- 20Bilbao&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&re
- f=takvim
+ 20Bilbao&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - Athletic Bilbao
+DESCRIPTION:Valencia CF - Athletic Bilbao
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-valencia-feminas-club-de-futbol-deportivo-alaves-glor
- iosas@womenfootballscouting.com
+UID:wfs-mac-esp1-1143-valencia-cf-deportivo-alaves-gloriosas@womenfootballs
+ couting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:Valencia Féminas Club de Fútbol - Deportivo Alavés Gloriosa
- s · Liga F
+SUMMARY:Valencia CF - Deportivo Alavés Gloriosas · Liga F
 DESCRIPTION:Rakip raporu\, Deportivo Alavés Gloriosas:\nhttps://womenfootb
  allscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo%20Alav%C3%A9s%20Glor
- iosas&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=t
- akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
+ iosas&karsi=Valencia%20CF&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Deportivo
- %20Alav%C3%A9s%20Gloriosas&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C
- 3%BAtbol&dil=TR&ref=takvim
+ %20Alav%C3%A9s%20Gloriosas&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - Deportivo Alavés Gloriosas
+DESCRIPTION:Valencia CF - Deportivo Alavés Gloriosas
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-cd-tenerife-femenino-valencia-feminas-club-de-futbol@
- womenfootballscouting.com
+UID:wfs-mac-esp1-1143-cd-tenerife-femenino-valencia-cf@womenfootballscoutin
+ g.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:CD Tenerife Femenino - Valencia Féminas Club de Fútbol · Liga F
+SUMMARY:CD Tenerife Femenino - Valencia CF · Liga F
 DESCRIPTION:Rakip raporu\, CD Tenerife Femenino:\nhttps://womenfootballscou
  ting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tenerife%20Femenino&karsi=Valenc
- ia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki ma
- çtan önce açın\, rapor son verilerle gelir. Maç günü değişebilir.
- \nWomen's Football Scouting
+ ia%20CF&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=CD%20Tene
- rife%20Femenino&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&di
- l=TR&ref=takvim
+ rife%20Femenino&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:CD Tenerife Femenino - Valencia Féminas Club de Fútbol
+DESCRIPTION:CD Tenerife Femenino - Valencia CF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-valencia-feminas-club-de-futbol-rcd-espanyol-barcelon
- a@womenfootballscouting.com
+UID:wfs-mac-esp1-1143-valencia-cf-rcd-espanyol-barcelona@womenfootballscout
+ ing.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Valencia Féminas Club de Fútbol - RCD Espanyol Barcelona · Lig
- a F
+SUMMARY:Valencia CF - RCD Espanyol Barcelona · Liga F
 DESCRIPTION:Rakip raporu\, RCD Espanyol Barcelona:\nhttps://womenfootballsc
  outing.com/?lig=ESP1&bolum=rakip&takim=RCD%20Espanyol%20Barcelona&karsi=Va
- lencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLink
- i maçtan önce açın\, rapor son verilerle gelir. Maç günü değişebi
- lir.\nWomen's Football Scouting
+ lencia%20CF&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RCD%20Esp
- anyol%20Barcelona&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&
- dil=TR&ref=takvim
+ anyol%20Barcelona&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - RCD Espanyol Barcelona
+DESCRIPTION:Valencia CF - RCD Espanyol Barcelona
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-madrid-cff-valencia-feminas-club-de-futbol@womenfootb
- allscouting.com
+UID:wfs-mac-esp1-1143-madrid-cff-valencia-cf@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:Madrid CFF - Valencia Féminas Club de Fútbol · Liga F
+SUMMARY:Madrid CFF - Valencia CF · Liga F
 DESCRIPTION:Rakip raporu\, Madrid CFF:\nhttps://womenfootballscouting.com/?
- lig=ESP1&bolum=rakip&takim=Madrid%20CFF&karsi=Valencia%20F%C3%A9minas%20Cl
- ub%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, ra
- por son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scou
- ting
+ lig=ESP1&bolum=rakip&takim=Madrid%20CFF&karsi=Valencia%20CF&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Madrid%20
- CFF&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=tak
- vim
+ CFF&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Madrid CFF - Valencia Féminas Club de Fútbol
+DESCRIPTION:Madrid CFF - Valencia CF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-valencia-feminas-club-de-futbol-f-c-sevilla@womenfoot
- ballscouting.com
+UID:wfs-mac-esp1-1143-valencia-cf-sevilla-fc@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:Valencia Féminas Club de Fútbol - F.C. Sevilla · Liga F
-DESCRIPTION:Rakip raporu\, F.C. Sevilla:\nhttps://womenfootballscouting.com
- /?lig=ESP1&bolum=rakip&takim=F.C.%20Sevilla&karsi=Valencia%20F%C3%A9minas%
- 20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçtan önce açın
- \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
-URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=F.C.%20Se
- villa&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=t
- akvim
+SUMMARY:Valencia CF - Sevilla FC · Liga F
+DESCRIPTION:Rakip raporu\, Sevilla FC:\nhttps://womenfootballscouting.com/?
+ lig=ESP1&bolum=rakip&takim=Sevilla%20FC&karsi=Valencia%20CF&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Sevilla%2
+ 0FC&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - F.C. Sevilla
+DESCRIPTION:Valencia CF - Sevilla FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-fc-barcelona-valencia-feminas-club-de-futbol@womenfoo
- tballscouting.com
+UID:wfs-mac-esp1-1143-fc-barcelona-valencia-cf@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:FC Barcelona - Valencia Féminas Club de Fútbol · Liga F
+SUMMARY:FC Barcelona - Valencia CF · Liga F
 DESCRIPTION:Rakip raporu\, FC Barcelona:\nhttps://womenfootballscouting.com
- /?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=Valencia%20F%C3%A9minas%
- 20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçtan önce açın
- \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
+ /?lig=ESP1&bolum=rakip&takim=FC%20Barcelona&karsi=Valencia%20CF&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Barc
- elona&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=t
- akvim
+ elona&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Barcelona - Valencia Féminas Club de Fútbol
+DESCRIPTION:FC Barcelona - Valencia CF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-valencia-feminas-club-de-futbol-fc-badalona-women@wom
- enfootballscouting.com
+UID:wfs-mac-esp1-1143-valencia-cf-fc-badalona-women@womenfootballscouting.c
+ om
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:Valencia Féminas Club de Fútbol - FC Badalona Women · Liga F
+SUMMARY:Valencia CF - FC Badalona Women · Liga F
 DESCRIPTION:Rakip raporu\, FC Badalona Women:\nhttps://womenfootballscoutin
- g.com/?lig=ESP1&bolum=rakip&takim=FC%20Badalona%20Women&karsi=Valencia%20F
- %C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçta
- n önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWo
- men's Football Scouting
+ g.com/?lig=ESP1&bolum=rakip&takim=FC%20Badalona%20Women&karsi=Valencia%20C
+ F&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=FC%20Bada
- lona%20Women&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=T
- R&ref=takvim
+ lona%20Women&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - FC Badalona Women
+DESCRIPTION:Valencia CF - FC Badalona Women
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-valencia-feminas-club-de-futbol-logrono-united@womenf
- ootballscouting.com
+UID:wfs-mac-esp1-1143-valencia-cf-logrono-united@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:Valencia Féminas Club de Fútbol - Logroño United · Liga F
+SUMMARY:Valencia CF - Logroño United · Liga F
 DESCRIPTION:Rakip raporu\, Logroño United:\nhttps://womenfootballscouting.
- com/?lig=ESP1&bolum=rakip&takim=Logro%C3%B1o%20United&karsi=Valencia%20F%C
- 3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçtan ön
- ce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
- s Football Scouting
+ com/?lig=ESP1&bolum=rakip&takim=Logro%C3%B1o%20United&karsi=Valencia%20CF&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Logro%C3%
- B1o%20United&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=T
- R&ref=takvim
+ B1o%20United&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - Logroño United
+DESCRIPTION:Valencia CF - Logroño United
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-granada-cf-valencia-feminas-club-de-futbol@womenfootb
- allscouting.com
+UID:wfs-mac-esp1-1143-granada-cf-valencia-cf@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:Granada CF - Valencia Féminas Club de Fútbol · Liga F
+SUMMARY:Granada CF - Valencia CF · Liga F
 DESCRIPTION:Rakip raporu\, Granada CF:\nhttps://womenfootballscouting.com/?
- lig=ESP1&bolum=rakip&takim=Granada%20CF&karsi=Valencia%20F%C3%A9minas%20Cl
- ub%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, ra
- por son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scou
- ting
+ lig=ESP1&bolum=rakip&takim=Granada%20CF&karsi=Valencia%20CF&dil=TR&ref=tak
+ vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Granada%2
- 0CF&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=tak
- vim
+ 0CF&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Granada CF - Valencia Féminas Club de Fútbol
+DESCRIPTION:Granada CF - Valencia CF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-valencia-feminas-club-de-futbol-rc-deportivo-a-coruna
- @womenfootballscouting.com
+UID:wfs-mac-esp1-1143-valencia-cf-rc-deportivo-a-coruna@womenfootballscouti
+ ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:Valencia Féminas Club de Fútbol - RC Deportivo A Coruña · Lig
- a F
+SUMMARY:Valencia CF - RC Deportivo A Coruña · Liga F
 DESCRIPTION:Rakip raporu\, RC Deportivo A Coruña:\nhttps://womenfootballsc
  outing.com/?lig=ESP1&bolum=rakip&takim=RC%20Deportivo%20A%20Coru%C3%B1a&ka
- rsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n
- \nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü değ
- işebilir.\nWomen's Football Scouting
+ rsi=Valencia%20CF&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=RC%20Depo
- rtivo%20A%20Coru%C3%B1a&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%B
- Atbol&dil=TR&ref=takvim
+ rtivo%20A%20Coru%C3%B1a&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - RC Deportivo A Coruña
+DESCRIPTION:Valencia CF - RC Deportivo A Coruña
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-real-sociedad-valencia-feminas-club-de-futbol@womenfo
- otballscouting.com
+UID:wfs-mac-esp1-1143-real-sociedad-valencia-cf@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
-SUMMARY:Real Sociedad - Valencia Féminas Club de Fútbol · Liga F
+SUMMARY:Real Sociedad - Valencia CF · Liga F
 DESCRIPTION:Rakip raporu\, Real Sociedad:\nhttps://womenfootballscouting.co
- m/?lig=ESP1&bolum=rakip&takim=Real%20Sociedad&karsi=Valencia%20F%C3%A9mina
- s%20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvim\n\nLinki maçtan önce açı
- n\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
+ m/?lig=ESP1&bolum=rakip&takim=Real%20Sociedad&karsi=Valencia%20CF&dil=TR&r
+ ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Real%20So
- ciedad&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=
- takvim
+ ciedad&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Real Sociedad - Valencia Féminas Club de Fútbol
+DESCRIPTION:Real Sociedad - Valencia CF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-esp1-1143-valencia-feminas-club-de-futbol-club-atletico-de-madr
- id@womenfootballscouting.com
+UID:wfs-mac-esp1-1143-valencia-cf-club-atletico-de-madrid@womenfootballscou
+ ting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:Valencia Féminas Club de Fútbol - Club Atlético de Madrid · Lig
- a F
+SUMMARY:Valencia CF - Club Atlético de Madrid · Liga F
 DESCRIPTION:Rakip raporu\, Club Atlético de Madrid:\nhttps://womenfootball
  scouting.com/?lig=ESP1&bolum=rakip&takim=Club%20Atl%C3%A9tico%20de%20Madri
- d&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3%BAtbol&dil=TR&ref=takvi
- m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
- eğişebilir.\nWomen's Football Scouting
+ d&karsi=Valencia%20CF&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, ra
+ por son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scou
+ ting
 URL:https://womenfootballscouting.com/?lig=ESP1&bolum=rakip&takim=Club%20At
- l%C3%A9tico%20de%20Madrid&karsi=Valencia%20F%C3%A9minas%20Club%20de%20F%C3
- %BAtbol&dil=TR&ref=takvim
+ l%C3%A9tico%20de%20Madrid&karsi=Valencia%20CF&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Valencia Féminas Club de Fútbol - Club Atlético de Madrid
+DESCRIPTION:Valencia CF - Club Atlético de Madrid
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -7,24 +7,25 @@ X-WR-CALNAME:FC Aarau matches and opponent reports (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-sui1-2051-grasshoppers-zurich-fc-aarau@womenfootballscouting.co
- m
+UID:wfs-mac-sui1-2051-grasshopper-club-zurich-fc-aarau@womenfootballscoutin
+ g.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:Grasshoppers Zürich - FC Aarau · AXA Women's Super League
-DESCRIPTION:Opponent report\, Grasshoppers Zürich:\nhttps://womenfootballs
- couting.com/?lig=SUI1&bolum=rakip&takim=Grasshoppers%20Z%C3%BCrich&karsi=F
- C%20Aarau&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
- t the latest data. The match day may change.\nWomen's Football Scouting
+SUMMARY:Grasshopper Club Zürich - FC Aarau · AXA Women's Super League
+DESCRIPTION:Opponent report\, Grasshopper Club Zürich:\nhttps://womenfootb
+ allscouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopper%20Club%20Z%C3%BCri
+ ch&karsi=FC%20Aarau&dil=EN&ref=takvim\n\nOpen the link before the match an
+ d you get the latest data. The match day may change.\nWomen's Football Sco
+ uting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopp
- ers%20Z%C3%BCrich&karsi=FC%20Aarau&dil=EN&ref=takvim
+ er%20Club%20Z%C3%BCrich&karsi=FC%20Aarau&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Grasshoppers Zürich - FC Aarau
+DESCRIPTION:Grasshopper Club Zürich - FC Aarau
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

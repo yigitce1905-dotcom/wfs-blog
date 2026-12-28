@@ -55,18 +55,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:FC Rapperswil/Jona - Yverdon-Sport FC · AXA Women's Super League
-DESCRIPTION:Opponent report\, FC Rapperswil/Jona:\nhttps://womenfootballsco
- uting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil%2FJona&karsi=Yverdon
- -Sport%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+SUMMARY:FC Rapperswil-Jona - Yverdon-Sport FC · AXA Women's Super League
+DESCRIPTION:Opponent report\, FC Rapperswil-Jona:\nhttps://womenfootballsco
+ uting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil-Jona&karsi=Yverdon-S
+ port%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
  t the latest data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapp
- erswil%2FJona&karsi=Yverdon-Sport%20FC&dil=EN&ref=takvim
+ erswil-Jona&karsi=Yverdon-Sport%20FC&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Rapperswil/Jona - Yverdon-Sport FC
+DESCRIPTION:FC Rapperswil-Jona - Yverdon-Sport FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

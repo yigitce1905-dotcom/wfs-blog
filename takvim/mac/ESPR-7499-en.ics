@@ -1,0 +1,338 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CA Osasuna matches and opponent reports (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-ca-osasuna-cd-alba-femenino@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:CA Osasuna - CD Alba Femenino · Primera Federación
+DESCRIPTION:Opponent report\, CD Alba Femenino:\nhttps://womenfootballscout
+ ing.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba%20Femenino&karsi=CA%20Osasun
+ a&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba
+ %20Femenino&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-levante-ud-ca-osasuna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Levante UD - CA Osasuna · Primera Federación
+DESCRIPTION:Opponent report\, Levante UD:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=Levante%20UD&karsi=CA%20Osasuna&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Levante%2
+ 0UD&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - CA Osasuna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-ca-osasuna-cd-tenerife-femenino-b@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:CA Osasuna - CD Tenerife Femenino B · Primera Federación
+DESCRIPTION:Opponent report\, CD Tenerife Femenino B:\nhttps://womenfootbal
+ lscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tenerife%20Femenino%20B&kar
+ si=CA%20Osasuna&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino%20B&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - CD Tenerife Femenino B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-ca-osasuna-athletic-bilbao-ii@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:CA Osasuna - Athletic Bilbao II · Primera Federación
+DESCRIPTION:Opponent report\, Athletic Bilbao II:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Athletic%20Bilbao%20II&karsi=CA%20Os
+ asuna&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Athletic%
+ 20Bilbao%20II&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - Athletic Bilbao II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-ca-osasuna-sport-extremadura@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:CA Osasuna - Sport Extremadura · Primera Federación
+DESCRIPTION:Opponent report\, Sport Extremadura:\nhttps://womenfootballscou
+ ting.com/?lig=ESPR&bolum=rakip&takim=Sport%20Extremadura&karsi=CA%20Osasun
+ a&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Sport%20E
+ xtremadura&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - Sport Extremadura
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-cd-tenerife-femenino-b-ca-osasuna@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:CD Tenerife Femenino B - CA Osasuna · Primera Federación
+DESCRIPTION:Opponent report\, CD Tenerife Femenino B:\nhttps://womenfootbal
+ lscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tenerife%20Femenino%20B&kar
+ si=CA%20Osasuna&dil=EN&ref=takvim\n\nOpen the link before the match and yo
+ u get the latest data. The match day may change.\nWomen's Football Scoutin
+ g
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino%20B&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Tenerife Femenino B - CA Osasuna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-ca-osasuna-real-sociedad-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:CA Osasuna - Real Sociedad B · Primera Federación
+DESCRIPTION:Opponent report\, Real Sociedad B:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=Real%20Sociedad%20B&karsi=CA%20Osasuna&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20So
+ ciedad%20B&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-fc-barcelona-ii-ca-osasuna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:FC Barcelona II - CA Osasuna · Primera Federación
+DESCRIPTION:Opponent report\, FC Barcelona II:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=FC%20Barcelona%20II&karsi=CA%20Osasuna&
+ dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=FC%20Barc
+ elona%20II&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Barcelona II - CA Osasuna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-villarreal-cf-ca-osasuna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Villarreal CF - CA Osasuna · Primera Federación
+DESCRIPTION:Opponent report\, Villarreal CF:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Villarreal%20CF&karsi=CA%20Osasuna&dil=EN
+ &ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Villarrea
+ l%20CF&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Villarreal CF - CA Osasuna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-ca-osasuna-cp-cacereno@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:CA Osasuna - CP Cacereño · Primera Federación
+DESCRIPTION:Opponent report\, CP Cacereño:\nhttps://womenfootballscouting.
+ com/?lig=ESPR&bolum=rakip&takim=CP%20Cacere%C3%B1o&karsi=CA%20Osasuna&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CP%20Cace
+ re%C3%B1o&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - CP Cacereño
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-cd-alba-femenino-ca-osasuna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:CD Alba Femenino - CA Osasuna · Primera Federación
+DESCRIPTION:Opponent report\, CD Alba Femenino:\nhttps://womenfootballscout
+ ing.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba%20Femenino&karsi=CA%20Osasun
+ a&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
+ st data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba
+ %20Femenino&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CD Alba Femenino - CA Osasuna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-ca-osasuna-alhama-cf@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:CA Osasuna - Alhama CF · Primera Federación
+DESCRIPTION:Opponent report\, Alhama CF:\nhttps://womenfootballscouting.com
+ /?lig=ESPR&bolum=rakip&takim=Alhama%20CF&karsi=CA%20Osasuna&dil=EN&ref=tak
+ vim\n\nOpen the link before the match and you get the latest data. The mat
+ ch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Alhama%20
+ CF&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - Alhama CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-atletico-madrid-b-ca-osasuna@womenfootballscouting.co
+ m
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Atlético Madrid B - CA Osasuna · Primera Federación
+DESCRIPTION:Opponent report\, Atlético Madrid B:\nhttps://womenfootballsco
+ uting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9tico%20Madrid%20B&karsi=CA%
+ 20Osasuna&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9
+ tico%20Madrid%20B&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - CA Osasuna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-ca-osasuna-real-union-de-tenerife@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:CA Osasuna - Real Unión de Tenerife · Primera Federación
+DESCRIPTION:Opponent report\, Real Unión de Tenerife:\nhttps://womenfootba
+ llscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Uni%C3%B3n%20de%20Teneri
+ fe&karsi=CA%20Osasuna&dil=EN&ref=takvim\n\nOpen the link before the matc
+ h and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Un
+ i%C3%B3n%20de%20Tenerife&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-real-madrid-b-ca-osasuna@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Real Madrid B - CA Osasuna · Primera Federación
+DESCRIPTION:Opponent report\, Real Madrid B:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=Real%20Madrid%20B&karsi=CA%20Osasuna&dil=
+ EN&ref=takvim\n\nOpen the link before the match and you get the latest dat
+ a. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Ma
+ drid%20B&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Madrid B - CA Osasuna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7499-ca-osasuna-levante-ud@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:CA Osasuna - Levante UD · Primera Federación
+DESCRIPTION:Opponent report\, Levante UD:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=Levante%20UD&karsi=CA%20Osasuna&dil=EN&ref=t
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Levante%2
+ 0UD&karsi=CA%20Osasuna&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - Levante UD
+END:VALARM
+END:VEVENT
+END:VCALENDAR

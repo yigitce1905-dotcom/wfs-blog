@@ -67,25 +67,23 @@ DESCRIPTION:SL Benfica - Rio Ave FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-lnf-8656-rio-ave-fc-valadares-gaia-futebol-clube@womenfootballs
- couting.com
+UID:wfs-mac-lnf-8656-rio-ave-fc-valadares-gaia-fc@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:Rio Ave FC - Valadares Gaia Futebol Clube · Liga BPI
-DESCRIPTION:Rakip raporu\, Valadares Gaia Futebol Clube:\nhttps://womenfoot
- ballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%20Gaia%20Futebol%20C
- lube&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın
- \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
- l Scouting
+SUMMARY:Rio Ave FC - Valadares Gaia FC · Liga BPI
+DESCRIPTION:Rakip raporu\, Valadares Gaia FC:\nhttps://womenfootballscoutin
+ g.com/?lig=LNF&bolum=rakip&takim=Valadares%20Gaia%20FC&karsi=Rio%20Ave%20F
+ C&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Valadares%
- 20Gaia%20Futebol%20Clube&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim
+ 20Gaia%20FC&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Rio Ave FC - Valadares Gaia Futebol Clube
+DESCRIPTION:Rio Ave FC - Valadares Gaia FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -109,69 +107,65 @@ DESCRIPTION:FC Porto - Rio Ave FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-lnf-8656-rio-ave-fc-racing-power-football-club@womenfootballsco
- uting.com
+UID:wfs-mac-lnf-8656-rio-ave-fc-racing-power-fc@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:Rio Ave FC - Racing Power Football Club · Liga BPI
-DESCRIPTION:Rakip raporu\, Racing Power Football Club:\nhttps://womenfootba
- llscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20Power%20Football%20Club
- &karsi=Rio%20Ave%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, ra
- por son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scou
- ting
+SUMMARY:Rio Ave FC - Racing Power FC · Liga BPI
+DESCRIPTION:Rakip raporu\, Racing Power FC:\nhttps://womenfootballscouting.
+ com/?lig=LNF&bolum=rakip&takim=Racing%20Power%20FC&karsi=Rio%20Ave%20FC&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Racing%20P
- ower%20Football%20Club&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim
+ ower%20FC&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Rio Ave FC - Racing Power Football Club
+DESCRIPTION:Rio Ave FC - Racing Power FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-lnf-8656-sporting-clube-de-braga-feminino-rio-ave-fc@womenfootb
- allscouting.com
+UID:wfs-mac-lnf-8656-sc-braga-rio-ave-fc@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:Sporting Clube de Braga Feminino - Rio Ave FC · Liga BPI
-DESCRIPTION:Rakip raporu\, Sporting Clube de Braga Feminino:\nhttps://women
- footballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%20Clube%20de%20Br
- aga%20Feminino&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim\n\nLinki maçtan ön
- ce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWomen'
- s Football Scouting
-URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Sporting%2
- 0Clube%20de%20Braga%20Feminino&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim
+SUMMARY:SC Braga - Rio Ave FC · Liga BPI
+DESCRIPTION:Rakip raporu\, SC Braga:\nhttps://womenfootballscouting.com/?li
+ g=LNF&bolum=rakip&takim=SC%20Braga&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=SC%20Braga
+ &karsi=Rio%20Ave%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Sporting Clube de Braga Feminino - Rio Ave FC
+DESCRIPTION:SC Braga - Rio Ave FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-lnf-8656-vitoria-sport-clube-guimaraes-rio-ave-fc@womenfootball
- scouting.com
+UID:wfs-mac-lnf-8656-vitoria-sc-guimaraes-rio-ave-fc@womenfootballscouting.
+ com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:Vitória Sport Clube Guimarães - Rio Ave FC · Liga BPI
-DESCRIPTION:Rakip raporu\, Vitória Sport Clube Guimarães:\nhttps://womenf
- ootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20Sport%20Club
- e%20Guimar%C3%A3es&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim\n\nLinki maçta
- n önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWo
- men's Football Scouting
+SUMMARY:Vitória SC Guimarães - Rio Ave FC · Liga BPI
+DESCRIPTION:Rakip raporu\, Vitória SC Guimarães:\nhttps://womenfootballsc
+ outing.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3ria%20SC%20Guimar%C3%A3es&k
+ arsi=Rio%20Ave%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
 URL:https://womenfootballscouting.com/?lig=LNF&bolum=rakip&takim=Vit%C3%B3r
- ia%20Sport%20Clube%20Guimar%C3%A3es&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim
+ ia%20SC%20Guimar%C3%A3es&karsi=Rio%20Ave%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Vitória Sport Clube Guimarães - Rio Ave FC
+DESCRIPTION:Vitória SC Guimarães - Rio Ave FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

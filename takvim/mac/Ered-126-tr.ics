@@ -87,23 +87,23 @@ DESCRIPTION:FC Twente - AFC Ajax
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ered-126-fc-twente-fc-zwolle@womenfootballscouting.com
+UID:wfs-mac-ered-126-fc-twente-pec-zwolle@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:FC Twente - FC Zwolle · Vrouwen Eredivisie
-DESCRIPTION:Rakip raporu\, FC Zwolle:\nhttps://womenfootballscouting.com/?l
- ig=Ered&bolum=rakip&takim=FC%20Zwolle&karsi=FC%20Twente&dil=TR&ref=takvim
- \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
- ğişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=FC%20Zwol
- le&karsi=FC%20Twente&dil=TR&ref=takvim
+SUMMARY:FC Twente - PEC Zwolle · Vrouwen Eredivisie
+DESCRIPTION:Rakip raporu\, PEC Zwolle:\nhttps://womenfootballscouting.com/?
+ lig=Ered&bolum=rakip&takim=PEC%20Zwolle&karsi=FC%20Twente&dil=TR&ref=takvi
+ m\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=Ered&bolum=rakip&takim=PEC%20Zwo
+ lle&karsi=FC%20Twente&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Twente - FC Zwolle
+DESCRIPTION:FC Twente - PEC Zwolle
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

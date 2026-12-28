@@ -3,17 +3,17 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Urawa Reds Diamonds maçları (WFS)
+X-WR-CALNAME:Urawa Reds maçları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-sanfrecce-hiroshima-regina-urawa-reds-diamonds@womenfo
- otballscouting.com
+UID:wfs-mac-japw-397-sanfrecce-hiroshima-regina-urawa-reds@womenfootballsco
+ uting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:Sanfrecce Hiroshima Regina - Urawa Reds Diamonds · WE League
+SUMMARY:Sanfrecce Hiroshima Regina - Urawa Reds · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -22,17 +22,16 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Sanfrecce Hiroshima Regina - Urawa Reds Diamonds
+DESCRIPTION:Sanfrecce Hiroshima Regina - Urawa Reds
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-as-elfen-saitama-urawa-reds-diamonds@womenfootballscou
- ting.com
+UID:wfs-mac-japw-397-as-elfen-saitama-urawa-reds@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:AS Elfen Saitama - Urawa Reds Diamonds · WE League
+SUMMARY:AS Elfen Saitama - Urawa Reds · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -41,17 +40,16 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:AS Elfen Saitama - Urawa Reds Diamonds
+DESCRIPTION:AS Elfen Saitama - Urawa Reds
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-urawa-reds-diamonds-albirex-niigata@womenfootballscout
- ing.com
+UID:wfs-mac-japw-397-urawa-reds-albirex-niigata@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Urawa Reds Diamonds - Albirex Niigata · WE League
+SUMMARY:Urawa Reds - Albirex Niigata · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -60,17 +58,17 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Urawa Reds Diamonds - Albirex Niigata
+DESCRIPTION:Urawa Reds - Albirex Niigata
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-ntv-beleza-urawa-reds-diamonds@womenfootballscouting.c
- om
+UID:wfs-mac-japw-397-tokyo-verdy-beleza-urawa-reds@womenfootballscouting.co
+ m
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:NTV Beleza - Urawa Reds Diamonds · WE League
+SUMMARY:Tokyo Verdy Beleza - Urawa Reds · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -79,17 +77,16 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:NTV Beleza - Urawa Reds Diamonds
+DESCRIPTION:Tokyo Verdy Beleza - Urawa Reds
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-urawa-reds-diamonds-jef-united-ichihara-chiba@womenfoo
- tballscouting.com
+UID:wfs-mac-japw-397-urawa-reds-jef-united-chiba@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:Urawa Reds Diamonds - JEF United Ichihara Chiba · WE League
+SUMMARY:Urawa Reds - JEF United Chiba · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -98,17 +95,17 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Urawa Reds Diamonds - JEF United Ichihara Chiba
+DESCRIPTION:Urawa Reds - JEF United Chiba
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-nojima-stella-kanagawa-urawa-reds-diamonds@womenfootba
- llscouting.com
+UID:wfs-mac-japw-397-nojima-stella-kanagawa-urawa-reds@womenfootballscoutin
+ g.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Nojima Stella Kanagawa - Urawa Reds Diamonds · WE League
+SUMMARY:Nojima Stella Kanagawa - Urawa Reds · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -117,17 +114,16 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Nojima Stella Kanagawa - Urawa Reds Diamonds
+DESCRIPTION:Nojima Stella Kanagawa - Urawa Reds
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-urawa-reds-diamonds-cerezo-osaka@womenfootballscouting
- .com
+UID:wfs-mac-japw-397-urawa-reds-cerezo-osaka@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:Urawa Reds Diamonds - Cerezo Osaka · WE League
+SUMMARY:Urawa Reds - Cerezo Osaka · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -136,17 +132,16 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Urawa Reds Diamonds - Cerezo Osaka
+DESCRIPTION:Urawa Reds - Cerezo Osaka
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-urawa-reds-diamonds-mynavi-sendai@womenfootballscoutin
- g.com
+UID:wfs-mac-japw-397-urawa-reds-mynavi-sendai@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:Urawa Reds Diamonds - Mynavi Sendai · WE League
+SUMMARY:Urawa Reds - Mynavi Sendai · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -155,59 +150,59 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Urawa Reds Diamonds - Mynavi Sendai
+DESCRIPTION:Urawa Reds - Mynavi Sendai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-urawa-reds-diamonds-ac-nagano-parceiro@womenfootballsc
- outing.com
+UID:wfs-mac-japw-397-urawa-reds-ac-nagano-parceiro@womenfootballscouting.co
+ m
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:Urawa Reds Diamonds - AC Nagano Parceiro · WE League
+SUMMARY:Urawa Reds - AC Nagano Parceiro · WE League
 DESCRIPTION:Rakip raporu\, AC Nagano Parceiro:\nhttps://womenfootballscouti
  ng.com/?lig=JAPW&bolum=rakip&takim=AC%20Nagano%20Parceiro&karsi=Urawa%20Re
- ds%20Diamonds&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
- n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ ds&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=AC%20Naga
- no%20Parceiro&karsi=Urawa%20Reds%20Diamonds&dil=TR&ref=takvim
+ no%20Parceiro&karsi=Urawa%20Reds&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Urawa Reds Diamonds - AC Nagano Parceiro
+DESCRIPTION:Urawa Reds - AC Nagano Parceiro
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-inac-kobe-leonessa-urawa-reds-diamonds@womenfootballsc
- outing.com
+UID:wfs-mac-japw-397-inac-kobe-leonessa-urawa-reds@womenfootballscouting.co
+ m
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:INAC Kobe Leonessa - Urawa Reds Diamonds · WE League
+SUMMARY:INAC Kobe Leonessa - Urawa Reds · WE League
 DESCRIPTION:Rakip raporu\, INAC Kobe Leonessa:\nhttps://womenfootballscouti
  ng.com/?lig=JAPW&bolum=rakip&takim=INAC%20Kobe%20Leonessa&karsi=Urawa%20Re
- ds%20Diamonds&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
- n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+ ds&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle g
+ elir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=INAC%20Ko
- be%20Leonessa&karsi=Urawa%20Reds%20Diamonds&dil=TR&ref=takvim
+ be%20Leonessa&karsi=Urawa%20Reds&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:INAC Kobe Leonessa - Urawa Reds Diamonds
+DESCRIPTION:INAC Kobe Leonessa - Urawa Reds
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-397-urawa-reds-diamonds-rb-omiya-ardija-women@womenfootbal
- lscouting.com
+UID:wfs-mac-japw-397-urawa-reds-rb-omiya-ardija-women@womenfootballscouting
+ .com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:Urawa Reds Diamonds - RB Omiya Ardija Women · WE League
+SUMMARY:Urawa Reds - RB Omiya Ardija Women · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -216,7 +211,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Urawa Reds Diamonds - RB Omiya Ardija Women
+DESCRIPTION:Urawa Reds - RB Omiya Ardija Women
 END:VALARM
 END:VEVENT
 END:VCALENDAR

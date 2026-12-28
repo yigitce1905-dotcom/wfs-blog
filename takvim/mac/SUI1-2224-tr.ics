@@ -47,24 +47,25 @@ DESCRIPTION:FC Basel - FC Luzern
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-sui1-2224-fc-luzern-grasshoppers-zurich@womenfootballscouting.c
- om
+UID:wfs-mac-sui1-2224-fc-luzern-grasshopper-club-zurich@womenfootballscouti
+ ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:FC Luzern - Grasshoppers Zürich · AXA Women's Super League
-DESCRIPTION:Rakip raporu\, Grasshoppers Zürich:\nhttps://womenfootballscou
- ting.com/?lig=SUI1&bolum=rakip&takim=Grasshoppers%20Z%C3%BCrich&karsi=FC%2
- 0Luzern&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
- rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:FC Luzern - Grasshopper Club Zürich · AXA Women's Super League
+DESCRIPTION:Rakip raporu\, Grasshopper Club Zürich:\nhttps://womenfootball
+ scouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopper%20Club%20Z%C3%BCrich&
+ karsi=FC%20Luzern&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopp
- ers%20Z%C3%BCrich&karsi=FC%20Luzern&dil=TR&ref=takvim
+ er%20Club%20Z%C3%BCrich&karsi=FC%20Luzern&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Luzern - Grasshoppers Zürich
+DESCRIPTION:FC Luzern - Grasshopper Club Zürich
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

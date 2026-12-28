@@ -1,0 +1,322 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Sociedad B maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-villarreal-cf-real-sociedad-b@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Villarreal CF - Real Sociedad B · Primera Federación
+DESCRIPTION:Rakip raporu\, Villarreal CF:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=Villarreal%20CF&karsi=Real%20Sociedad%20B&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Villarrea
+ l%20CF&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Villarreal CF - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-real-sociedad-b-fc-barcelona-ii@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Real Sociedad B - FC Barcelona II · Primera Federación
+DESCRIPTION:Rakip raporu\, FC Barcelona II:\nhttps://womenfootballscouting.
+ com/?lig=ESPR&bolum=rakip&takim=FC%20Barcelona%20II&karsi=Real%20Sociedad%
+ 20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=FC%20Barc
+ elona%20II&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad B - FC Barcelona II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-atletico-madrid-b-real-sociedad-b@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Atlético Madrid B - Real Sociedad B · Primera Federación
+DESCRIPTION:Rakip raporu\, Atlético Madrid B:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9tico%20Madrid%20B&karsi=Real%2
+ 0Sociedad%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Atl%C3%A9
+ tico%20Madrid%20B&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Atlético Madrid B - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-real-sociedad-b-cd-tenerife-femenino-b@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Real Sociedad B - CD Tenerife Femenino B · Primera Federación
+DESCRIPTION:Rakip raporu\, CD Tenerife Femenino B:\nhttps://womenfootballsc
+ outing.com/?lig=ESPR&bolum=rakip&takim=CD%20Tenerife%20Femenino%20B&karsi=
+ Real%20Sociedad%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Tene
+ rife%20Femenino%20B&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad B - CD Tenerife Femenino B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-athletic-bilbao-ii-real-sociedad-b@womenfootballscout
+ ing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Athletic Bilbao II - Real Sociedad B · Primera Federación
+DESCRIPTION:Rakip raporu\, Athletic Bilbao II:\nhttps://womenfootballscouti
+ ng.com/?lig=ESPR&bolum=rakip&takim=Athletic%20Bilbao%20II&karsi=Real%20Soc
+ iedad%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Athletic%
+ 20Bilbao%20II&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Athletic Bilbao II - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-ca-osasuna-real-sociedad-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:CA Osasuna - Real Sociedad B · Primera Federación
+DESCRIPTION:Rakip raporu\, CA Osasuna:\nhttps://womenfootballscouting.com/?
+ lig=ESPR&bolum=rakip&takim=CA%20Osasuna&karsi=Real%20Sociedad%20B&dil=TR&r
+ ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CA%20Osas
+ una&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CA Osasuna - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-real-sociedad-b-real-madrid-b@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Real Sociedad B - Real Madrid B · Primera Federación
+DESCRIPTION:Rakip raporu\, Real Madrid B:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=Real%20Madrid%20B&karsi=Real%20Sociedad%20B&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Ma
+ drid%20B&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad B - Real Madrid B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-levante-ud-real-sociedad-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Levante UD - Real Sociedad B · Primera Federación
+DESCRIPTION:Rakip raporu\, Levante UD:\nhttps://womenfootballscouting.com/?
+ lig=ESPR&bolum=rakip&takim=Levante%20UD&karsi=Real%20Sociedad%20B&dil=TR&r
+ ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Levante%2
+ 0UD&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Levante UD - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-real-sociedad-b-real-union-de-tenerife@womenfootballs
+ couting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Real Sociedad B - Real Unión de Tenerife · Primera Federación
+DESCRIPTION:Rakip raporu\, Real Unión de Tenerife:\nhttps://womenfootballs
+ couting.com/?lig=ESPR&bolum=rakip&takim=Real%20Uni%C3%B3n%20de%20Tenerife&
+ karsi=Real%20Sociedad%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın
+ \, rapor son verilerle gelir. Maç günü değişebilir.\nWomen's Footbal
+ l Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Real%20Un
+ i%C3%B3n%20de%20Tenerife&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad B - Real Unión de Tenerife
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-cp-cacereno-real-sociedad-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:CP Cacereño - Real Sociedad B · Primera Federación
+DESCRIPTION:Rakip raporu\, CP Cacereño:\nhttps://womenfootballscouting.com
+ /?lig=ESPR&bolum=rakip&takim=CP%20Cacere%C3%B1o&karsi=Real%20Sociedad%20B&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CP%20Cace
+ re%C3%B1o&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:CP Cacereño - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-real-sociedad-b-cd-alba-femenino@womenfootballscoutin
+ g.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Real Sociedad B - CD Alba Femenino · Primera Federación
+DESCRIPTION:Rakip raporu\, CD Alba Femenino:\nhttps://womenfootballscouting
+ .com/?lig=ESPR&bolum=rakip&takim=CD%20Alba%20Femenino&karsi=Real%20Socieda
+ d%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=CD%20Alba
+ %20Femenino&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad B - CD Alba Femenino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-real-sociedad-b-villarreal-cf@womenfootballscouting.c
+ om
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Real Sociedad B - Villarreal CF · Primera Federación
+DESCRIPTION:Rakip raporu\, Villarreal CF:\nhttps://womenfootballscouting.co
+ m/?lig=ESPR&bolum=rakip&takim=Villarreal%20CF&karsi=Real%20Sociedad%20B&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Villarrea
+ l%20CF&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad B - Villarreal CF
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-alhama-cf-real-sociedad-b@womenfootballscouting.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Alhama CF - Real Sociedad B · Primera Federación
+DESCRIPTION:Rakip raporu\, Alhama CF:\nhttps://womenfootballscouting.com/?l
+ ig=ESPR&bolum=rakip&takim=Alhama%20CF&karsi=Real%20Sociedad%20B&dil=TR&ref
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Alhama%20
+ CF&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Alhama CF - Real Sociedad B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-real-sociedad-b-sport-extremadura@womenfootballscouti
+ ng.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Real Sociedad B - Sport Extremadura · Primera Federación
+DESCRIPTION:Rakip raporu\, Sport Extremadura:\nhttps://womenfootballscoutin
+ g.com/?lig=ESPR&bolum=rakip&takim=Sport%20Extremadura&karsi=Real%20Socieda
+ d%20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=Sport%20E
+ xtremadura&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Real Sociedad B - Sport Extremadura
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-espr-7889-fc-barcelona-ii-real-sociedad-b@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:FC Barcelona II - Real Sociedad B · Primera Federación
+DESCRIPTION:Rakip raporu\, FC Barcelona II:\nhttps://womenfootballscouting.
+ com/?lig=ESPR&bolum=rakip&takim=FC%20Barcelona%20II&karsi=Real%20Sociedad%
+ 20B&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
+ e gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=ESPR&bolum=rakip&takim=FC%20Barc
+ elona%20II&karsi=Real%20Sociedad%20B&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Barcelona II - Real Sociedad B
+END:VALARM
+END:VEVENT
+END:VCALENDAR

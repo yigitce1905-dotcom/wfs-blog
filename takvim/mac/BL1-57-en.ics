@@ -153,25 +153,23 @@ DESCRIPTION:VfB Stuttgart 1893 - FC Bayern Munich
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-bl1-57-fc-bayern-munich-rasenballsport-leipzig@womenfootballsco
- uting.com
+UID:wfs-mac-bl1-57-fc-bayern-munich-rb-leipzig@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:FC Bayern Munich - Rasenballsport Leipzig · Frauen-Bundesliga
-DESCRIPTION:Opponent report\, Rasenballsport Leipzig:\nhttps://womenfootbal
- lscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=FC
- %20Bayern%20Munich&dil=EN&ref=takvim\n\nOpen the link before the match an
- d you get the latest data. The match day may change.\nWomen's Football Sco
- uting
-URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
- port%20Leipzig&karsi=FC%20Bayern%20Munich&dil=EN&ref=takvim
+SUMMARY:FC Bayern Munich - RB Leipzig · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, RB Leipzig:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=RB%20Leipzig&karsi=FC%20Bayern%20Munich&dil=E
+ N&ref=takvim\n\nOpen the link before the match and you get the latest data
+ . The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=RB%20Leipz
+ ig&karsi=FC%20Bayern%20Munich&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Bayern Munich - Rasenballsport Leipzig
+DESCRIPTION:FC Bayern Munich - RB Leipzig
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -236,24 +234,23 @@ DESCRIPTION:1899 Hoffenheim - FC Bayern Munich
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-bl1-57-1-fc-nuremberg-fc-bayern-munich@womenfootballscouting.co
- m
+UID:wfs-mac-bl1-57-1-fc-nurnberg-fc-bayern-munich@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:1. FC Nuremberg - FC Bayern Munich · Frauen-Bundesliga
-DESCRIPTION:Opponent report\, 1. FC Nuremberg:\nhttps://womenfootballscouti
- ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=FC%20Bayern%20
- Munich&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
- e latest data. The match day may change.\nWomen's Football Scouting
+SUMMARY:1. FC Nürnberg - FC Bayern Munich · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Nürnberg:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20N%C3%BCrnberg&karsi=FC%20Bayer
+ n%20Munich&dil=EN&ref=takvim\n\nOpen the link before the match and you ge
+ t the latest data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
- Nuremberg&karsi=FC%20Bayern%20Munich&dil=EN&ref=takvim
+ N%C3%BCrnberg&karsi=FC%20Bayern%20Munich&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:1. FC Nuremberg - FC Bayern Munich
+DESCRIPTION:1. FC Nürnberg - FC Bayern Munich
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

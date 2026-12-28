@@ -13,18 +13,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:Raal la Louviere - Ladies Genk FC · Women's Pro League
-DESCRIPTION:Rakip raporu\, Raal la Louviere:\nhttps://womenfootballscouting
- .com/?lig=SLV&bolum=rakip&takim=Raal%20la%20Louviere&karsi=Ladies%20Genk%2
- 0FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
- e gelir. Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=SLV&bolum=rakip&takim=Raal%20la%
- 20Louviere&karsi=Ladies%20Genk%20FC&dil=TR&ref=takvim
+SUMMARY:RAAL La Louvière - Ladies Genk FC · Women's Pro League
+DESCRIPTION:Rakip raporu\, RAAL La Louvière:\nhttps://womenfootballscoutin
+ g.com/?lig=SLV&bolum=rakip&takim=RAAL%20La%20Louvi%C3%A8re&karsi=Ladies%20
+ Genk%20FC&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son veri
+ lerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLV&bolum=rakip&takim=RAAL%20La%
+ 20Louvi%C3%A8re&karsi=Ladies%20Genk%20FC&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Raal la Louviere - Ladies Genk FC
+DESCRIPTION:RAAL La Louvière - Ladies Genk FC
 END:VALARM
 END:VEVENT
 END:VCALENDAR

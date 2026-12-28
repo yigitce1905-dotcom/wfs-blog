@@ -27,23 +27,24 @@ DESCRIPTION:Taksony SE - Szekszárdi UFC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-1760-puskas-fc-taksony-se@womenfootballscouting.com
+UID:wfs-mac-ung1-1760-puskas-akademia-fc-taksony-se@womenfootballscouting.c
+ om
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:Puskas FC - Taksony SE · Női NB I
-DESCRIPTION:Rakip raporu\, Puskas FC:\nhttps://womenfootballscouting.com/?l
- ig=UNG1&bolum=rakip&takim=Puskas%20FC&karsi=Taksony%20SE&dil=TR&ref=takvim
- \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
- ğişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Puskas%20
- FC&karsi=Taksony%20SE&dil=TR&ref=takvim
+SUMMARY:Puskás Akadémia FC - Taksony SE · Női NB I
+DESCRIPTION:Rakip raporu\, Puskás Akadémia FC:\nhttps://womenfootballscou
+ ting.com/?lig=UNG1&bolum=rakip&takim=Pusk%C3%A1s%20Akad%C3%A9mia%20FC&kars
+ i=Taksony%20SE&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Pusk%C3%A
+ 1s%20Akad%C3%A9mia%20FC&karsi=Taksony%20SE&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Puskas FC - Taksony SE
+DESCRIPTION:Puskás Akadémia FC - Taksony SE
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -112,18 +113,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:Fehervar FC - Taksony SE · Női NB I
-DESCRIPTION:Rakip raporu\, Fehervar FC:\nhttps://womenfootballscouting.com/
- ?lig=UNG1&bolum=rakip&takim=Fehervar%20FC&karsi=Taksony%20SE&dil=TR&ref=ta
- kvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Fehervar%
- 20FC&karsi=Taksony%20SE&dil=TR&ref=takvim
+SUMMARY:Fehérvár FC - Taksony SE · Női NB I
+DESCRIPTION:Rakip raporu\, Fehérvár FC:\nhttps://womenfootballscouting.co
+ m/?lig=UNG1&bolum=rakip&takim=Feh%C3%A9rv%C3%A1r%20FC&karsi=Taksony%20SE&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Feh%C3%A9
+ rv%C3%A1r%20FC&karsi=Taksony%20SE&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Fehervar FC - Taksony SE
+DESCRIPTION:Fehérvár FC - Taksony SE
 END:VALARM
 END:VEVENT
 END:VCALENDAR

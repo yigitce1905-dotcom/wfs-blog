@@ -7,23 +7,23 @@ X-WR-CALNAME:VfL Wolfsburg matches and opponent reports (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-bl1-407-vfl-wolfsburg-1-fc-nuremberg@womenfootballscouting.com
+UID:wfs-mac-bl1-407-vfl-wolfsburg-1-fc-nurnberg@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:VfL Wolfsburg - 1. FC Nuremberg · Frauen-Bundesliga
-DESCRIPTION:Opponent report\, 1. FC Nuremberg:\nhttps://womenfootballscouti
- ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20Nuremberg&karsi=VfL%20Wolfsbur
- g&dil=EN&ref=takvim\n\nOpen the link before the match and you get the late
- st data. The match day may change.\nWomen's Football Scouting
+SUMMARY:VfL Wolfsburg - 1. FC Nürnberg · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, 1. FC Nürnberg:\nhttps://womenfootballscouti
+ ng.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20N%C3%BCrnberg&karsi=VfL%20Wolf
+ sburg&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=1.%20FC%20
- Nuremberg&karsi=VfL%20Wolfsburg&dil=EN&ref=takvim
+ N%C3%BCrnberg&karsi=VfL%20Wolfsburg&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:VfL Wolfsburg - 1. FC Nuremberg
+DESCRIPTION:VfL Wolfsburg - 1. FC Nürnberg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -211,25 +211,23 @@ DESCRIPTION:FC Bayern Munich - VfL Wolfsburg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-bl1-407-vfl-wolfsburg-rasenballsport-leipzig@womenfootballscout
- ing.com
+UID:wfs-mac-bl1-407-vfl-wolfsburg-rb-leipzig@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:VfL Wolfsburg - Rasenballsport Leipzig · Frauen-Bundesliga
-DESCRIPTION:Opponent report\, Rasenballsport Leipzig:\nhttps://womenfootbal
- lscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballsport%20Leipzig&karsi=Vf
- L%20Wolfsburg&dil=EN&ref=takvim\n\nOpen the link before the match and yo
- u get the latest data. The match day may change.\nWomen's Football Scoutin
- g
-URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=Rasenballs
- port%20Leipzig&karsi=VfL%20Wolfsburg&dil=EN&ref=takvim
+SUMMARY:VfL Wolfsburg - RB Leipzig · Frauen-Bundesliga
+DESCRIPTION:Opponent report\, RB Leipzig:\nhttps://womenfootballscouting.co
+ m/?lig=BL1&bolum=rakip&takim=RB%20Leipzig&karsi=VfL%20Wolfsburg&dil=EN&ref
+ =takvim\n\nOpen the link before the match and you get the latest data. Th
+ e match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL1&bolum=rakip&takim=RB%20Leipz
+ ig&karsi=VfL%20Wolfsburg&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:VfL Wolfsburg - Rasenballsport Leipzig
+DESCRIPTION:VfL Wolfsburg - RB Leipzig
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

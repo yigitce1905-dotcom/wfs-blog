@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Club matches//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TSG 1899 Hoffenheim II maçları ve rakip raporları (WFS)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wfs-mac-bl2-1349-sgs-essen-tsg-1899-hoffenheim-ii@womenfootballscouting
+ .com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:SGS Essen - TSG 1899 Hoffenheim II · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SGS Essen:\nhttps://womenfootballscouting.com/?l
+ ig=BL2&bolum=rakip&takim=SGS%20Essen&karsi=TSG%201899%20Hoffenheim%20II&di
+ l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=SGS%20Esse
+ n&karsi=TSG%201899%20Hoffenheim%20II&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:SGS Essen - TSG 1899 Hoffenheim II
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-bl2-1349-tsg-1899-hoffenheim-ii-sg-99-andernach@womenfootballsc
+ outing.com
+DTSTAMP:20261226T000000Z
+SEQUENCE:25
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:TSG 1899 Hoffenheim II - SG 99 Andernach · 2. Frauen-Bundesliga
+DESCRIPTION:Rakip raporu\, SG 99 Andernach:\nhttps://womenfootballscouting.
+ com/?lig=BL2&bolum=rakip&takim=SG%2099%20Andernach&karsi=TSG%201899%20Hoff
+ enheim%20II&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=BL2&bolum=rakip&takim=SG%2099%20
+ Andernach&karsi=TSG%201899%20Hoffenheim%20II&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:TSG 1899 Hoffenheim II - SG 99 Andernach
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -105,12 +105,13 @@ DESCRIPTION:Nojima Stella Kanagawa - Cerezo Osaka
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-6670-cerezo-osaka-ntv-beleza@womenfootballscouting.com
+UID:wfs-mac-japw-6670-cerezo-osaka-tokyo-verdy-beleza@womenfootballscouting
+ .com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Cerezo Osaka - NTV Beleza · WE League
+SUMMARY:Cerezo Osaka - Tokyo Verdy Beleza · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -119,28 +120,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Cerezo Osaka - NTV Beleza
+DESCRIPTION:Cerezo Osaka - Tokyo Verdy Beleza
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-6670-urawa-reds-diamonds-cerezo-osaka@womenfootballscoutin
- g.com
+UID:wfs-mac-japw-6670-urawa-reds-cerezo-osaka@womenfootballscouting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:Urawa Reds Diamonds - Cerezo Osaka · WE League
-DESCRIPTION:Rakip raporu\, Urawa Reds Diamonds:\nhttps://womenfootballscout
- ing.com/?lig=JAPW&bolum=rakip&takim=Urawa%20Reds%20Diamonds&dil=TR&ref=tak
- vim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
- ü değişebilir.\nWomen's Football Scouting
+SUMMARY:Urawa Reds - Cerezo Osaka · WE League
+DESCRIPTION:Rakip raporu\, Urawa Reds:\nhttps://womenfootballscouting.com/?
+ lig=JAPW&bolum=rakip&takim=Urawa%20Reds&dil=TR&ref=takvim\n\nLinki maçta
+ n önce açın\, rapor son verilerle gelir. Maç günü değişebilir.\nWo
+ men's Football Scouting
 URL:https://womenfootballscouting.com/?lig=JAPW&bolum=rakip&takim=Urawa%20R
- eds%20Diamonds&dil=TR&ref=takvim
+ eds&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Urawa Reds Diamonds - Cerezo Osaka
+DESCRIPTION:Urawa Reds - Cerezo Osaka
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -163,13 +163,13 @@ DESCRIPTION:Cerezo Osaka - RB Omiya Ardija Women
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-japw-6670-cerezo-osaka-jef-united-ichihara-chiba@womenfootballs
- couting.com
+UID:wfs-mac-japw-6670-cerezo-osaka-jef-united-chiba@womenfootballscouting.c
+ om
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:Cerezo Osaka - JEF United Ichihara Chiba · WE League
+SUMMARY:Cerezo Osaka - JEF United Chiba · WE League
 DESCRIPTION:WE League\, lig sayfası:\nhttps://womenfootballscouting.com/?l
  ig=JAPW&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footbal
  l Scouting
@@ -178,7 +178,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Cerezo Osaka - JEF United Ichihara Chiba
+DESCRIPTION:Cerezo Osaka - JEF United Chiba
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

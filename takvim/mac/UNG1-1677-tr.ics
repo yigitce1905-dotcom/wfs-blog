@@ -34,60 +34,61 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:Fehervar FC - Ferencváros Budapest · Női NB I
-DESCRIPTION:Rakip raporu\, Fehervar FC:\nhttps://womenfootballscouting.com/
- ?lig=UNG1&bolum=rakip&takim=Fehervar%20FC&karsi=Ferencv%C3%A1ros%20Budapes
- t&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
- lir. Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Fehervar%
- 20FC&karsi=Ferencv%C3%A1ros%20Budapest&dil=TR&ref=takvim
+SUMMARY:Fehérvár FC - Ferencváros Budapest · Női NB I
+DESCRIPTION:Rakip raporu\, Fehérvár FC:\nhttps://womenfootballscouting.co
+ m/?lig=UNG1&bolum=rakip&takim=Feh%C3%A9rv%C3%A1r%20FC&karsi=Ferencv%C3%A1r
+ os%20Budapest&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Feh%C3%A9
+ rv%C3%A1r%20FC&karsi=Ferencv%C3%A1ros%20Budapest&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Fehervar FC - Ferencváros Budapest
+DESCRIPTION:Fehérvár FC - Ferencváros Budapest
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-1677-ferencvaros-budapest-szent-mihaly-kft@womenfootballsc
- outing.com
+UID:wfs-mac-ung1-1677-ferencvaros-budapest-szent-mihaly-fc@womenfootballsco
+ uting.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:Ferencváros Budapest - Szent Mihaly KFT · Női NB I
-DESCRIPTION:Rakip raporu\, Szent Mihaly KFT:\nhttps://womenfootballscouting
- .com/?lig=UNG1&bolum=rakip&takim=Szent%20Mihaly%20KFT&karsi=Ferencv%C3%A1r
- os%20Budapest&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
- n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:Ferencváros Budapest - Szent Mihály FC · Női NB I
+DESCRIPTION:Rakip raporu\, Szent Mihály FC:\nhttps://womenfootballscouting
+ .com/?lig=UNG1&bolum=rakip&takim=Szent%20Mih%C3%A1ly%20FC&karsi=Ferencv%C3
+ %A1ros%20Budapest&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
 URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=Szent%20M
- ihaly%20KFT&karsi=Ferencv%C3%A1ros%20Budapest&dil=TR&ref=takvim
+ ih%C3%A1ly%20FC&karsi=Ferencv%C3%A1ros%20Budapest&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Ferencváros Budapest - Szent Mihaly KFT
+DESCRIPTION:Ferencváros Budapest - Szent Mihály FC
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-ung1-1677-mtk-hungaria-ferencvaros-budapest@womenfootballscouti
+UID:wfs-mac-ung1-1677-mtk-budapest-ferencvaros-budapest@womenfootballscouti
  ng.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:MTK Hungaria - Ferencváros Budapest · Női NB I
-DESCRIPTION:Rakip raporu\, MTK Hungaria:\nhttps://womenfootballscouting.com
- /?lig=UNG1&bolum=rakip&takim=MTK%20Hungaria&karsi=Ferencv%C3%A1ros%20Budap
+SUMMARY:MTK Budapest - Ferencváros Budapest · Női NB I
+DESCRIPTION:Rakip raporu\, MTK Budapest:\nhttps://womenfootballscouting.com
+ /?lig=UNG1&bolum=rakip&takim=MTK%20Budapest&karsi=Ferencv%C3%A1ros%20Budap
  est&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerl
  e gelir. Maç günü değişebilir.\nWomen's Football Scouting
-URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=MTK%20Hun
- garia&karsi=Ferencv%C3%A1ros%20Budapest&dil=TR&ref=takvim
+URL:https://womenfootballscouting.com/?lig=UNG1&bolum=rakip&takim=MTK%20Bud
+ apest&karsi=Ferencv%C3%A1ros%20Budapest&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:MTK Hungaria - Ferencváros Budapest
+DESCRIPTION:MTK Budapest - Ferencváros Budapest
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

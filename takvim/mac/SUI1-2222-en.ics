@@ -89,25 +89,26 @@ DESCRIPTION:Yverdon-Sport FC - Servette FCCF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-mac-sui1-2222-servette-fccf-grasshoppers-zurich@womenfootballscouti
- ng.com
+UID:wfs-mac-sui1-2222-servette-fccf-grasshopper-club-zurich@womenfootballsc
+ outing.com
 DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Servette FCCF - Grasshoppers Zürich · AXA Women's Super League
-DESCRIPTION:Opponent report\, Grasshoppers Zürich:\nhttps://womenfootballs
- couting.com/?lig=SUI1&bolum=rakip&takim=Grasshoppers%20Z%C3%BCrich&karsi=S
- ervette%20FCCF&dil=EN&ref=takvim\n\nOpen the link before the match and yo
- u get the latest data. The match day may change.\nWomen's Football Scoutin
- g
+SUMMARY:Servette FCCF - Grasshopper Club Zürich · AXA Women's Super Leagu
+ e
+DESCRIPTION:Opponent report\, Grasshopper Club Zürich:\nhttps://womenfootb
+ allscouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopper%20Club%20Z%C3%BCri
+ ch&karsi=Servette%20FCCF&dil=EN&ref=takvim\n\nOpen the link before the mat
+ ch and you get the latest data. The match day may change.\nWomen's Footbal
+ l Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=Grasshopp
- ers%20Z%C3%BCrich&karsi=Servette%20FCCF&dil=EN&ref=takvim
+ er%20Club%20Z%C3%BCrich&karsi=Servette%20FCCF&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Servette FCCF - Grasshoppers Zürich
+DESCRIPTION:Servette FCCF - Grasshopper Club Zürich
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -13,19 +13,20 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:ZFK TSC Kanjiza - ŽFK Milutinac 2023 - Zemun · Super Liga Žene
-DESCRIPTION:Opponent report\, ZFK TSC Kanjiza:\nhttps://womenfootballscouti
- ng.com/?lig=SLZ&bolum=rakip&takim=ZFK%20TSC%20Kanjiza&karsi=%C5%BDFK%20Mil
- utinac%202023%20-%20Zemun&dil=EN&ref=takvim\n\nOpen the link before the ma
- tch and you get the latest data. The match day may change.\nWomen's Footba
- ll Scouting
-URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=ZFK%20TSC%
- 20Kanjiza&karsi=%C5%BDFK%20Milutinac%202023%20-%20Zemun&dil=EN&ref=takvim
+SUMMARY:ŽFK TSC Kanjiža - ŽFK Milutinac 2023 - Zemun · Super Liga Žene
+DESCRIPTION:Opponent report\, ŽFK TSC Kanjiža:\nhttps://womenfootballscou
+ ting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%20TSC%20Kanji%C5%BEa&karsi=%C
+ 5%BDFK%20Milutinac%202023%20-%20Zemun&dil=EN&ref=takvim\n\nOpen the link b
+ efore the match and you get the latest data. The match day may change.\nWo
+ men's Football Scouting
+URL:https://womenfootballscouting.com/?lig=SLZ&bolum=rakip&takim=%C5%BDFK%2
+ 0TSC%20Kanji%C5%BEa&karsi=%C5%BDFK%20Milutinac%202023%20-%20Zemun&dil=EN&r
+ ef=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:ZFK TSC Kanjiza - ŽFK Milutinac 2023 - Zemun
+DESCRIPTION:ŽFK TSC Kanjiža - ŽFK Milutinac 2023 - Zemun
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

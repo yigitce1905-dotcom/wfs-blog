@@ -72,18 +72,18 @@ DTSTAMP:20261226T000000Z
 SEQUENCE:25
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:FC Rapperswil/Jona - FC Basel · AXA Women's Super League
-DESCRIPTION:Rakip raporu\, FC Rapperswil/Jona:\nhttps://womenfootballscouti
- ng.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil%2FJona&karsi=FC%20Basel
- &dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gel
- ir. Maç günü değişebilir.\nWomen's Football Scouting
+SUMMARY:FC Rapperswil-Jona - FC Basel · AXA Women's Super League
+DESCRIPTION:Rakip raporu\, FC Rapperswil-Jona:\nhttps://womenfootballscouti
+ ng.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapperswil-Jona&karsi=FC%20Basel&d
+ il=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
+ . Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=SUI1&bolum=rakip&takim=FC%20Rapp
- erswil%2FJona&karsi=FC%20Basel&dil=TR&ref=takvim
+ erswil-Jona&karsi=FC%20Basel&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:FC Rapperswil/Jona - FC Basel
+DESCRIPTION:FC Rapperswil-Jona - FC Basel
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
