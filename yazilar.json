@@ -1,7 +1,37 @@
 {
- "guncelleme": "2026-12-27",
+ "guncelleme": "2026-12-28",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "super-lig-ilk-yari-2026-27",
+   "tarih": "2026-12-28",
+   "okuma": 7,
+   "en": true,
+   "renk": [
+    "#c4b5fd",
+    "#fb923c"
+   ],
+   "kick": {
+    "tr": "LİG DOSYASI · 2026-27",
+    "en": "LEAGUE FILE · 2026-27"
+   },
+   "baslik": {
+    "tr": "Kadın Futbol Süper Ligi'nde ilk yarı: zirvedekiler puanı nerede kaybetti?",
+    "en": "Turkish Women's Super League at halfway: where did the top six drop points?"
+   },
+   "ozet": {
+    "tr": "Kadın Futbol Süper Ligi'nde ilk 15 hafta bitti. Puan durumu, ilk altı takımın kaybettiği 61 puanın dökümü ve ikinci yarının büyük maç takvimi.",
+    "en": "The first 15 weeks of the Turkish Women's Super League are done. The table, a breakdown of the 61 points the top six have dropped, and the big games of the second half."
+   },
+   "kart": {
+    "tr": "Liderle altıncının arası yalnızca 7 puan. İlk altı takım toplam 61 puan kaybetti, 50 puanı birbirleriyle oynadıkları maçlarda gitti. Kalanın çoğunu Yüksekovaspor'a karşı bıraktılar.",
+    "en": "Only 7 points separate the top six. They have dropped 61 points between them, 50 of those against each other. Most of the rest went in games against Yüksekovaspor."
+   },
+   "ek": {
+    "tr": "puan durumu, grafik ve büyük maç takvimiyle",
+    "en": "with the table, charts and the dates of the big games"
+   }
+  },
   {
    "slug": "kadin-futbolunda-yilin-11i-2026",
    "tarih": "2026-12-27",
