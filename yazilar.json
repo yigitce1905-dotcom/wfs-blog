@@ -3,6 +3,36 @@
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
+   "slug": "how-to-write-a-football-scouting-report",
+   "tarih": "2026-12-29",
+   "okuma": 7,
+   "en": true,
+   "renk": [
+    "#38bdf8",
+    "#a855f7"
+   ],
+   "kick": {
+    "tr": "REHBER",
+    "en": "GUIDE"
+   },
+   "baslik": {
+    "tr": "Futbolda scout raporu nasıl yazılır? Ücretsiz form ve altı gerçek örnek",
+    "en": "How to write a football scouting report: free template and six real examples"
+   },
+   "ozet": {
+    "tr": "Yazdırıp maça götürebileceğiniz ücretsiz gözlem formu, doldurulmuş bir örnek ve herkese açık altı gerçek scout raporu. Üyelik gerekmiyor.",
+    "en": "A free scouting report template (PDF) to print and take to the match, a filled-in example and six real scouting reports that anyone can read. No sign-up."
+   },
+   "kart": {
+    "tr": "Maçta neye bakılır, form nasıl doldurulur, rapora hangi cümle yazılır? Adım adım, uydurma bir oyuncu üzerinde.",
+    "en": "What to look at during the match, how to fill in the form and which sentences belong in the report. Step by step, with a made-up player."
+   },
+   "ek": {
+    "tr": "ücretsiz gözlem formuyla (PDF)",
+    "en": "with a free observation form (PDF)"
+   }
+  },
+  {
    "slug": "bir-sezonu-kac-oyuncu-tasir",
    "tarih": "2026-12-29",
    "okuma": 7,
