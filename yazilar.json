@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28",
+ "guncelleme": "2026-12-29",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
@@ -635,7 +635,7 @@
   {
    "slug": "kis-transfer-donemi-2027-ulke-ulke",
    "tarih": "2026-11-28",
-   "okuma": 4,
+   "okuma": 6,
    "en": true,
    "renk": [
     "#3ddc97",
@@ -646,20 +646,20 @@
     "en": "TRANSFER WINDOW"
    },
    "baslik": {
-    "tr": "Kış Transfer Dönemi 2027: 38 Ülkenin Tescil Takvimi",
-    "en": "Winter Transfer Windows 2027: Registration Dates in 38 Countries"
+    "tr": "Kadın Futbolunda Ocak 2027 Transfer Dönemi: 41 Ülkenin Tarihleri",
+    "en": "Women's Transfer Window January 2027: Dates in 41 Countries"
    },
    "ozet": {
-    "tr": "Kadın futbolunda 2027 kış transfer (tescil) dönemleri: 38 ülkenin açılış ve kapanış tarihleri, dönem süreleri, takvim yılı sezonu oynayan liglerin geçen yılki dönemleri ve hazırlık için Sözleşme Takibi.",
-    "en": "Women's football winter transfer (registration) windows 2027: opening and closing dates in 38 countries, window lengths, last year's windows for the calendar-year leagues, and Contract Watch for planning."
+    "tr": "Kadın futbolunda Ocak 2027 transfer dönemi ne zaman açılıyor, ne zaman kapanıyor? 41 ülkenin tarihleri, kapanış saatleri ve dönemden sonra serbest oyuncu kuralı.",
+    "en": "When the women's January 2027 transfer window opens and closes in 41 countries, with deadline times for the WSL, Liga F and Serie A and the rules for free agents."
    },
    "kart": {
-    "tr": "38 ülke, tek takvim: kış transfer dönemleri ne zaman açılıp kapanıyor?",
-    "en": "38 countries, one calendar: when do the winter transfer windows open and close?"
+    "tr": "41 ülke, tek takvim: transfer dönemi ne zaman kapanıyor, sonra kim alınabiliyor?",
+    "en": "41 countries, one calendar: when does the window close, and who can still join after that?"
    },
    "ek": {
-    "tr": "zaman çizelgesi ve tarih tablosuyla",
-    "en": "with a timeline and a table of dates"
+    "tr": "kapanış saatleri ve yedi ülkenin kuralıyla",
+    "en": "with deadline times and seven countries' rules"
    }
   },
   {

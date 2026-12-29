@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Faroe Islands · winter transfer window 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-FRO-acilis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Faroe Islands · winter transfer window opens (women's football)
+DESCRIPTION:Window: 8 January – 15 March 2027. Closes at 16:00\, Faroes
+ e time.\nThe dates come from the Faroe Islands FA: one window for all play
+ ers aged 15 and over.\nConfirm the last day with your own association.\nUp
+ -to-date windows and how many players are available on a free transfer i
+ n each position: https://womenfootballscouting.com/?ocak=1&dil=EN&ulke=FRO
+ &ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-FRO-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Faroe Islands · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Monday 15 March 2027. Closes at 16:00\, Faroese time.
+ \nThe dates come from the Faroe Islands FA: one window for all players age
+ d 15 and over.\nConfirm the last day with your own association.\nUp-to-dat
+ e windows and how many players are available on a free transfer in each po
+ sition: https://womenfootballscouting.com/?ocak=1&dil=EN&ulke=FRO&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Faroe Islands · winter transfer window closes (women's footbal
+ l)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

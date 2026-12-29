@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Serbia · winter transfer window 2027 (WFS)
 BEGIN:VEVENT
 UID:wfs-kis2027-SRB-acilis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Serbia · winter transfer window opens (women's football)
@@ -17,7 +17,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-SRB-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Serbia · winter transfer window closes (women's football)

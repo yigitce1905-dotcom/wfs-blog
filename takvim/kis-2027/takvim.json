@@ -1,7 +1,7 @@
 {
- "guncelleme": "2026-12-22",
- "link_kontrol": "2026-12-23",
- "aciklama": "acilis ve kapanis: 'kaynak' alanındaki takvim (FIFA; Türkiye'de TFF). takvim_acilis / takvim_kapanis: .ics dosyalarında ve PDF'te kullanılan günler. kaynak2: true ise federasyonun ya da ligin kendi tarihleri de okundu ('link', link_kontrol günü; İngiltere'de lig duyurusunu aktaran kulüp sayfası), false ise tek kaynak var.",
+ "guncelleme": "2026-12-29",
+ "link_kontrol": "2026-12-29",
+ "aciklama": "acilis ve kapanis: 'kaynak' alanındaki takvim (FIFA; Türkiye'de TFF, takvim yılı liglerinde kendi federasyonu). takvim_acilis / takvim_kapanis: .ics dosyalarında ve PDF'te kullanılan günler. kaynak2: true ise federasyonun ya da ligin kendi tarihleri de okundu ('link', link_kontrol günü; İngiltere'de lig duyurusunu aktaran kulüp sayfası), false ise tek kaynak var.",
  "ulkeler": {
   "NGA": {
    "ulke": "Nijerya",
@@ -125,6 +125,19 @@
    "not_en": "Source: FIFA's calendar. The Italian FA's official notice 238/A gives the same dates. Closes at 20:00, Italian time.",
    "link": "https://files.figc.it/version/c:YjdjNzk0YzQtMDJjNC00:OGZhZGViZjctZGIxZi00/238%20-%20Termini%20e%20disposizioni%20regolamentari%20tesseramento%20societ%C3%A0%20Serie%20A%20femminile%202026-2027.pdf"
   },
+  "POR": {
+   "ulke": "Portekiz",
+   "ulke_en": "Portugal",
+   "acilis": "2027-01-04",
+   "kapanis": "2027-02-06",
+   "takvim_acilis": "2027-01-04",
+   "takvim_kapanis": "2027-02-01",
+   "kaynak": "FIFA takvimi",
+   "kaynak2": true,
+   "not_tr": "Son gün Portekiz Futbol Federasyonu'nun sezon bildirisinden; FIFA takvimi 6 Şubat diyor.",
+   "not_en": "The last day comes from the Portuguese FA's season notice; FIFA's calendar says 6 February.",
+   "link": "https://afalgarve.pt/wp-content/uploads/2026/07/co1-fpf.pdf"
+  },
   "FRA": {
    "ulke": "Fransa",
    "ulke_en": "France",
@@ -170,18 +183,6 @@
    "kapanis": "2027-02-05",
    "takvim_acilis": "2027-01-04",
    "takvim_kapanis": "2027-02-05",
-   "kaynak": "FIFA takvimi",
-   "kaynak2": false,
-   "not_tr": "Kaynak: yalnız FIFA takvimi.",
-   "not_en": "Source: FIFA's calendar only."
-  },
-  "POR": {
-   "ulke": "Portekiz",
-   "ulke_en": "Portugal",
-   "acilis": "2027-01-04",
-   "kapanis": "2027-02-06",
-   "takvim_acilis": "2027-01-04",
-   "takvim_kapanis": "2027-02-06",
    "kaynak": "FIFA takvimi",
    "kaynak2": false,
    "not_tr": "Kaynak: yalnız FIFA takvimi.",
@@ -465,6 +466,45 @@
    "kaynak2": false,
    "not_tr": "Kaynak: yalnız FIFA takvimi.",
    "not_en": "Source: FIFA's calendar only."
+  },
+  "EST": {
+   "ulke": "Estonya",
+   "ulke_en": "Estonia",
+   "acilis": "2027-01-01",
+   "kapanis": "2027-03-18",
+   "takvim_acilis": "2027-01-01",
+   "takvim_kapanis": "2027-03-18",
+   "kaynak": "federasyon",
+   "kaynak2": false,
+   "not_tr": "Tarihler Estonya federasyonunun 2027 kadınlar ligi kurallarından (Meistriliiga).",
+   "not_en": "The dates come from the Estonian FA's 2027 rules for the women's Meistriliiga.",
+   "link": "https://www.jalgpall.ee/docs/3%20Eesti%202027.%20a%20naiste%20meistriv%F5istluste%20juhend.pdf"
+  },
+  "FRO": {
+   "ulke": "Faroe Adaları",
+   "ulke_en": "Faroe Islands",
+   "acilis": "2027-01-08",
+   "kapanis": "2027-03-15",
+   "takvim_acilis": "2027-01-08",
+   "takvim_kapanis": "2027-03-15",
+   "kaynak": "federasyon",
+   "kaynak2": false,
+   "not_tr": "Tarihler Faroe Adaları federasyonundan; 15 yaşından büyük bütün oyuncular için tek dönem. Kapanış saati 16:00 (Faroe saatiyle).",
+   "not_en": "The dates come from the Faroe Islands FA: one window for all players aged 15 and over. Closes at 16:00, Faroese time.",
+   "link": "https://www.fsf.fo/kappingar-og-urslit/flytingarvindeygad/"
+  },
+  "SWE": {
+   "ulke": "İsveç",
+   "ulke_en": "Sweden",
+   "acilis": "2027-01-28",
+   "kapanis": "2027-03-24",
+   "takvim_acilis": "2027-01-28",
+   "takvim_kapanis": "2027-03-24",
+   "kaynak": "federasyon",
+   "kaynak2": false,
+   "not_tr": "Tarihler İsveç Futbol Federasyonu'nun 2027 kurallarından; profesyonel oyuncular için.",
+   "not_en": "The dates come from the Swedish FA's 2027 rules and apply to professional players.",
+   "link": "https://www.svenskfotboll.se/4ad4d9/globalassets/svff/dokumentdokumentblock/tavling/tavlingsforeskrifter/2027/rb-2027-v1-2026-11-27.pdf"
   }
  }
 }

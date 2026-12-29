@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Winter transfer windows 2027 · closing days (WFS)
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-NGA-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Nigeria · winter transfer window closes (women's football)
@@ -17,7 +17,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-CYP-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Cyprus · winter transfer window closes (women's football)
@@ -29,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MAR-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Morocco · winter transfer window closes (women's football)
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-KSA-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Saudi Arabia · winter transfer window closes (women's football)
@@ -53,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-DEN-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Denmark · winter transfer window closes (women's football)
@@ -66,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-GER-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Germany · winter transfer window closes (women's football)
@@ -78,7 +78,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ITA-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Italy · winter transfer window closes (women's football)
@@ -92,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-LUX-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Luxembourg · winter transfer window closes (women's football)
@@ -103,8 +103,21 @@ DESCRIPTION:Last day: Monday 1 February 2027.\nSource: FIFA's calendar only
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-POR-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Portugal · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Monday 1 February 2027.\nThe last day comes from th
+ e Portuguese FA's season notice\; FIFA's calendar says 6 February.\nConfir
+ m the last day with your own association.\nUp-to-date windows and how man
+ y players are available on a free transfer in each position: https://women
+ footballscouting.com/?ocak=1&dil=EN&ulke=POR&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ESP-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Spain · winter transfer window closes (women's football)
@@ -117,7 +130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-BEL-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Belgium · winter transfer window closes (women's football)
@@ -129,7 +142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-JPN-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Japan · winter transfer window closes (women's football)
@@ -141,7 +154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ENG-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:England · winter transfer window closes (women's football)
@@ -154,7 +167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-FRA-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:France · winter transfer window closes (women's football)
@@ -166,7 +179,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-NED-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Netherlands · winter transfer window closes (women's football)
@@ -180,7 +193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-BIH-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Bosnia and Herzegovina · winter transfer window closes (women's fo
@@ -193,7 +206,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MLT-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Malta · winter transfer window closes (women's football)
@@ -205,7 +218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-SCO-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Scotland · winter transfer window closes (women's football)
@@ -216,20 +229,8 @@ DESCRIPTION:Last day: Friday 5 February 2027.\nSource: FIFA's calendar only
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-hepsi-POR-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Portugal · winter transfer window closes (women's football)
-DESCRIPTION:Last day: Saturday 6 February 2027.\nSource: FIFA's calendar on
- ly.\nConfirm the last day with your own association.\nUp-to-date windows a
- nd how many players are available on a free transfer in each position: htt
- ps://womenfootballscouting.com/?ocak=1&dil=EN&ulke=POR&ref=ics
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-AUT-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Austria · winter transfer window closes (women's football)
@@ -241,7 +242,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ROU-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Romania · winter transfer window closes (women's football)
@@ -253,7 +254,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-WAL-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Wales · winter transfer window closes (women's football)
@@ -267,7 +268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MEX-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Mexico · winter transfer window closes (women's football)
@@ -279,7 +280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ALB-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Albania · winter transfer window closes (women's football)
@@ -291,7 +292,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ISR-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Israel · winter transfer window closes (women's football)
@@ -303,7 +304,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MKD-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:North Macedonia · winter transfer window closes (women's football)
@@ -315,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-CZE-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Czechia · winter transfer window closes (women's football)
@@ -327,7 +328,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-SRB-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Serbia · winter transfer window closes (women's football)
@@ -339,7 +340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-HUN-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Hungary · winter transfer window closes (women's football)
@@ -351,7 +352,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-SVN-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Slovenia · winter transfer window closes (women's football)
@@ -363,7 +364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-SUI-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Switzerland · winter transfer window closes (women's football)
@@ -375,7 +376,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MNE-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Montenegro · winter transfer window closes (women's football)
@@ -387,7 +388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-CRO-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Croatia · winter transfer window closes (women's football)
@@ -399,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ARM-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Armenia · winter transfer window closes (women's football)
@@ -411,7 +412,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-POL-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Poland · winter transfer window closes (women's football)
@@ -423,7 +424,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-UKR-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Ukraine · winter transfer window closes (women's football)
@@ -434,8 +435,21 @@ DESCRIPTION:Last day: Tuesday 2 March 2027.\nSource: FIFA's calendar only.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-FRO-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Faroe Islands · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Monday 15 March 2027. Closes at 16:00\, Faroese time.
+ \nThe dates come from the Faroe Islands FA: one window for all players age
+ d 15 and over.\nConfirm the last day with your own association.\nUp-to-dat
+ e windows and how many players are available on a free transfer in each po
+ sition: https://womenfootballscouting.com/?ocak=1&dil=EN&ulke=FRO&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MDA-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Moldova · winter transfer window closes (women's football)
@@ -447,7 +461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-BUL-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Bulgaria · winter transfer window closes (women's football)
@@ -458,8 +472,34 @@ DESCRIPTION:Last day: Thursday 18 March 2027.\nSource: FIFA's calendar only
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-EST-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Estonia · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Thursday 18 March 2027.\nThe dates come from the Esto
+ nian FA's 2027 rules for the women's Meistriliiga.\nConfirm the last day w
+ ith your own association.\nUp-to-date windows and how many players are ava
+ ilable on a free transfer in each position: https://womenfootballscouting.
+ com/?ocak=1&dil=EN&ulke=EST&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-SWE-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Sweden · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Wednesday 24 March 2027.\nThe dates come from the Swe
+ dish FA's 2027 rules and apply to professional players.\nConfirm the las
+ t day with your own association.\nUp-to-date windows and how many player
+ s are available on a free transfer in each position: https://womenfootball
+ scouting.com/?ocak=1&dil=EN&ulke=SWE&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-TUR-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Türkiye · winter transfer window closes (women's football)

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Faroe Adaları · kış transfer dönemi 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-FRO-acilis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Faroe Adaları · kış transfer dönemi açılıyor (kadın futbol
+ u)
+DESCRIPTION:Dönem: 8 Ocak – 15 Mart 2027. Kapanış saati 16:00 (Faroe s
+ aatiyle).\nTarihler Faroe Adaları federasyonundan\; 15 yaşından büyü
+ k bütün oyuncular için tek dönem.\nSon günü federasyonunuzla teyit e
+ din.\nGüncel tarihler ve mevki mevki bonservissiz oyuncu sayıları: http
+ s://womenfootballscouting.com/?ocak=1&dil=TR&ulke=FRO&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-FRO-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Faroe Adaları · kış transfer dönemi kapanıyor (kadın futbolu
+ )
+DESCRIPTION:Son gün: 15 Mart 2027 Pazartesi. Kapanış saati 16:00 (Faro
+ e saatiyle).\nTarihler Faroe Adaları federasyonundan\; 15 yaşından büy
+ ük bütün oyuncular için tek dönem.\nSon günü federasyonunuzla teyi
+ t edin.\nGüncel tarihler ve mevki mevki bonservissiz oyuncu sayıları: h
+ ttps://womenfootballscouting.com/?ocak=1&dil=TR&ulke=FRO&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Faroe Adaları · kış transfer dönemi kapanıyor (kadın fut
+ bolu)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

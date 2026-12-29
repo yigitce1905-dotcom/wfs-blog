@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Kış transfer dönemleri 2027 · son günler (WFS)
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-NGA-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Nijerya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -17,7 +17,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MAR-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Fas · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -29,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-CYP-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Kıbrıs · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-KSA-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Suudi Arabistan · kış transfer dönemi kapanıyor (kadın futbol
@@ -54,7 +54,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-GER-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Almanya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -66,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-DEN-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Danimarka · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ITA-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:İtalya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -92,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-LUX-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Lüksemburg · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -103,8 +103,21 @@ DESCRIPTION:Son gün: 1 Şubat 2027 Pazartesi.\nKaynak: yalnız FIFA takvim
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-POR-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Portekiz · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 1 Şubat 2027 Pazartesi.\nSon gün Portekiz Futbol Fe
+ derasyonu'nun sezon bildirisinden\; FIFA takvimi 6 Şubat diyor.\nSon gün
+ ü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bonservis
+ siz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&dil=TR&ul
+ ke=POR&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ESP-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:İspanya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -117,7 +130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-BEL-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Belçika · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -129,7 +142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-JPN-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Japonya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -141,7 +154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-FRA-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Fransa · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -153,7 +166,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-NED-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Hollanda · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -167,7 +180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ENG-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:İngiltere · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -180,7 +193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-BIH-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Bosna Hersek · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -192,7 +205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-SCO-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:İskoçya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -204,7 +217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MLT-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Malta · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -215,20 +228,8 @@ DESCRIPTION:Son gün: 5 Şubat 2027 Cuma.\nKaynak: yalnız FIFA takvimi.\nS
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wfs-kis2027-hepsi-POR-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Portekiz · kış transfer dönemi kapanıyor (kadın futbolu)
-DESCRIPTION:Son gün: 6 Şubat 2027 Cumartesi.\nKaynak: yalnız FIFA takvim
- i.\nSon günü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mev
- ki bonservissiz oyuncu sayıları: https://womenfootballscouting.com/?ocak
- =1&dil=TR&ulke=POR&ref=ics
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-AUT-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Avusturya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -240,7 +241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-WAL-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Galler · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -254,7 +255,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ROU-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Romanya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -266,7 +267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MEX-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Meksika · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -278,7 +279,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ALB-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Arnavutluk · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -290,7 +291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ISR-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:İsrail · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -302,7 +303,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MKD-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Kuzey Makedonya · kış transfer dönemi kapanıyor (kadın futbol
@@ -315,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-CZE-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Çekya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -327,7 +328,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-SRB-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Sırbistan · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -339,7 +340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-HUN-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Macaristan · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -351,7 +352,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-SUI-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:İsviçre · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -363,7 +364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-SVN-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Slovenya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -375,7 +376,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MNE-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Karadağ · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -387,7 +388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-CRO-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Hırvatistan · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -399,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-ARM-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ermenistan · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -411,7 +412,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-POL-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Polonya · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -423,7 +424,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-UKR-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Ukrayna · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -434,8 +435,22 @@ DESCRIPTION:Son gün: 2 Mart 2027 Salı.\nKaynak: yalnız FIFA takvimi.\nSo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-FRO-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Faroe Adaları · kış transfer dönemi kapanıyor (kadın futbolu
+ )
+DESCRIPTION:Son gün: 15 Mart 2027 Pazartesi. Kapanış saati 16:00 (Faro
+ e saatiyle).\nTarihler Faroe Adaları federasyonundan\; 15 yaşından büy
+ ük bütün oyuncular için tek dönem.\nSon günü federasyonunuzla teyi
+ t edin.\nGüncel tarihler ve mevki mevki bonservissiz oyuncu sayıları: h
+ ttps://womenfootballscouting.com/?ocak=1&dil=TR&ulke=FRO&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-MDA-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Moldova · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -447,7 +462,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-BUL-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Bulgaristan · kış transfer dönemi kapanıyor (kadın futbolu)
@@ -458,8 +473,34 @@ DESCRIPTION:Son gün: 18 Mart 2027 Perşembe.\nKaynak: yalnız FIFA takvimi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-EST-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Estonya · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 18 Mart 2027 Perşembe.\nTarihler Estonya federasyonu
+ nun 2027 kadınlar ligi kurallarından (Meistriliiga).\nSon günü federas
+ yonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bonservissiz oyunc
+ u sayıları: https://womenfootballscouting.com/?ocak=1&dil=TR&ulke=EST&re
+ f=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-hepsi-SWE-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:İsveç · kış transfer dönemi kapanıyor (kadın futbolu)
+DESCRIPTION:Son gün: 24 Mart 2027 Çarşamba.\nTarihler İsveç Futbol Fed
+ erasyonu'nun 2027 kurallarından\; profesyonel oyuncular için.\nSon gün
+ ü federasyonunuzla teyit edin.\nGüncel tarihler ve mevki mevki bonservis
+ siz oyuncu sayıları: https://womenfootballscouting.com/?ocak=1&dil=TR&ul
+ ke=SWE&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wfs-kis2027-hepsi-TUR-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Türkiye · kış transfer dönemi kapanıyor (kadın futbolu)

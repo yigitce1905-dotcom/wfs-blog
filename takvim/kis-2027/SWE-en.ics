@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Sweden · winter transfer window 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-SWE-acilis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Sweden · winter transfer window opens (women's football)
+DESCRIPTION:Window: 28 January – 24 March 2027.\nThe dates come from th
+ e Swedish FA's 2027 rules and apply to professional players.\nConfirm th
+ e last day with your own association.\nUp-to-date windows and how many pla
+ yers are available on a free transfer in each position: https://womenfootb
+ allscouting.com/?ocak=1&dil=EN&ulke=SWE&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-SWE-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Sweden · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Wednesday 24 March 2027.\nThe dates come from the Swe
+ dish FA's 2027 rules and apply to professional players.\nConfirm the las
+ t day with your own association.\nUp-to-date windows and how many player
+ s are available on a free transfer in each position: https://womenfootball
+ scouting.com/?ocak=1&dil=EN&ulke=SWE&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Sweden · winter transfer window closes (women's football)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

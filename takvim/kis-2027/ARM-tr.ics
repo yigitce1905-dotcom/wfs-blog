@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Ermenistan · kış transfer dönemi 2027 (WFS)
 BEGIN:VEVENT
 UID:wfs-kis2027-ARM-acilis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Ermenistan · kış transfer dönemi açılıyor (kadın futbolu)
@@ -17,7 +17,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-ARM-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ermenistan · kış transfer dönemi kapanıyor (kadın futbolu)

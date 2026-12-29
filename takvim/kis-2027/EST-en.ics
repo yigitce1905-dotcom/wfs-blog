@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//Winter windows 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Estonia · winter transfer window 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-kis2027-EST-acilis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Estonia · winter transfer window opens (women's football)
+DESCRIPTION:Window: 1 January – 18 March 2027.\nThe dates come from the E
+ stonian FA's 2027 rules for the women's Meistriliiga.\nConfirm the last da
+ y with your own association.\nUp-to-date windows and how many players ar
+ e available on a free transfer in each position: https://womenfootballscou
+ ting.com/?ocak=1&dil=EN&ulke=EST&ref=ics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-kis2027-EST-kapanis@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Estonia · winter transfer window closes (women's football)
+DESCRIPTION:Last day: Thursday 18 March 2027.\nThe dates come from the Esto
+ nian FA's 2027 rules for the women's Meistriliiga.\nConfirm the last day w
+ ith your own association.\nUp-to-date windows and how many players are ava
+ ilable on a free transfer in each position: https://womenfootballscouting.
+ com/?ocak=1&dil=EN&ulke=EST&ref=ics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Estonia · winter transfer window closes (women's football)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

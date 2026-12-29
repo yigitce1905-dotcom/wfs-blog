@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Czechia · winter transfer window 2027 (WFS)
 BEGIN:VEVENT
 UID:wfs-kis2027-CZE-acilis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Czechia · winter transfer window opens (women's football)
@@ -17,7 +17,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-kis2027-CZE-kapanis@womenfootballscouting.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Czechia · winter transfer window closes (women's football)
