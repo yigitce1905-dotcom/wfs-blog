@@ -3,6 +3,36 @@
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
+   "slug": "bir-sezonu-kac-oyuncu-tasir",
+   "tarih": "2026-12-29",
+   "okuma": 7,
+   "en": true,
+   "renk": [
+    "#fb923c",
+    "#c4b5fd"
+   ],
+   "kick": {
+    "tr": "KADRO KURMAK",
+    "en": "SQUAD BUILDING"
+   },
+   "baslik": {
+    "tr": "Bir sezonu kaç oyuncu taşır?",
+    "en": "How many players does it take to carry a season?"
+   },
+   "ozet": {
+    "tr": "Lig maçları biten beş ligde 58 takımın dakikalarını topladık. Ortalama bir takım sezonda 26 oyuncu kullanmış, dakikaların onda dokuzunu 16 oyuncu oynamış. Yazının sonunda boş bir kadro haritası var.",
+    "en": "We added up the minutes of 58 teams in five leagues that have finished their season. The average team used 26 players, and 16 of them covered 90% of the minutes. There is a blank squad map at the end."
+   },
+   "kart": {
+    "tr": "Ortalama bir takım sezonda 26 oyuncu kullanıyor, dakikaların onda dokuzunu 16 oyuncu oynuyor. Yazının sonunda boş bir kadro haritası var.",
+    "en": "The average team uses 26 players in a season, and 16 of them cover 90% of the minutes. With a blank squad map at the end."
+   },
+   "ek": {
+    "tr": "grafikler, lig tablosu ve indirilebilir kadro haritasıyla",
+    "en": "with charts, a league table and a squad map to download"
+   }
+  },
+  {
    "slug": "super-lig-ilk-yari-2026-27",
    "tarih": "2026-12-28",
    "okuma": 7,
