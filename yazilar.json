@@ -3,6 +3,37 @@
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
+   "slug": "football-squad-planning-template",
+   "tarih": "2026-12-29",
+   "okuma": 6,
+   "en": true,
+   "renk": [
+    "#34d399",
+    "#60a5fa"
+   ],
+   "kick": {
+    "tr": "REHBER",
+    "en": "GUIDE"
+   },
+   "baslik": {
+    "tr": "Kadro planlaması nasıl yapılır? Ücretsiz Excel dosyası ve örnek bir kulüp",
+    "en": "Football squad planning: a free Excel template and a worked example"
+   },
+   "ozet": {
+    "tr": "Kadronuzu yazın, dosya hangi mevkide kaç oyuncu arayacağınızı göstersin. Ücretsiz Excel, üyelik gerekmiyor. Uydurma bir kulüp üzerinden adım adım anlattık.",
+    "en": "Type in your squad and this free Excel template shows how many players to look for in each position. No sign-up. With a worked example for a made-up club."
+   },
+   "kart": {
+    "tr": "Oyuncularınızı yazın, her mevkide kaç oyuncu arayacağınızı dosya hesaplasın. Ücretsiz Excel.",
+    "en": "Type in your players and the file works out how many you need in each position. Free Excel file."
+   },
+   "ek": {
+    "tr": "Boş dosya ve örnek kadro",
+    "en": "an empty file and a filled-in example"
+   },
+   "webp": true
+  },
+  {
    "slug": "most-expensive-womens-football-transfers",
    "tarih": "2026-12-29",
    "okuma": 7,
