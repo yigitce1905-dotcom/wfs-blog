@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-fc-como-women-us-sassuolo-calcio@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:FC Como Women - US Sassuolo Calcio · Serie A Women
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-us-sassuolo-calcio-inter-milano@womenfootballscouting.
  com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:US Sassuolo Calcio - Inter Milano · Serie A Women
@@ -50,15 +50,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-as-roma-us-sassuolo-calcio@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270131
 SUMMARY:AS Roma - US Sassuolo Calcio · Serie A Women
 DESCRIPTION:Rakip raporu\, AS Roma:\nhttps://womenfootballscouting.com/?lig
  =IT1&bolum=rakip&takim=AS%20Roma&karsi=US%20Sassuolo%20Calcio&dil=TR&ref=t
- akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin gü
- nü henüz belli değil.\nWomen's Football Scouting
+ akvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç gün
+ ü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AS%20Roma&
  karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
@@ -71,15 +71,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-us-sassuolo-calcio-acf-fiorentina@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270207
 SUMMARY:US Sassuolo Calcio - ACF Fiorentina · Serie A Women
 DESCRIPTION:Rakip raporu\, ACF Fiorentina:\nhttps://womenfootballscouting.c
  om/?lig=IT1&bolum=rakip&takim=ACF%20Fiorentina&karsi=US%20Sassuolo%20Calci
  o&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
- lir. Kesin günü henüz belli değil.\nWomen's Football Scouting
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=ACF%20Fior
  entina&karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
@@ -92,15 +92,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-napoli-women-us-sassuolo-calcio@womenfootballscouting.
  com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270214
 SUMMARY:Napoli Women - US Sassuolo Calcio · Serie A Women
 DESCRIPTION:Rakip raporu\, Napoli Women:\nhttps://womenfootballscouting.com
  /?lig=IT1&bolum=rakip&takim=Napoli%20Women&karsi=US%20Sassuolo%20Calcio&di
  l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
- . Kesin günü henüz belli değil.\nWomen's Football Scouting
+ . Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Napoli%20W
  omen&karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
@@ -112,15 +112,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-us-sassuolo-calcio-como-1907@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270221
 SUMMARY:US Sassuolo Calcio - Como 1907 · Serie A Women
 DESCRIPTION:Rakip raporu\, Como 1907:\nhttps://womenfootballscouting.com/?l
  ig=IT1&bolum=rakip&takim=Como%201907&karsi=US%20Sassuolo%20Calcio&dil=TR&r
- ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesi
- n günü henüz belli değil.\nWomen's Football Scouting
+ ef=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Ma
+ ç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Como%20190
  7&karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
@@ -132,15 +132,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-parma-us-sassuolo-calcio@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270314
 SUMMARY:Parma - US Sassuolo Calcio · Serie A Women
 DESCRIPTION:Rakip raporu\, Parma:\nhttps://womenfootballscouting.com/?lig=I
  T1&bolum=rakip&takim=Parma&karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
- \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin günü h
- enüz belli değil.\nWomen's Football Scouting
+ \n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç günü de
+ ğişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Parma&kars
  i=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
@@ -153,15 +153,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-us-sassuolo-calcio-juventus-fc@womenfootballscouting.c
  om
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270321
 SUMMARY:US Sassuolo Calcio - Juventus FC · Serie A Women
 DESCRIPTION:Rakip raporu\, Juventus FC:\nhttps://womenfootballscouting.com/
  ?lig=IT1&bolum=rakip&takim=Juventus%20FC&karsi=US%20Sassuolo%20Calcio&dil=
- TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. K
- esin günü henüz belli değil.\nWomen's Football Scouting
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Juventus%2
  0FC&karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
@@ -174,15 +174,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-ternana-women-us-sassuolo-calcio@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270404
 SUMMARY:Ternana Women - US Sassuolo Calcio · Serie A Women
 DESCRIPTION:Rakip raporu\, Ternana Women:\nhttps://womenfootballscouting.co
  m/?lig=IT1&bolum=rakip&takim=Ternana%20Women&karsi=US%20Sassuolo%20Calcio&
  dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
- r. Kesin günü henüz belli değil.\nWomen's Football Scouting
+ r. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Ternana%20
  Women&karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
@@ -194,15 +194,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-us-sassuolo-calcio-ac-milan@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270411
 SUMMARY:US Sassuolo Calcio - AC Milan · Serie A Women
 DESCRIPTION:Rakip raporu\, AC Milan:\nhttps://womenfootballscouting.com/?li
  g=IT1&bolum=rakip&takim=AC%20Milan&karsi=US%20Sassuolo%20Calcio&dil=TR&ref
- =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Kesin g
- ünü henüz belli değil.\nWomen's Football Scouting
+ =takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. Maç g
+ ünü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AC%20Milan
  &karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
@@ -215,15 +215,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-lazio-women-us-sassuolo-calcio@womenfootballscouting.c
  om
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270502
 SUMMARY:Lazio Women - US Sassuolo Calcio · Serie A Women
 DESCRIPTION:Rakip raporu\, Lazio Women:\nhttps://womenfootballscouting.com/
  ?lig=IT1&bolum=rakip&takim=Lazio%20Women&karsi=US%20Sassuolo%20Calcio&dil=
- TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. K
- esin günü henüz belli değil.\nWomen's Football Scouting
+ TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir. M
+ aç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Lazio%20Wo
  men&karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
@@ -236,15 +236,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-us-sassuolo-calcio-fc-como-women@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270509
 SUMMARY:US Sassuolo Calcio - FC Como Women · Serie A Women
 DESCRIPTION:Rakip raporu\, FC Como Women:\nhttps://womenfootballscouting.co
  m/?lig=IT1&bolum=rakip&takim=FC%20Como%20Women&karsi=US%20Sassuolo%20Calci
  o&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
- lir. Kesin günü henüz belli değil.\nWomen's Football Scouting
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=FC%20Como%
  20Women&karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
@@ -257,15 +257,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-6329-inter-milano-us-sassuolo-calcio@womenfootballscouting.
  com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270515
-DTEND;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270516
 SUMMARY:Inter Milano - US Sassuolo Calcio · Serie A Women
 DESCRIPTION:Rakip raporu\, Inter Milano:\nhttps://womenfootballscouting.com
  /?lig=IT1&bolum=rakip&takim=Inter%20Milano&karsi=US%20Sassuolo%20Calcio&di
  l=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle gelir
- . Kesin günü henüz belli değil.\nWomen's Football Scouting
+ . Maç günü değişebilir.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Inter%20Mi
  lano&karsi=US%20Sassuolo%20Calcio&dil=TR&ref=takvim
 TRANSP:TRANSPARENT

@@ -8,8 +8,8 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-inter-milano-como-1907@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Inter Milano - Como 1907 · Serie A Women
@@ -28,8 +28,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-como-1907-lazio-women@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Como 1907 - Lazio Women · Serie A Women
@@ -48,15 +48,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-ac-milan-como-1907@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270131
 SUMMARY:AC Milan - Como 1907 · Serie A Women
 DESCRIPTION:Opponent report\, AC Milan:\nhttps://womenfootballscouting.com/
  ?lig=IT1&bolum=rakip&takim=AC%20Milan&karsi=Como%201907&dil=EN&ref=takvim
- \n\nOpen the link before the match and you get the latest data. The exac
- t day is not fixed yet.\nWomen's Football Scouting
+ \n\nOpen the link before the match and you get the latest data. The matc
+ h day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AC%20Milan
  &karsi=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
@@ -68,15 +68,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-como-1907-napoli-women@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270207
 SUMMARY:Como 1907 - Napoli Women · Serie A Women
 DESCRIPTION:Opponent report\, Napoli Women:\nhttps://womenfootballscouting.
  com/?lig=IT1&bolum=rakip&takim=Napoli%20Women&karsi=Como%201907&dil=EN&ref
  =takvim\n\nOpen the link before the match and you get the latest data. Th
- e exact day is not fixed yet.\nWomen's Football Scouting
+ e match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Napoli%20W
  omen&karsi=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
@@ -88,15 +88,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-como-1907-juventus-fc@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270214
 SUMMARY:Como 1907 - Juventus FC · Serie A Women
 DESCRIPTION:Opponent report\, Juventus FC:\nhttps://womenfootballscouting.c
  om/?lig=IT1&bolum=rakip&takim=Juventus%20FC&karsi=Como%201907&dil=EN&ref=t
- akvim\n\nOpen the link before the match and you get the latest data. The e
- xact day is not fixed yet.\nWomen's Football Scouting
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Juventus%2
  0FC&karsi=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
@@ -109,15 +109,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-us-sassuolo-calcio-como-1907@womenfootballscouting.co
  m
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270221
 SUMMARY:US Sassuolo Calcio - Como 1907 · Serie A Women
 DESCRIPTION:Opponent report\, US Sassuolo Calcio:\nhttps://womenfootballsco
  uting.com/?lig=IT1&bolum=rakip&takim=US%20Sassuolo%20Calcio&karsi=Como%201
  907&dil=EN&ref=takvim\n\nOpen the link before the match and you get the la
- test data. The exact day is not fixed yet.\nWomen's Football Scouting
+ test data. The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=US%20Sassu
  olo%20Calcio&karsi=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
@@ -129,15 +129,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-como-1907-ternana-women@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270314
 SUMMARY:Como 1907 - Ternana Women · Serie A Women
 DESCRIPTION:Opponent report\, Ternana Women:\nhttps://womenfootballscouting
  .com/?lig=IT1&bolum=rakip&takim=Ternana%20Women&karsi=Como%201907&dil=EN&r
  ef=takvim\n\nOpen the link before the match and you get the latest data. T
- he exact day is not fixed yet.\nWomen's Football Scouting
+ he match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Ternana%20
  Women&karsi=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
@@ -149,15 +149,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-as-roma-como-1907@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270321
 SUMMARY:AS Roma - Como 1907 · Serie A Women
 DESCRIPTION:Opponent report\, AS Roma:\nhttps://womenfootballscouting.com/?
  lig=IT1&bolum=rakip&takim=AS%20Roma&karsi=Como%201907&dil=EN&ref=takvim\n
- \nOpen the link before the match and you get the latest data. The exact da
- y is not fixed yet.\nWomen's Football Scouting
+ \nOpen the link before the match and you get the latest data. The match da
+ y may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=AS%20Roma&
  karsi=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
@@ -169,15 +169,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-fc-como-women-como-1907@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270404
 SUMMARY:FC Como Women - Como 1907 · Serie A Women
 DESCRIPTION:Opponent report\, FC Como Women:\nhttps://womenfootballscouting
  .com/?lig=IT1&bolum=rakip&takim=FC%20Como%20Women&karsi=Como%201907&dil=EN
  &ref=takvim\n\nOpen the link before the match and you get the latest data
- . The exact day is not fixed yet.\nWomen's Football Scouting
+ . The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=FC%20Como%
  20Women&karsi=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
@@ -189,15 +189,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-como-1907-acf-fiorentina@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270411
 SUMMARY:Como 1907 - ACF Fiorentina · Serie A Women
 DESCRIPTION:Opponent report\, ACF Fiorentina:\nhttps://womenfootballscoutin
  g.com/?lig=IT1&bolum=rakip&takim=ACF%20Fiorentina&karsi=Como%201907&dil=EN
  &ref=takvim\n\nOpen the link before the match and you get the latest data
- . The exact day is not fixed yet.\nWomen's Football Scouting
+ . The match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=ACF%20Fior
  entina&karsi=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
@@ -209,15 +209,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-parma-como-1907@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270502
 SUMMARY:Parma - Como 1907 · Serie A Women
 DESCRIPTION:Opponent report\, Parma:\nhttps://womenfootballscouting.com/?li
  g=IT1&bolum=rakip&takim=Parma&karsi=Como%201907&dil=EN&ref=takvim\n\nOpe
- n the link before the match and you get the latest data. The exact day i
- s not fixed yet.\nWomen's Football Scouting
+ n the link before the match and you get the latest data. The match day ma
+ y change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Parma&kars
  i=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
@@ -229,15 +229,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-como-1907-inter-milano@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270509
 SUMMARY:Como 1907 - Inter Milano · Serie A Women
 DESCRIPTION:Opponent report\, Inter Milano:\nhttps://womenfootballscouting.
  com/?lig=IT1&bolum=rakip&takim=Inter%20Milano&karsi=Como%201907&dil=EN&ref
  =takvim\n\nOpen the link before the match and you get the latest data. Th
- e exact day is not fixed yet.\nWomen's Football Scouting
+ e match day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Inter%20Mi
  lano&karsi=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
@@ -249,15 +249,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-it1-15673-lazio-women-como-1907@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270515
-DTEND;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270516
 SUMMARY:Lazio Women - Como 1907 · Serie A Women
 DESCRIPTION:Opponent report\, Lazio Women:\nhttps://womenfootballscouting.c
  om/?lig=IT1&bolum=rakip&takim=Lazio%20Women&karsi=Como%201907&dil=EN&ref=t
- akvim\n\nOpen the link before the match and you get the latest data. The e
- xact day is not fixed yet.\nWomen's Football Scouting
+ akvim\n\nOpen the link before the match and you get the latest data. The m
+ atch day may change.\nWomen's Football Scouting
 URL:https://womenfootballscouting.com/?lig=IT1&bolum=rakip&takim=Lazio%20Wo
  men&karsi=Como%201907&dil=EN&ref=takvim
 TRANSP:TRANSPARENT

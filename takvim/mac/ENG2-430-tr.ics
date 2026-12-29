@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-sunderland-afc-wolverhampton-wanderers@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Sunderland AFC - Wolverhampton Wanderers · Women's Super League 2
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-wolverhampton-wanderers-leicester-city@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Wolverhampton Wanderers - Leicester City · Women's Super League 2
@@ -51,8 +51,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-wolverhampton-wanderers-newcastle-united@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Wolverhampton Wanderers - Newcastle United · Women's Super Leagu
@@ -73,8 +73,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-watford-fc-wolverhampton-wanderers@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Watford FC - Wolverhampton Wanderers · Women's Super League 2
@@ -94,8 +94,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-wolverhampton-wanderers-sunderland-afc@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Wolverhampton Wanderers - Sunderland AFC · Women's Super League 2
@@ -115,8 +115,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-durham-women-fc-wolverhampton-wanderers@womenfootballs
  couting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Durham Women FC - Wolverhampton Wanderers · Women's Super League 2
@@ -136,8 +136,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-leicester-city-wolverhampton-wanderers@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Leicester City - Wolverhampton Wanderers · Women's Super League 2
@@ -157,8 +157,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-wolverhampton-wanderers-bristol-city@womenfootballscou
  ting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Wolverhampton Wanderers - Bristol City · Women's Super League 2
@@ -178,8 +178,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-burnley-fc-wolverhampton-wanderers@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Burnley FC - Wolverhampton Wanderers · Women's Super League 2
@@ -199,8 +199,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-wolverhampton-wanderers-southampton-fc@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Wolverhampton Wanderers - Southampton FC · Women's Super League 2
@@ -220,8 +220,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-sheffield-united-wolverhampton-wanderers@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Sheffield United - Wolverhampton Wanderers · Women's Super Leagu
@@ -242,8 +242,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-nottingham-forest-wolverhampton-wanderers@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Nottingham Forest - Wolverhampton Wanderers · Women's Super Leagu
@@ -264,8 +264,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-430-wolverhampton-wanderers-ipswich-town@womenfootballscou
  ting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Wolverhampton Wanderers - Ipswich Town · Women's Super League 2
