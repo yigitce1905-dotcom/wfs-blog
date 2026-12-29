@@ -3,6 +3,36 @@
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
+   "slug": "most-expensive-womens-football-transfers",
+   "tarih": "2026-12-29",
+   "okuma": 7,
+   "en": true,
+   "renk": [
+    "#e76624",
+    "#60a5fa"
+   ],
+   "kick": {
+    "tr": "TRANSFERLER",
+    "en": "TRANSFERS"
+   },
+   "baslik": {
+    "tr": "Kadın futbolunun en pahalı 20 transferi",
+    "en": "The 20 most expensive transfers in women's football"
+   },
+   "ozet": {
+    "tr": "Ocak 2025'ten bu yana en az bir milyon dolarlık 15 transfer saydık. İlk 20'nin bedeli, bunu kimin yazdığı ve rekorun bugün kimde olduğu.",
+    "en": "Since January 2025 we have counted 15 transfers worth at least a million dollars. Here are the top 20, who reported each fee and who holds the record."
+   },
+   "kart": {
+    "tr": "İlk 20'nin bedeli ve bunu kimin yazdığı. Rekor bugün kimde, dört kaynak dört ayrı ad veriyor.",
+    "en": "The top 20 fees and who reported them. Four sources give four different names for the record."
+   },
+   "ek": {
+    "tr": "Bedeller avroya da çevrildi",
+    "en": "with every fee converted to euros"
+   }
+  },
+  {
    "slug": "how-to-write-a-football-scouting-report",
    "tarih": "2026-12-29",
    "okuma": 7,
