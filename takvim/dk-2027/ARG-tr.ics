@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arjantin · Dünya Kupası 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-6@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270626T210000Z
+DTEND:20270626T230000Z
+SUMMARY:Malavi - Arjantin · Dünya Kupası\, C Grubu
+LOCATION:Porto Alegre\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/arjantin/?ref=dk-takvim\n\n6. maç\, Porto Ale
+ gre. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/arjantin/?ref=
+ dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Malavi - Arjantin · Dünya Kupası\, C Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-21@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T000000Z
+DTEND:20270701T020000Z
+SUMMARY:Arjantin - Avustralya · Dünya Kupası\, C Grubu
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/arjantin/?ref=dk-takvim\n\n21. maç\, Rio de J
+ aneiro. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/arjantin/?ref=
+ dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Arjantin - Avustralya · Dünya Kupası\, C Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-37@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:Arjantin - İspanya · Dünya Kupası\, C Grubu
+LOCATION:Belo Horizonte\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/arjantin/?ref=dk-takvim\n\n37. maç\, Belo Hor
+ izonte. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/arjantin/?ref=
+ dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Arjantin - İspanya · Dünya Kupası\, C Grubu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

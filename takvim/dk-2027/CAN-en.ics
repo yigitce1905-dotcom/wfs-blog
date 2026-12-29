@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Canada · World Cup 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-8@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T000000Z
+DTEND:20270627T020000Z
+SUMMARY:Canada - China · World Cup\, Group D
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/canada/?ref=dk-takvim\n\nMatch 8\, Rio de Janeiro. T
+ he schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/canada/?ref=dk
+ -takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Canada - China · World Cup\, Group D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-24@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T200000Z
+DTEND:20270701T220000Z
+SUMMARY:Canada - Italy · World Cup\, Group D
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/canada/?ref=dk-takvim\n\nMatch 24\, São Paulo. Th
+ e schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/canada/?ref=dk
+ -takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Canada - Italy · World Cup\, Group D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-39@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:Venezuela / South Africa - Canada · World Cup\, Group D
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/canada/?ref=dk-takvim\n\nMatch 39\, Fortaleza. The s
+ chedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/canada/?ref=dk
+ -takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Venezuela / South Africa - Canada · World Cup\, Group D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

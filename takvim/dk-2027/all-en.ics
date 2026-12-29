@@ -1,0 +1,904 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Women's World Cup 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-1@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270624T190000Z
+DTEND:20270624T210000Z
+SUMMARY:Brazil - New Zealand · World Cup\, Group A
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 1\, Rio de Janeiro. The sche
+ dule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-3@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270625T160000Z
+DTEND:20270625T180000Z
+SUMMARY:Colombia - Denmark · World Cup\, Group B
+LOCATION:Brasília\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 3\, Brasília. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-4@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270625T190000Z
+DTEND:20270625T210000Z
+SUMMARY:England - Morocco · World Cup\, Group B
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 4\, São Paulo. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-2@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270625T230000Z
+DTEND:20270626T010000Z
+SUMMARY:North Korea - Austria / El Salvador · World Cup\, Group A
+LOCATION:Salvador\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 2\, Salvador. The schedule m
+ ay change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-7@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270626T153000Z
+DTEND:20270626T173000Z
+SUMMARY:Italy - Venezuela / South Africa · World Cup\, Group D
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 7\, Fortaleza. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-5@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270626T180000Z
+DTEND:20270626T200000Z
+SUMMARY:Spain - Australia · World Cup\, Group C
+LOCATION:Belo Horizonte\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 5\, Belo Horizonte. The sche
+ dule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-6@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270626T210000Z
+DTEND:20270626T230000Z
+SUMMARY:Malawi - Argentina · World Cup\, Group C
+LOCATION:Porto Alegre\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 6\, Porto Alegre. The schedu
+ le may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-8@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T000000Z
+DTEND:20270627T020000Z
+SUMMARY:Canada - China · World Cup\, Group D
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 8\, Rio de Janeiro. The sche
+ dule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-9@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T153000Z
+DTEND:20270627T173000Z
+SUMMARY:Germany - Haiti / Ghana · World Cup\, Group E
+LOCATION:Recife\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 9\, Recife. The schedule ma
+ y change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-11@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T183000Z
+DTEND:20270627T203000Z
+SUMMARY:France - Iceland · World Cup\, Group F
+LOCATION:Salvador\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 11\, Salvador. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-12@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T210000Z
+DTEND:20270627T230000Z
+SUMMARY:Cameroon - Jamaica · World Cup\, Group F
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 12\, São Paulo. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-10@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270628T000000Z
+DTEND:20270628T020000Z
+SUMMARY:South Korea - Norway · World Cup\, Group E
+LOCATION:Brasília\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 10\, Brasília. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-13@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270628T180000Z
+DTEND:20270628T200000Z
+SUMMARY:Netherlands - Algeria · World Cup\, Group G
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 13\, Fortaleza. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-14@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270628T210000Z
+DTEND:20270628T230000Z
+SUMMARY:Japan - Mexico · World Cup\, Group G
+LOCATION:Belo Horizonte\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 14\, Belo Horizonte. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-15@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T000000Z
+DTEND:20270629T020000Z
+SUMMARY:USA - Philippines · World Cup\, Group H
+LOCATION:Porto Alegre\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 15\, Porto Alegre. The sched
+ ule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-17@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T160000Z
+DTEND:20270629T180000Z
+SUMMARY:Austria / El Salvador - New Zealand · World Cup\, Group A
+LOCATION:Recife\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 17\, Recife. The schedule ma
+ y change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-16@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T190000Z
+DTEND:20270629T210000Z
+SUMMARY:Republic of Ireland - Sweden · World Cup\, Group H
+LOCATION:Salvador\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 16\, Salvador. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-18@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T230000Z
+DTEND:20270630T010000Z
+SUMMARY:Brazil - North Korea · World Cup\, Group A
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 18\, São Paulo. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-20@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270630T180000Z
+DTEND:20270630T200000Z
+SUMMARY:Denmark - Morocco · World Cup\, Group B
+LOCATION:Porto Alegre\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 20\, Porto Alegre. The sched
+ ule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-19@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270630T210000Z
+DTEND:20270630T230000Z
+SUMMARY:England - Colombia · World Cup\, Group B
+LOCATION:Belo Horizonte\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 19\, Belo Horizonte. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-21@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T000000Z
+DTEND:20270701T020000Z
+SUMMARY:Argentina - Australia · World Cup\, Group C
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 21\, Rio de Janeiro. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-22@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T170000Z
+DTEND:20270701T190000Z
+SUMMARY:Spain - Malawi · World Cup\, Group C
+LOCATION:Brasília\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 22\, Brasília. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-24@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T200000Z
+DTEND:20270701T220000Z
+SUMMARY:Canada - Italy · World Cup\, Group D
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 24\, São Paulo. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-23@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T230000Z
+DTEND:20270702T010000Z
+SUMMARY:Venezuela / South Africa - China · World Cup\, Group D
+LOCATION:Recife\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 23\, Recife. The schedule ma
+ y change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-27@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270702T160000Z
+DTEND:20270702T180000Z
+SUMMARY:Jamaica - Iceland · World Cup\, Group F
+LOCATION:Belo Horizonte\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 27\, Belo Horizonte. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-25@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270702T190000Z
+DTEND:20270702T210000Z
+SUMMARY:Germany - South Korea · World Cup\, Group E
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 25\, Fortaleza. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-26@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270702T220000Z
+DTEND:20270703T000000Z
+SUMMARY:Norway - Haiti / Ghana · World Cup\, Group E
+LOCATION:Salvador\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 26\, Salvador. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-29@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270703T160000Z
+DTEND:20270703T180000Z
+SUMMARY:Algeria - Mexico · World Cup\, Group G
+LOCATION:Recife\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 29\, Recife. The schedule ma
+ y change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-28@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270703T190000Z
+DTEND:20270703T210000Z
+SUMMARY:France - Cameroon · World Cup\, Group F
+LOCATION:Porto Alegre\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 28\, Porto Alegre. The sched
+ ule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-30@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270703T230000Z
+DTEND:20270704T010000Z
+SUMMARY:Japan - Netherlands · World Cup\, Group G
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 30\, Rio de Janeiro. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-31@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T160000Z
+DTEND:20270704T180000Z
+SUMMARY:Sweden - Philippines · World Cup\, Group H
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 31\, Fortaleza. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-32@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T190000Z
+DTEND:20270704T210000Z
+SUMMARY:USA - Republic of Ireland · World Cup\, Group H
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 32\, São Paulo. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-33@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:New Zealand - North Korea · World Cup\, Group A
+LOCATION:Salvador\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 33\, Salvador. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-34@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:Austria / El Salvador - Brazil · World Cup\, Group A
+LOCATION:Brasília\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 34\, Brasília. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-35@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:Morocco - Colombia · World Cup\, Group B
+LOCATION:Recife\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 35\, Recife. The schedule ma
+ y change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-36@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:Denmark - England · World Cup\, Group B
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 36\, Rio de Janeiro. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-37@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:Argentina - Spain · World Cup\, Group C
+LOCATION:Belo Horizonte\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 37\, Belo Horizonte. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-38@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:Australia - Malawi · World Cup\, Group C
+LOCATION:Porto Alegre\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 38\, Porto Alegre. The sched
+ ule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-39@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:Venezuela / South Africa - Canada · World Cup\, Group D
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 39\, Fortaleza. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-40@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:China - Italy · World Cup\, Group D
+LOCATION:Brasília\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 40\, Brasília. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-41@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:Haiti / Ghana - South Korea · World Cup\, Group E
+LOCATION:Recife\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 41\, Recife. The schedule ma
+ y change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-42@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:Norway - Germany · World Cup\, Group E
+LOCATION:Belo Horizonte\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 42\, Belo Horizonte. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-43@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:Iceland - Cameroon · World Cup\, Group F
+LOCATION:Salvador\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 43\, Salvador. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-44@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:Jamaica - France · World Cup\, Group F
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 44\, Rio de Janeiro. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-45@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:Mexico - Netherlands · World Cup\, Group G
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 45\, Fortaleza. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-46@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:Algeria - Japan · World Cup\, Group G
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 46\, São Paulo. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-47@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:Sweden - USA · World Cup\, Group H
+LOCATION:Brasília\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 47\, Brasília. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-48@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:Philippines - Republic of Ireland · World Cup\, Group H
+LOCATION:Porto Alegre\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 48\, Porto Alegre. The sched
+ ule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-50@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270710T190000Z
+DTEND:20270710T213000Z
+SUMMARY:World Cup round of 16: Winners of Group C - Runners-up of Group D
+LOCATION:Recife\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 50\, Recife. The schedule ma
+ y change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-49@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270710T230000Z
+DTEND:20270711T013000Z
+SUMMARY:World Cup round of 16: Winners of Group A - Runners-up of Group B
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 49\, Fortaleza. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-51@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270711T160000Z
+DTEND:20270711T183000Z
+SUMMARY:World Cup round of 16: Winners of Group B - Runners-up of Group A
+LOCATION:Belo Horizonte\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 51\, Belo Horizonte. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-52@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270711T200000Z
+DTEND:20270711T223000Z
+SUMMARY:World Cup round of 16: Winners of Group D - Runners-up of Group C
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 52\, São Paulo. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-53@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270712T190000Z
+DTEND:20270712T213000Z
+SUMMARY:World Cup round of 16: Winners of Group E - Runners-up of Group F
+LOCATION:Porto Alegre\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 53\, Porto Alegre. The sched
+ ule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-54@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270712T230000Z
+DTEND:20270713T013000Z
+SUMMARY:World Cup round of 16: Winners of Group G - Runners-up of Group H
+LOCATION:Salvador\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 54\, Salvador. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-55@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270713T170000Z
+DTEND:20270713T193000Z
+SUMMARY:World Cup round of 16: Winners of Group F - Runners-up of Group E
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 55\, Fortaleza. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-56@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270713T210000Z
+DTEND:20270713T233000Z
+SUMMARY:World Cup round of 16: Winners of Group H - Runners-up of Group G
+LOCATION:Brasília\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 56\, Brasília. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-58@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270716T190000Z
+DTEND:20270716T213000Z
+SUMMARY:World Cup quarter-final: Winners of match 53 - Winners of match 54
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 58\, Rio de Janeiro. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-57@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270716T230000Z
+DTEND:20270717T013000Z
+SUMMARY:World Cup quarter-final: Winners of match 49 - Winners of match 50
+LOCATION:Belo Horizonte\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 57\, Belo Horizonte. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-60@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270717T160000Z
+DTEND:20270717T183000Z
+SUMMARY:World Cup quarter-final: Winners of match 55 - Winners of match 56
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 60\, São Paulo. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-59@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270717T200000Z
+DTEND:20270717T223000Z
+SUMMARY:World Cup quarter-final: Winners of match 51 - Winners of match 52
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 59\, Fortaleza. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-61@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270720T190000Z
+DTEND:20270720T213000Z
+SUMMARY:World Cup semi-final: Winners of match 57 - Winners of match 58
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 61\, São Paulo. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-62@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270721T190000Z
+DTEND:20270721T213000Z
+SUMMARY:World Cup semi-final: Winners of match 59 - Winners of match 60
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 62\, Rio de Janeiro. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-63@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270724T190000Z
+DTEND:20270724T213000Z
+SUMMARY:World Cup third-place match: Losers of match 61 - Losers of match 6
+ 2
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 63\, São Paulo. The schedul
+ e may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-64@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270725T190000Z
+DTEND:20270725T213000Z
+SUMMARY:World Cup final: Winners of match 61 - Winners of match 62
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/?ref=dk-takvim\n\nMatch 64\, Rio de Janeiro. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

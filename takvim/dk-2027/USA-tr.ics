@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ABD · Dünya Kupası 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-15@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T000000Z
+DTEND:20270629T020000Z
+SUMMARY:ABD - Filipinler · Dünya Kupası\, H Grubu
+LOCATION:Porto Alegre\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/abd/?ref=dk-takvim\n\n15. maç\, Porto Alegre
+ . Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/abd/?ref=dk-ta
+ kvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ABD - Filipinler · Dünya Kupası\, H Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-32@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T190000Z
+DTEND:20270704T210000Z
+SUMMARY:ABD - İrlanda · Dünya Kupası\, H Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/abd/?ref=dk-takvim\n\n32. maç\, São Paulo. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/abd/?ref=dk-ta
+ kvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ABD - İrlanda · Dünya Kupası\, H Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-47@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:İsveç - ABD · Dünya Kupası\, H Grubu
+LOCATION:Brasília\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/abd/?ref=dk-takvim\n\n47. maç\, Brasília. Pr
+ ogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/abd/?ref=dk-ta
+ kvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:İsveç - ABD · Dünya Kupası\, H Grubu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

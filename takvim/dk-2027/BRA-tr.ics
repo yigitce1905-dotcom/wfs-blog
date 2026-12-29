@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brezilya · Dünya Kupası 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-1@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270624T190000Z
+DTEND:20270624T210000Z
+SUMMARY:Brezilya - Yeni Zelanda · Dünya Kupası\, A Grubu
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/brezilya/?ref=dk-takvim\n\n1. maç\, Rio de Ja
+ neiro. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/brezilya/?ref=
+ dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Brezilya - Yeni Zelanda · Dünya Kupası\, A Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-18@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T230000Z
+DTEND:20270630T010000Z
+SUMMARY:Brezilya - Kuzey Kore · Dünya Kupası\, A Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/brezilya/?ref=dk-takvim\n\n18. maç\, São Pau
+ lo. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/brezilya/?ref=
+ dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Brezilya - Kuzey Kore · Dünya Kupası\, A Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-34@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:Avusturya / El Salvador - Brezilya · Dünya Kupası\, A Grubu
+LOCATION:Brasília\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/brezilya/?ref=dk-takvim\n\n34. maç\, Brasíli
+ a. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/brezilya/?ref=
+ dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Avusturya / El Salvador - Brezilya · Dünya Kupası\, A Grubu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

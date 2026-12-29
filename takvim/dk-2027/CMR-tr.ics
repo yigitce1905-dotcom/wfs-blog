@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kamerun · Dünya Kupası 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-12@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T210000Z
+DTEND:20270627T230000Z
+SUMMARY:Kamerun - Jamaika · Dünya Kupası\, F Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/kamerun/?ref=dk-takvim\n\n12. maç\, São Paul
+ o. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/kamerun/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Kamerun - Jamaika · Dünya Kupası\, F Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-28@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270703T190000Z
+DTEND:20270703T210000Z
+SUMMARY:Fransa - Kamerun · Dünya Kupası\, F Grubu
+LOCATION:Porto Alegre\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/kamerun/?ref=dk-takvim\n\n28. maç\, Porto Ale
+ gre. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/kamerun/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Fransa - Kamerun · Dünya Kupası\, F Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-43@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:İzlanda - Kamerun · Dünya Kupası\, F Grubu
+LOCATION:Salvador\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/kamerun/?ref=dk-takvim\n\n43. maç\, Salvador
+ . Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/kamerun/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:İzlanda - Kamerun · Dünya Kupası\, F Grubu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

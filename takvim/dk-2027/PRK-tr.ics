@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kuzey Kore · Dünya Kupası 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-2@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270625T230000Z
+DTEND:20270626T010000Z
+SUMMARY:Kuzey Kore - Avusturya / El Salvador · Dünya Kupası\, A Grubu
+LOCATION:Salvador\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/kuzey-kore/?ref=dk-takvim\n\n2. maç\, Salvado
+ r. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/kuzey-kore/?re
+ f=dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Kuzey Kore - Avusturya / El Salvador · Dünya Kupası\, A Grub
+ u
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-18@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T230000Z
+DTEND:20270630T010000Z
+SUMMARY:Brezilya - Kuzey Kore · Dünya Kupası\, A Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/kuzey-kore/?ref=dk-takvim\n\n18. maç\, São P
+ aulo. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/kuzey-kore/?re
+ f=dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Brezilya - Kuzey Kore · Dünya Kupası\, A Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-33@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:Yeni Zelanda - Kuzey Kore · Dünya Kupası\, A Grubu
+LOCATION:Salvador\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/kuzey-kore/?ref=dk-takvim\n\n33. maç\, Salvad
+ or. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/kuzey-kore/?re
+ f=dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Yeni Zelanda - Kuzey Kore · Dünya Kupası\, A Grubu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

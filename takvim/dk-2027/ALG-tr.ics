@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cezayir · Dünya Kupası 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-13@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270628T180000Z
+DTEND:20270628T200000Z
+SUMMARY:Hollanda - Cezayir · Dünya Kupası\, G Grubu
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/cezayir/?ref=dk-takvim\n\n13. maç\, Fortaleza
+ . Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/cezayir/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Hollanda - Cezayir · Dünya Kupası\, G Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-29@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270703T160000Z
+DTEND:20270703T180000Z
+SUMMARY:Cezayir - Meksika · Dünya Kupası\, G Grubu
+LOCATION:Recife\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/cezayir/?ref=dk-takvim\n\n29. maç\, Recife. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/cezayir/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Cezayir - Meksika · Dünya Kupası\, G Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-46@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:Cezayir - Japonya · Dünya Kupası\, G Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/cezayir/?ref=dk-takvim\n\n46. maç\, São Paul
+ o. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/cezayir/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Cezayir - Japonya · Dünya Kupası\, G Grubu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

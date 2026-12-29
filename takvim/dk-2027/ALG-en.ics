@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Algeria · World Cup 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-13@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270628T180000Z
+DTEND:20270628T200000Z
+SUMMARY:Netherlands - Algeria · World Cup\, Group G
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/algeria/?ref=dk-takvim\n\nMatch 13\, Fortaleza. Th
+ e schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/algeria/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Netherlands - Algeria · World Cup\, Group G
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-29@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270703T160000Z
+DTEND:20270703T180000Z
+SUMMARY:Algeria - Mexico · World Cup\, Group G
+LOCATION:Recife\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/algeria/?ref=dk-takvim\n\nMatch 29\, Recife. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/algeria/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Algeria - Mexico · World Cup\, Group G
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-46@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:Algeria - Japan · World Cup\, Group G
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/algeria/?ref=dk-takvim\n\nMatch 46\, São Paulo. Th
+ e schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/algeria/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Algeria - Japan · World Cup\, Group G
+END:VALARM
+END:VEVENT
+END:VCALENDAR

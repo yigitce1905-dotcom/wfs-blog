@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colombia · World Cup 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-3@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270625T160000Z
+DTEND:20270625T180000Z
+SUMMARY:Colombia - Denmark · World Cup\, Group B
+LOCATION:Brasília\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/colombia/?ref=dk-takvim\n\nMatch 3\, Brasília. Th
+ e schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/colombia/?ref=
+ dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Colombia - Denmark · World Cup\, Group B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-19@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270630T210000Z
+DTEND:20270630T230000Z
+SUMMARY:England - Colombia · World Cup\, Group B
+LOCATION:Belo Horizonte\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/colombia/?ref=dk-takvim\n\nMatch 19\, Belo Horizonte
+ . The schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/colombia/?ref=
+ dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:England - Colombia · World Cup\, Group B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-35@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:Morocco - Colombia · World Cup\, Group B
+LOCATION:Recife\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/colombia/?ref=dk-takvim\n\nMatch 35\, Recife. The sc
+ hedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/colombia/?ref=
+ dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Morocco - Colombia · World Cup\, Group B
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Almanya · Dünya Kupası 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-9@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T153000Z
+DTEND:20270627T173000Z
+SUMMARY:Almanya - Haiti / Gana · Dünya Kupası\, E Grubu
+LOCATION:Recife\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/almanya/?ref=dk-takvim\n\n9. maç\, Recife. Pr
+ ogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/almanya/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Almanya - Haiti / Gana · Dünya Kupası\, E Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-25@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270702T190000Z
+DTEND:20270702T210000Z
+SUMMARY:Almanya - Güney Kore · Dünya Kupası\, E Grubu
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/almanya/?ref=dk-takvim\n\n25. maç\, Fortaleza
+ . Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/almanya/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Almanya - Güney Kore · Dünya Kupası\, E Grubu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-42@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:Norveç - Almanya · Dünya Kupası\, E Grubu
+LOCATION:Belo Horizonte\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/almanya/?ref=dk-takvim\n\n42. maç\, Belo Hori
+ zonte. Program değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/almanya/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Norveç - Almanya · Dünya Kupası\, E Grubu
+END:VALARM
+END:VEVENT
+END:VCALENDAR

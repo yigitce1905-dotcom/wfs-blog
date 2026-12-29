@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:England · World Cup 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-4@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270625T190000Z
+DTEND:20270625T210000Z
+SUMMARY:England - Morocco · World Cup\, Group B
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/england/?ref=dk-takvim\n\nMatch 4\, São Paulo. Th
+ e schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/england/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:England - Morocco · World Cup\, Group B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-19@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270630T210000Z
+DTEND:20270630T230000Z
+SUMMARY:England - Colombia · World Cup\, Group B
+LOCATION:Belo Horizonte\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/england/?ref=dk-takvim\n\nMatch 19\, Belo Horizonte
+ . The schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/england/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:England - Colombia · World Cup\, Group B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-36@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:Denmark - England · World Cup\, Group B
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/england/?ref=dk-takvim\n\nMatch 36\, Rio de Janeiro
+ . The schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/england/?ref=d
+ k-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Denmark - England · World Cup\, Group B
+END:VALARM
+END:VEVENT
+END:VCALENDAR

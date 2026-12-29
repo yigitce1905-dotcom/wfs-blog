@@ -1,0 +1,910 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kadınlar Dünya Kupası 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-1@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270624T190000Z
+DTEND:20270624T210000Z
+SUMMARY:Brezilya - Yeni Zelanda · Dünya Kupası\, A Grubu
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n1. maç\, Rio de Janeiro. Pr
+ ogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-3@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270625T160000Z
+DTEND:20270625T180000Z
+SUMMARY:Kolombiya - Danimarka · Dünya Kupası\, B Grubu
+LOCATION:Brasília\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n3. maç\, Brasília. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-4@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270625T190000Z
+DTEND:20270625T210000Z
+SUMMARY:İngiltere - Fas · Dünya Kupası\, B Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n4. maç\, São Paulo. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-2@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270625T230000Z
+DTEND:20270626T010000Z
+SUMMARY:Kuzey Kore - Avusturya / El Salvador · Dünya Kupası\, A Grubu
+LOCATION:Salvador\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n2. maç\, Salvador. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-7@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270626T153000Z
+DTEND:20270626T173000Z
+SUMMARY:İtalya - Venezuela / Güney Afrika · Dünya Kupası\, D Grubu
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n7. maç\, Fortaleza. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-5@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270626T180000Z
+DTEND:20270626T200000Z
+SUMMARY:İspanya - Avustralya · Dünya Kupası\, C Grubu
+LOCATION:Belo Horizonte\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n5. maç\, Belo Horizonte. Pr
+ ogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-6@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270626T210000Z
+DTEND:20270626T230000Z
+SUMMARY:Malavi - Arjantin · Dünya Kupası\, C Grubu
+LOCATION:Porto Alegre\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n6. maç\, Porto Alegre. Prog
+ ram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-8@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T000000Z
+DTEND:20270627T020000Z
+SUMMARY:Kanada - Çin · Dünya Kupası\, D Grubu
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n8. maç\, Rio de Janeiro. Pr
+ ogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-9@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T153000Z
+DTEND:20270627T173000Z
+SUMMARY:Almanya - Haiti / Gana · Dünya Kupası\, E Grubu
+LOCATION:Recife\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n9. maç\, Recife. Program de
+ ğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-11@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T183000Z
+DTEND:20270627T203000Z
+SUMMARY:Fransa - İzlanda · Dünya Kupası\, F Grubu
+LOCATION:Salvador\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n11. maç\, Salvador. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-12@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270627T210000Z
+DTEND:20270627T230000Z
+SUMMARY:Kamerun - Jamaika · Dünya Kupası\, F Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n12. maç\, São Paulo. Progr
+ am değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-10@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270628T000000Z
+DTEND:20270628T020000Z
+SUMMARY:Güney Kore - Norveç · Dünya Kupası\, E Grubu
+LOCATION:Brasília\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n10. maç\, Brasília. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-13@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270628T180000Z
+DTEND:20270628T200000Z
+SUMMARY:Hollanda - Cezayir · Dünya Kupası\, G Grubu
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n13. maç\, Fortaleza. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-14@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270628T210000Z
+DTEND:20270628T230000Z
+SUMMARY:Japonya - Meksika · Dünya Kupası\, G Grubu
+LOCATION:Belo Horizonte\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n14. maç\, Belo Horizonte. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-15@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T000000Z
+DTEND:20270629T020000Z
+SUMMARY:ABD - Filipinler · Dünya Kupası\, H Grubu
+LOCATION:Porto Alegre\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n15. maç\, Porto Alegre. Pro
+ gram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-17@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T160000Z
+DTEND:20270629T180000Z
+SUMMARY:Avusturya / El Salvador - Yeni Zelanda · Dünya Kupası\, A Grubu
+LOCATION:Recife\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n17. maç\, Recife. Program d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-16@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T190000Z
+DTEND:20270629T210000Z
+SUMMARY:İrlanda - İsveç · Dünya Kupası\, H Grubu
+LOCATION:Salvador\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n16. maç\, Salvador. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-18@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T230000Z
+DTEND:20270630T010000Z
+SUMMARY:Brezilya - Kuzey Kore · Dünya Kupası\, A Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n18. maç\, São Paulo. Progr
+ am değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-20@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270630T180000Z
+DTEND:20270630T200000Z
+SUMMARY:Danimarka - Fas · Dünya Kupası\, B Grubu
+LOCATION:Porto Alegre\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n20. maç\, Porto Alegre. Pro
+ gram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-19@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270630T210000Z
+DTEND:20270630T230000Z
+SUMMARY:İngiltere - Kolombiya · Dünya Kupası\, B Grubu
+LOCATION:Belo Horizonte\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n19. maç\, Belo Horizonte. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-21@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T000000Z
+DTEND:20270701T020000Z
+SUMMARY:Arjantin - Avustralya · Dünya Kupası\, C Grubu
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n21. maç\, Rio de Janeiro. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-22@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T170000Z
+DTEND:20270701T190000Z
+SUMMARY:İspanya - Malavi · Dünya Kupası\, C Grubu
+LOCATION:Brasília\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n22. maç\, Brasília. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-24@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T200000Z
+DTEND:20270701T220000Z
+SUMMARY:Kanada - İtalya · Dünya Kupası\, D Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n24. maç\, São Paulo. Progr
+ am değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-23@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T230000Z
+DTEND:20270702T010000Z
+SUMMARY:Venezuela / Güney Afrika - Çin · Dünya Kupası\, D Grubu
+LOCATION:Recife\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n23. maç\, Recife. Program d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-27@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270702T160000Z
+DTEND:20270702T180000Z
+SUMMARY:Jamaika - İzlanda · Dünya Kupası\, F Grubu
+LOCATION:Belo Horizonte\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n27. maç\, Belo Horizonte. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-25@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270702T190000Z
+DTEND:20270702T210000Z
+SUMMARY:Almanya - Güney Kore · Dünya Kupası\, E Grubu
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n25. maç\, Fortaleza. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-26@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270702T220000Z
+DTEND:20270703T000000Z
+SUMMARY:Norveç - Haiti / Gana · Dünya Kupası\, E Grubu
+LOCATION:Salvador\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n26. maç\, Salvador. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-29@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270703T160000Z
+DTEND:20270703T180000Z
+SUMMARY:Cezayir - Meksika · Dünya Kupası\, G Grubu
+LOCATION:Recife\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n29. maç\, Recife. Program d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-28@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270703T190000Z
+DTEND:20270703T210000Z
+SUMMARY:Fransa - Kamerun · Dünya Kupası\, F Grubu
+LOCATION:Porto Alegre\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n28. maç\, Porto Alegre. Pro
+ gram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-30@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270703T230000Z
+DTEND:20270704T010000Z
+SUMMARY:Japonya - Hollanda · Dünya Kupası\, G Grubu
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n30. maç\, Rio de Janeiro. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-31@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T160000Z
+DTEND:20270704T180000Z
+SUMMARY:İsveç - Filipinler · Dünya Kupası\, H Grubu
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n31. maç\, Fortaleza. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-32@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T190000Z
+DTEND:20270704T210000Z
+SUMMARY:ABD - İrlanda · Dünya Kupası\, H Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n32. maç\, São Paulo. Progr
+ am değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-33@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:Yeni Zelanda - Kuzey Kore · Dünya Kupası\, A Grubu
+LOCATION:Salvador\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n33. maç\, Salvador. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-34@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:Avusturya / El Salvador - Brezilya · Dünya Kupası\, A Grubu
+LOCATION:Brasília\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n34. maç\, Brasília. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-35@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:Fas - Kolombiya · Dünya Kupası\, B Grubu
+LOCATION:Recife\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n35. maç\, Recife. Program d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-36@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:Danimarka - İngiltere · Dünya Kupası\, B Grubu
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n36. maç\, Rio de Janeiro. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-37@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:Arjantin - İspanya · Dünya Kupası\, C Grubu
+LOCATION:Belo Horizonte\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n37. maç\, Belo Horizonte. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-38@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:Avustralya - Malavi · Dünya Kupası\, C Grubu
+LOCATION:Porto Alegre\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n38. maç\, Porto Alegre. Pro
+ gram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-39@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:Venezuela / Güney Afrika - Kanada · Dünya Kupası\, D Grubu
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n39. maç\, Fortaleza. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-40@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:Çin - İtalya · Dünya Kupası\, D Grubu
+LOCATION:Brasília\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n40. maç\, Brasília. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-41@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:Haiti / Gana - Güney Kore · Dünya Kupası\, E Grubu
+LOCATION:Recife\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n41. maç\, Recife. Program d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-42@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:Norveç - Almanya · Dünya Kupası\, E Grubu
+LOCATION:Belo Horizonte\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n42. maç\, Belo Horizonte. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-43@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:İzlanda - Kamerun · Dünya Kupası\, F Grubu
+LOCATION:Salvador\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n43. maç\, Salvador. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-44@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:Jamaika - Fransa · Dünya Kupası\, F Grubu
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n44. maç\, Rio de Janeiro. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-45@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:Meksika - Hollanda · Dünya Kupası\, G Grubu
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n45. maç\, Fortaleza. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-46@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:Cezayir - Japonya · Dünya Kupası\, G Grubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n46. maç\, São Paulo. Progr
+ am değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-47@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:İsveç - ABD · Dünya Kupası\, H Grubu
+LOCATION:Brasília\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n47. maç\, Brasília. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-48@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:Filipinler - İrlanda · Dünya Kupası\, H Grubu
+LOCATION:Porto Alegre\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n48. maç\, Porto Alegre. Pro
+ gram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-50@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270710T190000Z
+DTEND:20270710T213000Z
+SUMMARY:Dünya Kupası son 16: C Grubu birincisi - D Grubu ikincisi
+LOCATION:Recife\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n50. maç\, Recife. Program d
+ eğişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-49@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270710T230000Z
+DTEND:20270711T013000Z
+SUMMARY:Dünya Kupası son 16: A Grubu birincisi - B Grubu ikincisi
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n49. maç\, Fortaleza. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-51@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270711T160000Z
+DTEND:20270711T183000Z
+SUMMARY:Dünya Kupası son 16: B Grubu birincisi - A Grubu ikincisi
+LOCATION:Belo Horizonte\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n51. maç\, Belo Horizonte. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-52@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270711T200000Z
+DTEND:20270711T223000Z
+SUMMARY:Dünya Kupası son 16: D Grubu birincisi - C Grubu ikincisi
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n52. maç\, São Paulo. Progr
+ am değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-53@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270712T190000Z
+DTEND:20270712T213000Z
+SUMMARY:Dünya Kupası son 16: E Grubu birincisi - F Grubu ikincisi
+LOCATION:Porto Alegre\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n53. maç\, Porto Alegre. Pro
+ gram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-54@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270712T230000Z
+DTEND:20270713T013000Z
+SUMMARY:Dünya Kupası son 16: G Grubu birincisi - H Grubu ikincisi
+LOCATION:Salvador\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n54. maç\, Salvador. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-55@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270713T170000Z
+DTEND:20270713T193000Z
+SUMMARY:Dünya Kupası son 16: F Grubu birincisi - E Grubu ikincisi
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n55. maç\, Fortaleza. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-56@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270713T210000Z
+DTEND:20270713T233000Z
+SUMMARY:Dünya Kupası son 16: H Grubu birincisi - G Grubu ikincisi
+LOCATION:Brasília\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n56. maç\, Brasília. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-58@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270716T190000Z
+DTEND:20270716T213000Z
+SUMMARY:Dünya Kupası çeyrek finali: 53. maçın galibi - 54. maçın gal
+ ibi
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n58. maç\, Rio de Janeiro. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-57@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270716T230000Z
+DTEND:20270717T013000Z
+SUMMARY:Dünya Kupası çeyrek finali: 49. maçın galibi - 50. maçın gal
+ ibi
+LOCATION:Belo Horizonte\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n57. maç\, Belo Horizonte. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-60@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270717T160000Z
+DTEND:20270717T183000Z
+SUMMARY:Dünya Kupası çeyrek finali: 55. maçın galibi - 56. maçın gal
+ ibi
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n60. maç\, São Paulo. Progr
+ am değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-59@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270717T200000Z
+DTEND:20270717T223000Z
+SUMMARY:Dünya Kupası çeyrek finali: 51. maçın galibi - 52. maçın gal
+ ibi
+LOCATION:Fortaleza\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n59. maç\, Fortaleza. Progra
+ m değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-61@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270720T190000Z
+DTEND:20270720T213000Z
+SUMMARY:Dünya Kupası yarı finali: 57. maçın galibi - 58. maçın galib
+ i
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n61. maç\, São Paulo. Progr
+ am değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-62@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270721T190000Z
+DTEND:20270721T213000Z
+SUMMARY:Dünya Kupası yarı finali: 59. maçın galibi - 60. maçın galib
+ i
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n62. maç\, Rio de Janeiro. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-63@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270724T190000Z
+DTEND:20270724T213000Z
+SUMMARY:Dünya Kupası üçüncülük maçı: 61. maçın mağlubu - 62. ma
+ çın mağlubu
+LOCATION:São Paulo\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n63. maç\, São Paulo. Progr
+ am değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-64@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270725T190000Z
+DTEND:20270725T213000Z
+SUMMARY:Dünya Kupası finali: 61. maçın galibi - 62. maçın galibi
+LOCATION:Rio de Janeiro\, Brezilya
+DESCRIPTION:Gruplar\, kadrolar ve kulüpler:\nhttps://blog.womenfootballsco
+ uting.com/dunya-kupasi-2027/?ref=dk-takvim\n\n64. maç\, Rio de Janeiro. P
+ rogram değişebilir.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/dunya-kupasi-2027/?ref=dk-takvim
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

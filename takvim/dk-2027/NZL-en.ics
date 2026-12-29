@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Zealand · World Cup 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-1@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270624T190000Z
+DTEND:20270624T210000Z
+SUMMARY:Brazil - New Zealand · World Cup\, Group A
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/new-zealand/?ref=dk-takvim\n\nMatch 1\, Rio de Janei
+ ro. The schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/new-zealand/?r
+ ef=dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Brazil - New Zealand · World Cup\, Group A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-17@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270629T160000Z
+DTEND:20270629T180000Z
+SUMMARY:Austria / El Salvador - New Zealand · World Cup\, Group A
+LOCATION:Recife\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/new-zealand/?ref=dk-takvim\n\nMatch 17\, Recife. Th
+ e schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/new-zealand/?r
+ ef=dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Austria / El Salvador - New Zealand · World Cup\, Group A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-33@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:New Zealand - North Korea · World Cup\, Group A
+LOCATION:Salvador\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/new-zealand/?ref=dk-takvim\n\nMatch 33\, Salvador. T
+ he schedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/new-zealand/?r
+ ef=dk-takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:New Zealand - North Korea · World Cup\, Group A
+END:VALARM
+END:VEVENT
+END:VCALENDAR

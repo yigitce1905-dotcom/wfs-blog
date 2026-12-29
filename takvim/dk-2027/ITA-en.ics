@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Women's Football Scouting//World Cup 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Italy · World Cup 2027 (WFS)
+BEGIN:VEVENT
+UID:wfs-dk2027-7@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270626T153000Z
+DTEND:20270626T173000Z
+SUMMARY:Italy - Venezuela / South Africa · World Cup\, Group D
+LOCATION:Fortaleza\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/italy/?ref=dk-takvim\n\nMatch 7\, Fortaleza. The sch
+ edule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/italy/?ref=dk-
+ takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Italy - Venezuela / South Africa · World Cup\, Group D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-24@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270701T200000Z
+DTEND:20270701T220000Z
+SUMMARY:Canada - Italy · World Cup\, Group D
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/italy/?ref=dk-takvim\n\nMatch 24\, São Paulo. The s
+ chedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/italy/?ref=dk-
+ takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Canada - Italy · World Cup\, Group D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-dk2027-40@womenfootballscouting.com
+DTSTAMP:20261229T000000Z
+SEQUENCE:28
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:China - Italy · World Cup\, Group D
+LOCATION:Brasília\, Brazil
+DESCRIPTION:Groups\, squads and clubs:\nhttps://blog.womenfootballscouting.
+ com/en/world-cup-2027/italy/?ref=dk-takvim\n\nMatch 40\, Brasília. The sc
+ hedule may change.\nWomen's Football Scouting
+URL:https://blog.womenfootballscouting.com/en/world-cup-2027/italy/?ref=dk-
+ takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:China - Italy · World Cup\, Group D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
