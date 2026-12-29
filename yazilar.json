@@ -30,7 +30,8 @@
    "ek": {
     "tr": "Bedeller avroya da çevrildi",
     "en": "with every fee converted to euros"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "how-to-write-a-football-scouting-report",
@@ -60,7 +61,8 @@
    "ek": {
     "tr": "ücretsiz gözlem formuyla (PDF)",
     "en": "with a free observation form (PDF)"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "bir-sezonu-kac-oyuncu-tasir",
@@ -90,7 +92,8 @@
    "ek": {
     "tr": "grafikler, lig tablosu ve indirilebilir kadro haritasıyla",
     "en": "with charts, a league table and a squad map to download"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "super-lig-ilk-yari-2026-27",
@@ -120,7 +123,8 @@
    "ek": {
     "tr": "puan durumu, grafik ve büyük maç takvimiyle",
     "en": "with the table, charts and the dates of the big games"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "kadin-futbolunda-yilin-11i-2026",
@@ -150,7 +154,8 @@
    "ek": {
     "tr": "iki saha görseliyle",
     "en": "with two line-up graphics"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "2026-da-futbolu-birakan-kadin-futbolcular",
@@ -180,7 +185,8 @@
    "ek": {
     "tr": "ücretsiz scout raporuyla",
     "en": "with a free scout report"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "bes-degisiklik-hakki-kac-tanesi-kullaniliyor",
@@ -210,7 +216,8 @@
    "ek": {
     "tr": "grafikler ve lig tablosuyla",
     "en": "with charts and a league table"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "kadin-futbolunda-en-cok-hangi-yasta-oynaniyor",
@@ -240,7 +247,8 @@
    "ek": {
     "tr": "yaş eğrileri ve lig tablosuyla",
     "en": "with age curves and a league table"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "oyuncu-tarifi-nasil-yazilir",
@@ -270,7 +278,8 @@
    "ek": {
     "tr": "huni grafiği, tablolar ve kopyalanabilir şablonla",
     "en": "with a funnel chart, tables and a template to copy"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "solak-stoper-neden-zor-bulunuyor",
@@ -300,7 +309,8 @@
    "ek": {
     "tr": "grafikler, saha çizimleri ve tabloyla",
     "en": "with charts, pitch diagrams and a table"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "fifa-yuzde-5-kurali-kadin-futbolu-2027",
@@ -330,7 +340,8 @@
    "ek": {
     "tr": "grafikler ve tabloyla",
     "en": "with charts and a table"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "ilk-golu-atan-kazaniyor-mu",
@@ -360,7 +371,8 @@
    "ek": {
     "tr": "grafikler ve lig tablosuyla",
     "en": "with charts and a league table"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "kis-arasindan-sonra-ilk-kez-oynayanlar",
@@ -390,7 +402,8 @@
    "ek": {
     "tr": "grafikler ve sezon tablosuyla",
     "en": "with charts and a season table"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "uefa-on-capraz-bag-rehberi-kadin-futbolu",
@@ -420,7 +433,8 @@
    "ek": {
     "tr": "şemalar ve tabloyla",
     "en": "with diagrams and a table"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "kadinlar-dunya-kupasi-2027-onizleme",
@@ -450,7 +464,8 @@
    "ek": {
     "tr": "gruplar, tablolar ve listelerle",
     "en": "with groups, tables and lists"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "kadin-futbolu-kulup-elo-siralamasi-aralik-2026",
@@ -480,7 +495,8 @@
    "ek": {
     "tr": "sıralama grafiği, zirve çizelgesi ve tablolarla",
     "en": "with a ranking chart, a race chart and tables"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "kadin-futbolunda-ev-sahibi-avantaji-ve-rekabet-dengesi-2026",
@@ -510,7 +526,8 @@
    "ek": {
     "tr": "tablolar ve grafiklerle",
     "en": "with charts and tables"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "90-dakikada-en-verimli-golculer-2026-27",
@@ -540,7 +557,8 @@
    "ek": {
     "tr": "tablolar ve grafiklerle",
     "en": "with tables and charts"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "avrupa-alti-lig-2026-27-rakamlarla",
@@ -570,7 +588,8 @@
    "ek": {
     "tr": "puan tabloları ve grafiklerle",
     "en": "with tables and charts"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "u20-kadinlar-dunya-kupasi-2026-rakamlarla",
@@ -600,7 +619,8 @@
    "ek": {
     "tr": "karşılaştırma tabloları ve grafikle",
     "en": "with comparison tables and a chart"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "bonservissiz-11-aralik-2026",
@@ -630,7 +650,8 @@
    "ek": {
     "tr": "diziliş ve oyuncu kartıyla",
     "en": "with the formation and a player card"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "futbolda-roller-sozlugu",
@@ -660,7 +681,8 @@
    "ek": {
     "tr": "tanımlar ve örnek oyuncularla",
     "en": "with definitions and example players"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "avrupa-kupalari-2026-27-rakamlarla",
@@ -690,7 +712,8 @@
    "ek": {
     "tr": "puan tablosu, grafik ve listelerle",
     "en": "with the table, a chart and lists"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "super-lig-yabanci-siniri-2027-28",
@@ -720,7 +743,8 @@
    "ek": {
     "tr": "kulüp kulüp grafik ve tabloyla",
     "en": "with a club-by-club chart and table"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "kis-transfer-donemi-2027-ulke-ulke",
@@ -750,7 +774,8 @@
    "ek": {
     "tr": "kapanış saatleri ve yedi ülkenin kuralıyla",
     "en": "with deadline times and seven countries' rules"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "kuzey-amerika-2026-rakamlarla",
@@ -780,7 +805,8 @@
    "ek": {
     "tr": "puan tabloları ve oyuncu listeleriyle",
     "en": "with tables and player lists"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "avrupa-buyuk-ligler-21-yas-alti-2026-27",
@@ -810,7 +836,8 @@
    "ek": {
     "tr": "sütun grafikleri ve oyuncu listeleriyle",
     "en": "with column charts and player lists"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "super-lig-ilk-11-hafta-rakamlarla",
@@ -840,7 +867,8 @@
    "ek": {
     "tr": "tablolar ve sütun grafikleriyle",
     "en": "with tables and column charts"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "kuzey-ligleri-2026-rakamlarla",
@@ -870,7 +898,8 @@
    "ek": {
     "tr": "puan tabloları ve oyuncu listeleriyle",
     "en": "with tables and player lists"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "ocak-2027-bonservissiz-oyuncu-piyasasi",
@@ -900,7 +929,8 @@
    "ek": {
     "tr": "sütun grafikleri ve kış dönemi takvimiyle",
     "en": "with column charts and the winter window calendar"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "kamerun-kadin-milli-takimi",
@@ -930,7 +960,8 @@
    "ek": {
     "tr": "diziliş şablonları ve sitenin verisiyle",
     "en": "with formation diagrams and the site's data"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "xg-euro-2025",
@@ -960,7 +991,8 @@
    "ek": {
     "tr": "grafiklerle, StatsBomb açık verisiyle",
     "en": "with charts, using StatsBomb open data"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "fomget-besiktas",
@@ -990,7 +1022,8 @@
    "ek": {
     "tr": "ilk 11 tahminleri ve animasyonlu senaryolarla",
     "en": "with predicted line-ups and animated scenarios"
-   }
+   },
+   "webp": true
   },
   {
    "slug": "fenerbahce-galatasaray-derbi",
@@ -1020,7 +1053,8 @@
    "ek": {
     "tr": "ilk 11 tahminleri ve animasyonlu senaryolarla",
     "en": "with predicted line-ups and animated scenarios"
-   }
+   },
+   "webp": true
   }
  ]
 }
