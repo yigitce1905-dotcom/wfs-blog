@@ -3,26 +3,70 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Lokomotiva Brno matches (WFS)
+X-WR-CALNAME:Lokomotiva Brno matches and opponent reports (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-cze1-7763-lokomotiva-brno-banik-ostrava@womenfootballscouting.c
- om
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+UID:wfs-mac-cze1-7763-lokomotiva-brno-fc-banik-ostrava@womenfootballscoutin
+ g.com
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Lokomotiva Brno - Baník Ostrava · 1. liga žen
-DESCRIPTION:1. liga žen\, league page:\nhttps://womenfootballscouting.com/
- ?lig=CZE1&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Footbal
- l Scouting
-URL:https://womenfootballscouting.com/?lig=CZE1&dil=EN&ref=takvim
+SUMMARY:Lokomotiva Brno - FC Baník Ostrava · 1. liga žen
+DESCRIPTION:Opponent report\, FC Baník Ostrava:\nhttps://womenfootballscou
+ ting.com/?lig=CZE1&bolum=rakip&takim=FC%20Ban%C3%ADk%20Ostrava&karsi=Lokom
+ otiva%20Brno&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=FC%20Ban%
+ C3%ADk%20Ostrava&karsi=Lokomotiva%20Brno&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Lokomotiva Brno - Baník Ostrava
+DESCRIPTION:Lokomotiva Brno - FC Baník Ostrava
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-cze1-7763-lokomotiva-brno-prague-raptors-fc@womenfootballscouti
+ ng.com
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Lokomotiva Brno - Prague Raptors FC · 1. liga žen
+DESCRIPTION:Opponent report\, Prague Raptors FC:\nhttps://womenfootballscou
+ ting.com/?lig=CZE1&bolum=rakip&takim=Prague%20Raptors%20FC&karsi=Lokomotiv
+ a%20Brno&dil=EN&ref=takvim\n\nOpen the link before the match and you get t
+ he latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=Prague%20
+ Raptors%20FC&karsi=Lokomotiva%20Brno&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Lokomotiva Brno - Prague Raptors FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-cze1-7763-sparta-praha-lokomotiva-brno@womenfootballscouting.co
+ m
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Sparta Praha - Lokomotiva Brno · 1. liga žen
+DESCRIPTION:Opponent report\, Sparta Praha:\nhttps://womenfootballscouting.
+ com/?lig=CZE1&bolum=rakip&takim=Sparta%20Praha&karsi=Lokomotiva%20Brno&dil
+ =EN&ref=takvim\n\nOpen the link before the match and you get the latest da
+ ta. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=Sparta%20
+ Praha&karsi=Lokomotiva%20Brno&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Sparta Praha - Lokomotiva Brno
 END:VALARM
 END:VEVENT
 END:VCALENDAR

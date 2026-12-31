@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-atletico-madrid-b-real-union-de-tenerife@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Atlético Madrid B - Real Unión de Tenerife · Primera Federación
@@ -32,8 +32,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-alhama-cf-real-union-de-tenerife@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Alhama CF - Real Unión de Tenerife · Primera Federación
@@ -53,8 +53,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-real-union-de-tenerife-cp-cacereno@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Real Unión de Tenerife - CP Cacereño · Primera Federación
@@ -75,8 +75,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-real-madrid-b-real-union-de-tenerife@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Real Madrid B - Real Unión de Tenerife · Primera Federación
@@ -97,8 +97,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-real-union-de-tenerife-levante-ud@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Real Unión de Tenerife - Levante UD · Primera Federación
@@ -118,8 +118,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-real-union-de-tenerife-athletic-bilbao-ii@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Real Unión de Tenerife - Athletic Bilbao II · Primera Federación
@@ -140,8 +140,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-cd-tenerife-femenino-b-real-union-de-tenerife@womenfo
  otballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:CD Tenerife Femenino B - Real Unión de Tenerife · Primera Federac
@@ -164,8 +164,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-real-union-de-tenerife-atletico-madrid-b@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Real Unión de Tenerife - Atlético Madrid B · Primera Federación
@@ -187,8 +187,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-real-sociedad-b-real-union-de-tenerife@womenfootballs
  couting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Real Sociedad B - Real Unión de Tenerife · Primera Federación
@@ -209,8 +209,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-real-union-de-tenerife-fc-barcelona-ii@womenfootballs
  couting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Real Unión de Tenerife - FC Barcelona II · Primera Federación
@@ -231,8 +231,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-sport-extremadura-real-union-de-tenerife@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Sport Extremadura - Real Unión de Tenerife · Primera Federación
@@ -253,8 +253,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-real-union-de-tenerife-cd-alba-femenino@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Real Unión de Tenerife - CD Alba Femenino · Primera Federación
@@ -275,8 +275,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-ca-osasuna-real-union-de-tenerife@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CA Osasuna - Real Unión de Tenerife · Primera Federación
@@ -296,8 +296,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-real-union-de-tenerife-alhama-cf@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Real Unión de Tenerife - Alhama CF · Primera Federación
@@ -317,8 +317,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-8326-villarreal-cf-real-union-de-tenerife@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Villarreal CF - Real Unión de Tenerife · Primera Federación

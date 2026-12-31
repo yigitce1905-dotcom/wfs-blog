@@ -8,8 +8,8 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-abb-fomget-fenerbahce@womenfootballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:ABB Fomget - Fenerbahçe · Kadın Futbol Süper Ligi
@@ -29,8 +29,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-fenerbahce-amed-sportif@womenfootballscouting.c
  om
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Fenerbahçe - Amed Sportif · Kadın Futbol Süper Ligi
@@ -50,8 +50,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-sile-bilgidoga-fenerbahce@womenfootballscouting
  .com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Şile Bilgidoğa - Fenerbahçe · Kadın Futbol Süper Ligi
@@ -70,8 +70,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-fenerbahce-besiktas@womenfootballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Fenerbahçe - Beşiktaş · Kadın Futbol Süper Ligi
@@ -90,8 +90,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-unye-fenerbahce@womenfootballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Ünye - Fenerbahçe · Kadın Futbol Süper Ligi
@@ -111,8 +111,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-fenerbahce-yuksekovaspor@womenfootballscouting.
  com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Fenerbahçe - Yüksekovaspor · Kadın Futbol Süper Ligi
@@ -131,8 +131,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-haymana-fenerbahce@womenfootballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Haymana - Fenerbahçe · Kadın Futbol Süper Ligi
@@ -152,8 +152,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-kayserispor-fenerbahce@womenfootballscouting.co
  m
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Kayserispor - Fenerbahçe · Kadın Futbol Süper Ligi
@@ -173,8 +173,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-fenerbahce-giresun-sanayi@womenfootballscouting
  .com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Fenerbahçe - Giresun Sanayi · Kadın Futbol Süper Ligi
@@ -194,8 +194,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-galatasaray-fenerbahce@womenfootballscouting.co
  m
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Galatasaray - Fenerbahçe · Kadın Futbol Süper Ligi
@@ -215,8 +215,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-fenerbahce-bakirkoy-yenimahalle@womenfootballsc
  outing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Fenerbahçe - Bakırköy Yenimahalle · Kadın Futbol Süper Ligi
@@ -236,8 +236,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-hakkarigucu-fenerbahce@womenfootballscouting.co
  m
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Hakkarigücü - Fenerbahçe · Kadın Futbol Süper Ligi
@@ -257,8 +257,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-fenerbahce-trabzonspor@womenfootballscouting.co
  m
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Fenerbahçe - Trabzonspor · Kadın Futbol Süper Ligi
@@ -278,8 +278,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-1207-antalya-fenerbahce@womenfootballscouting.c
  om
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:1207 Antalya - Fenerbahçe · Kadın Futbol Süper Ligi
@@ -299,8 +299,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-fenerbahce-fenerbahce-sultanbeyli-gucu@womenfootballscouti
  ng.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Fenerbahçe - Sultanbeyli Gücü · Kadın Futbol Süper Ligi

@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-cd-tenerife-femenino-b-sport-extremadura@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CD Tenerife Femenino B - Sport Extremadura · Primera Federación
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-cp-cacereno-cd-tenerife-femenino-b@womenfootballscou
  ting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:CP Cacereño - CD Tenerife Femenino B · Primera Federación
@@ -51,8 +51,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-ca-osasuna-cd-tenerife-femenino-b@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:CA Osasuna - CD Tenerife Femenino B · Primera Federación
@@ -72,8 +72,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-cd-tenerife-femenino-b-levante-ud@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:CD Tenerife Femenino B - Levante UD · Primera Federación
@@ -93,8 +93,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-real-sociedad-b-cd-tenerife-femenino-b@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Real Sociedad B - CD Tenerife Femenino B · Primera Federación
@@ -114,8 +114,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-cd-tenerife-femenino-b-ca-osasuna@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:CD Tenerife Femenino B - CA Osasuna · Primera Federación
@@ -135,8 +135,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-real-madrid-b-cd-tenerife-femenino-b@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Real Madrid B - CD Tenerife Femenino B · Primera Federación
@@ -156,8 +156,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-cd-tenerife-femenino-b-real-union-de-tenerife@womenf
  ootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:CD Tenerife Femenino B - Real Unión de Tenerife · Primera Federac
@@ -180,8 +180,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-cd-tenerife-femenino-b-athletic-bilbao-ii@womenfootb
  allscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:CD Tenerife Femenino B - Athletic Bilbao II · Primera Federación
@@ -202,8 +202,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-alhama-cf-cd-tenerife-femenino-b@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Alhama CF - CD Tenerife Femenino B · Primera Federación
@@ -223,8 +223,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-cd-tenerife-femenino-b-atletico-madrid-b@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:CD Tenerife Femenino B - Atlético Madrid B · Primera Federación
@@ -245,8 +245,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-villarreal-cf-cd-tenerife-femenino-b@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Villarreal CF - CD Tenerife Femenino B · Primera Federación
@@ -266,8 +266,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-cd-tenerife-femenino-b-cp-cacereno@womenfootballscou
  ting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:CD Tenerife Femenino B - CP Cacereño · Primera Federación
@@ -287,8 +287,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-fc-barcelona-ii-cd-tenerife-femenino-b@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:FC Barcelona II - CD Tenerife Femenino B · Primera Federación
@@ -308,8 +308,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-cd-tenerife-femenino-b-cd-alba-femenino@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:CD Tenerife Femenino B - CD Alba Femenino · Primera Federación
@@ -329,8 +329,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-16819-sport-extremadura-cd-tenerife-femenino-b@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Sport Extremadura - CD Tenerife Femenino B · Primera Federación

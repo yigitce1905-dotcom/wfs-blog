@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-amed-sportif-giresun-sanayi@womenfootba
  llscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Amed Sportif - Giresun Sanayi · Kadın Futbol Süper Ligi
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-giresun-sanayi-abb-fomget@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Giresun Sanayi - ABB Fomget · Kadın Futbol Süper Ligi
@@ -51,8 +51,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-1207-antalya-giresun-sanayi@womenfootba
  llscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:1207 Antalya - Giresun Sanayi · Kadın Futbol Süper Ligi
@@ -72,8 +72,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-giresun-sanayi-sile-bilgidoga@womenfoot
  ballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Giresun Sanayi - Şile Bilgidoğa · Kadın Futbol Süper Ligi
@@ -93,8 +93,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-besiktas-giresun-sanayi@womenfootballsc
  outing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Beşiktaş - Giresun Sanayi · Kadın Futbol Süper Ligi
@@ -114,8 +114,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-giresun-sanayi-unye@womenfootballscouti
  ng.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Giresun Sanayi - Ünye · Kadın Futbol Süper Ligi
@@ -135,8 +135,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-yuksekovaspor-giresun-sanayi@womenfootb
  allscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Yüksekovaspor - Giresun Sanayi · Kadın Futbol Süper Ligi
@@ -156,8 +156,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-giresun-sanayi-haymana@womenfootballsco
  uting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Giresun Sanayi - Haymana · Kadın Futbol Süper Ligi
@@ -177,8 +177,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-fenerbahce-giresun-sanayi@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Fenerbahçe - Giresun Sanayi · Kadın Futbol Süper Ligi
@@ -198,8 +198,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-kayserispor-giresun-sanayi@womenfootbal
  lscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Kayserispor - Giresun Sanayi · Kadın Futbol Süper Ligi
@@ -219,8 +219,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-giresun-sanayi-hakkarigucu@womenfootbal
  lscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Giresun Sanayi - Hakkarigücü · Kadın Futbol Süper Ligi
@@ -240,8 +240,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-bakirkoy-yenimahalle-giresun-sanayi@wom
  enfootballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Bakırköy Yenimahalle - Giresun Sanayi · Kadın Futbol Süper Lig
@@ -262,8 +262,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-giresun-sanayi-sultanbeyli-gucu@womenfo
  otballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Giresun Sanayi - Sultanbeyli Gücü · Kadın Futbol Süper Ligi
@@ -283,8 +283,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-trabzonspor-giresun-sanayi@womenfootbal
  lscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Trabzonspor - Giresun Sanayi · Kadın Futbol Süper Ligi
@@ -304,8 +304,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-giresun-sanayispor-giresun-sanayi-galatasaray@womenfootbal
  lscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Giresun Sanayi - Galatasaray · Kadın Futbol Süper Ligi

@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-inac-kobe-leonessa-rb-omiya-ardija-women@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:INAC Kobe Leonessa - RB Omiya Ardija Women · WE League
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-rb-omiya-ardija-women-nojima-stella-kanagawa@womenfo
  otballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:RB Omiya Ardija Women - Nojima Stella Kanagawa · WE League
@@ -49,8 +49,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-rb-omiya-ardija-women-sanfrecce-hiroshima-regina@wom
  enfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:RB Omiya Ardija Women - Sanfrecce Hiroshima Regina · WE League
@@ -68,8 +68,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-rb-omiya-ardija-women-jef-united-chiba@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:RB Omiya Ardija Women - JEF United Chiba · WE League
@@ -87,8 +87,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-albirex-niigata-rb-omiya-ardija-women@womenfootballs
  couting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Albirex Niigata - RB Omiya Ardija Women · WE League
@@ -106,8 +106,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-rb-omiya-ardija-women-ac-nagano-parceiro@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:RB Omiya Ardija Women - AC Nagano Parceiro · WE League
@@ -127,8 +127,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-as-elfen-saitama-rb-omiya-ardija-women@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:AS Elfen Saitama - RB Omiya Ardija Women · WE League
@@ -146,8 +146,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-cerezo-osaka-rb-omiya-ardija-women@womenfootballscou
  ting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Cerezo Osaka - RB Omiya Ardija Women · WE League
@@ -165,8 +165,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-rb-omiya-ardija-women-tokyo-verdy-beleza@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:RB Omiya Ardija Women - Tokyo Verdy Beleza · WE League
@@ -184,8 +184,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-mynavi-sendai-rb-omiya-ardija-women@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Mynavi Sendai - RB Omiya Ardija Women · WE League
@@ -203,8 +203,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-16987-urawa-reds-rb-omiya-ardija-women@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Urawa Reds - RB Omiya Ardija Women · WE League

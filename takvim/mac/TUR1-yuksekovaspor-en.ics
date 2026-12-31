@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-sile-bilgidoga-yuksekovaspor@womenfootballsc
  outing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Şile Bilgidoğa - Yüksekovaspor · Turkish Women's Super League
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-yuksekovaspor-besiktas@womenfootballscouting
  .com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Yüksekovaspor - Beşiktaş · Turkish Women's Super League
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-yuksekovaspor-unye@womenfootballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Yüksekovaspor - Ünye · Turkish Women's Super League
@@ -71,8 +71,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-kayserispor-yuksekovaspor@womenfootballscout
  ing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Kayserispor - Yüksekovaspor · Turkish Women's Super League
@@ -92,8 +92,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-yuksekovaspor-haymana@womenfootballscouting.
  com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Yüksekovaspor - Haymana · Turkish Women's Super League
@@ -113,8 +113,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-fenerbahce-yuksekovaspor@womenfootballscouti
  ng.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Fenerbahçe - Yüksekovaspor · Turkish Women's Super League
@@ -134,8 +134,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-yuksekovaspor-giresun-sanayi@womenfootballsc
  outing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Yüksekovaspor - Giresun Sanayi · Turkish Women's Super League
@@ -155,8 +155,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-galatasaray-yuksekovaspor@womenfootballscout
  ing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Galatasaray - Yüksekovaspor · Turkish Women's Super League
@@ -176,8 +176,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-yuksekovaspor-bakirkoy-yenimahalle@womenfoot
  ballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Yüksekovaspor - Bakırköy Yenimahalle · Turkish Women's Super Le
@@ -198,8 +198,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-hakkarigucu-yuksekovaspor@womenfootballscout
  ing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Hakkarigücü - Yüksekovaspor · Turkish Women's Super League
@@ -219,8 +219,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-yuksekovaspor-trabzonspor@womenfootballscout
  ing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Yüksekovaspor - Trabzonspor · Turkish Women's Super League
@@ -240,8 +240,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-sultanbeyli-gucu-yuksekovaspor@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Sultanbeyli Gücü - Yüksekovaspor · Turkish Women's Super League
@@ -261,8 +261,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-yuksekovaspor-amed-sportif@womenfootballscou
  ting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Yüksekovaspor - Amed Sportif · Turkish Women's Super League
@@ -282,8 +282,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-abb-fomget-yuksekovaspor@womenfootballscouti
  ng.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:ABB Fomget - Yüksekovaspor · Turkish Women's Super League
@@ -303,8 +303,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-yuksekovaspor-yuksekovaspor-1207-antalya@womenfootballscou
  ting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Yüksekovaspor - 1207 Antalya · Turkish Women's Super League

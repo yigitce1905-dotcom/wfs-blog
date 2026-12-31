@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-nottingham-forest-sheffield-united@womenfootballscout
  ing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Nottingham Forest - Sheffield United · Women's Super League 2
@@ -29,8 +29,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-sheffield-united-watford-fc@womenfootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Sheffield United - Watford FC · Women's Super League 2
@@ -50,8 +50,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-durham-women-fc-sheffield-united@womenfootballscoutin
  g.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Durham Women FC - Sheffield United · Women's Super League 2
@@ -71,8 +71,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-bristol-city-sheffield-united@womenfootballscouting.c
  om
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Bristol City - Sheffield United · Women's Super League 2
@@ -92,8 +92,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-sheffield-united-southampton-fc@womenfootballscouting
  .com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Sheffield United - Southampton FC · Women's Super League 2
@@ -112,8 +112,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-sheffield-united-burnley-fc@womenfootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Sheffield United - Burnley FC · Women's Super League 2
@@ -133,8 +133,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-ipswich-town-sheffield-united@womenfootballscouting.c
  om
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Ipswich Town - Sheffield United · Women's Super League 2
@@ -154,8 +154,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-sheffield-united-newcastle-united@womenfootballscouti
  ng.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Sheffield United - Newcastle United · Women's Super League 2
@@ -175,8 +175,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-leicester-city-sheffield-united@womenfootballscouting
  .com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Leicester City - Sheffield United · Women's Super League 2
@@ -196,8 +196,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-sunderland-afc-sheffield-united@womenfootballscouting
  .com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Sunderland AFC - Sheffield United · Women's Super League 2
@@ -217,8 +217,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-sheffield-united-wolverhampton-wanderers@womenfootbal
  lscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Sheffield United - Wolverhampton Wanderers · Women's Super Leagu
@@ -238,8 +238,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-watford-fc-sheffield-united@womenfootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Watford FC - Sheffield United · Women's Super League 2
@@ -259,8 +259,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-1030-sheffield-united-nottingham-forest@womenfootballscout
  ing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Sheffield United - Nottingham Forest · Women's Super League 2

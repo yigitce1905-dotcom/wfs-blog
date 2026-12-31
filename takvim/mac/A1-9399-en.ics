@@ -10,8 +10,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-a1-9399-sk-sturm-graz-spg-union-kleinmunchen-blau-weis-linz@wom
  enfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:SK Sturm Graz - SPG Union Kleinmünchen/Blau-Weiß Linz · ÖFB Fra
@@ -34,8 +34,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-a1-9399-spg-union-kleinmunchen-blau-weis-linz-fk-austria-wien@w
  omenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SPG Union Kleinmünchen/Blau-Weiß Linz - FK Austria Wien · ÖFB F
@@ -58,8 +58,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-a1-9399-spg-union-kleinmunchen-blau-weis-linz-skn-st-polten-fra
  uen@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SPG Union Kleinmünchen/Blau-Weiß Linz - SKN St. Pölten Fraue
@@ -83,8 +83,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-a1-9399-spg-union-kleinmunchen-blau-weis-linz-scr-altach@womenf
  ootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SPG Union Kleinmünchen/Blau-Weiß Linz - SCR Altach · ÖFB Frauen

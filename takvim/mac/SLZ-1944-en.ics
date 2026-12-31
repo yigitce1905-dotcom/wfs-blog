@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-slz-1944-zfk-napredak-krusevac-zfk-spartak-subotica@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:ŽFK Napredak Kruševac - ŽFK Spartak Subotica · Super Liga Žene
@@ -32,8 +32,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-slz-1944-zfk-vojvodina-zfk-spartak-subotica@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ŽFK Vojvodina - ŽFK Spartak Subotica · Super Liga Žene
@@ -54,8 +54,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-slz-1944-zfk-spartak-subotica-red-star-belgrade@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:ŽFK Spartak Subotica - Red Star Belgrade · Super Liga Žene

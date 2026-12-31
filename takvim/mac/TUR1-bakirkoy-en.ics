@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-hakkarigucu-bakirkoy-yenimahalle@womenfootballsco
  uting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Hakkarigücü - Bakırköy Yenimahalle · Turkish Women's Super Lea
@@ -31,8 +31,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-trabzonspor@womenfootballsco
  uting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Bakırköy Yenimahalle - Trabzonspor · Turkish Women's Super Leagu
@@ -53,8 +53,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-sultanbeyli-gucu-bakirkoy-yenimahalle@womenfootba
  llscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Sultanbeyli Gücü - Bakırköy Yenimahalle · Turkish Women's Supe
@@ -75,8 +75,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-amed-sportif@womenfootballsc
  outing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Bakırköy Yenimahalle - Amed Sportif · Turkish Women's Super Leag
@@ -97,8 +97,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-1207-antalya-bakirkoy-yenimahalle@womenfootballsc
  outing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:1207 Antalya - Bakırköy Yenimahalle · Turkish Women's Super Leag
@@ -119,8 +119,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-sile-bilgidoga@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Bakırköy Yenimahalle - Şile Bilgidoğa · Turkish Women's Supe
@@ -141,8 +141,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-besiktas-bakirkoy-yenimahalle@womenfootballscouti
  ng.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Beşiktaş - Bakırköy Yenimahalle · Turkish Women's Super League
@@ -162,8 +162,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-unye@womenfootballscouting.c
  om
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Bakırköy Yenimahalle - Ünye · Turkish Women's Super League
@@ -183,8 +183,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-yuksekovaspor-bakirkoy-yenimahalle@womenfootballs
  couting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Yüksekovaspor - Bakırköy Yenimahalle · Turkish Women's Super Le
@@ -205,8 +205,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-haymana@womenfootballscoutin
  g.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Bakırköy Yenimahalle - Haymana · Turkish Women's Super League
@@ -226,8 +226,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-fenerbahce-bakirkoy-yenimahalle@womenfootballscou
  ting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Fenerbahçe - Bakırköy Yenimahalle · Turkish Women's Super Leagu
@@ -248,8 +248,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-giresun-sanayi@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Bakırköy Yenimahalle - Giresun Sanayi · Turkish Women's Super Le
@@ -270,8 +270,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-kayserispor-bakirkoy-yenimahalle@womenfootballsco
  uting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Kayserispor - Bakırköy Yenimahalle · Turkish Women's Super Leagu
@@ -292,8 +292,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-galatasaray-bakirkoy-yenimahalle@womenfootballsco
  uting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Galatasaray - Bakırköy Yenimahalle · Turkish Women's Super Leagu
@@ -314,8 +314,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-bakirkoy-bakirkoy-yenimahalle-abb-fomget@womenfootballscou
  ting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Bakırköy Yenimahalle - ABB Fomget · Turkish Women's Super League

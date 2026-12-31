@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-cd-tenerife-femenino-b-sport-extremadura@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CD Tenerife Femenino B - Sport Extremadura · Primera Federación
@@ -31,8 +31,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-sport-extremadura-cd-alba-femenino@womenfootballscou
  ting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Sport Extremadura - CD Alba Femenino · Primera Federación
@@ -52,8 +52,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-villarreal-cf-sport-extremadura@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Villarreal CF - Sport Extremadura · Primera Federación
@@ -73,8 +73,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-ca-osasuna-sport-extremadura@womenfootballscouting.c
  om
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CA Osasuna - Sport Extremadura · Primera Federación
@@ -94,8 +94,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-sport-extremadura-cp-cacereno@womenfootballscouting.
  com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Sport Extremadura - CP Cacereño · Primera Federación
@@ -115,8 +115,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-sport-extremadura-alhama-cf@womenfootballscouting.co
  m
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Sport Extremadura - Alhama CF · Primera Federación
@@ -136,8 +136,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-atletico-madrid-b-sport-extremadura@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Atlético Madrid B - Sport Extremadura · Primera Federación
@@ -158,8 +158,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-sport-extremadura-fc-barcelona-ii@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Sport Extremadura - FC Barcelona II · Primera Federación
@@ -179,8 +179,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-cd-alba-femenino-sport-extremadura@womenfootballscou
  ting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:CD Alba Femenino - Sport Extremadura · Primera Federación
@@ -200,8 +200,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-athletic-bilbao-ii-sport-extremadura@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Athletic Bilbao II - Sport Extremadura · Primera Federación
@@ -221,8 +221,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-sport-extremadura-real-union-de-tenerife@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Sport Extremadura - Real Unión de Tenerife · Primera Federación
@@ -243,8 +243,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-real-madrid-b-sport-extremadura@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Real Madrid B - Sport Extremadura · Primera Federación
@@ -264,8 +264,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-sport-extremadura-levante-ud@womenfootballscouting.c
  om
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Sport Extremadura - Levante UD · Primera Federación
@@ -285,8 +285,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-real-sociedad-b-sport-extremadura@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Real Sociedad B - Sport Extremadura · Primera Federación
@@ -306,8 +306,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-11530-sport-extremadura-cd-tenerife-femenino-b@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Sport Extremadura - CD Tenerife Femenino B · Primera Federación

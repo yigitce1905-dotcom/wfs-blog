@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-yuksekovaspor@womenfootballs
  couting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Şile Bilgidoğa - Yüksekovaspor · Kadın Futbol Süper Ligi
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-haymana-sile-bilgidoga@womenfootballscoutin
  g.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Haymana - Şile Bilgidoğa · Kadın Futbol Süper Ligi
@@ -51,8 +51,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-fenerbahce@womenfootballscou
  ting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Şile Bilgidoğa - Fenerbahçe · Kadın Futbol Süper Ligi
@@ -72,8 +72,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-giresun-sanayi-sile-bilgidoga@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Giresun Sanayi - Şile Bilgidoğa · Kadın Futbol Süper Ligi
@@ -93,8 +93,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-kayserispor@womenfootballsco
  uting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Şile Bilgidoğa - Kayserispor · Kadın Futbol Süper Ligi
@@ -114,8 +114,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-bakirkoy-yenimahalle-sile-bilgidoga@womenfo
  otballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Bakırköy Yenimahalle - Şile Bilgidoğa · Kadın Futbol Süper L
@@ -136,8 +136,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-galatasaray@womenfootballsco
  uting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Şile Bilgidoğa - Galatasaray · Kadın Futbol Süper Ligi
@@ -157,8 +157,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-abb-fomget-sile-bilgidoga@womenfootballscou
  ting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:ABB Fomget - Şile Bilgidoğa · Kadın Futbol Süper Ligi
@@ -178,8 +178,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-hakkarigucu@womenfootballsco
  uting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Şile Bilgidoğa - Hakkarigücü · Kadın Futbol Süper Ligi
@@ -199,8 +199,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-trabzonspor-sile-bilgidoga@womenfootballsco
  uting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Trabzonspor - Şile Bilgidoğa · Kadın Futbol Süper Ligi
@@ -220,8 +220,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-sultanbeyli-gucu@womenfootba
  llscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Şile Bilgidoğa - Sultanbeyli Gücü · Kadın Futbol Süper Ligi
@@ -241,8 +241,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-amed-sportif-sile-bilgidoga@womenfootballsc
  outing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Amed Sportif - Şile Bilgidoğa · Kadın Futbol Süper Ligi
@@ -262,8 +262,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-1207-antalya@womenfootballsc
  outing.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Şile Bilgidoğa - 1207 Antalya · Kadın Futbol Süper Ligi
@@ -283,8 +283,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-sile-bilgidoga-besiktas@womenfootballscouti
  ng.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Şile Bilgidoğa - Beşiktaş · Kadın Futbol Süper Ligi
@@ -304,8 +304,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sile-bilgidoga-unye-sile-bilgidoga@womenfootballscouting.c
  om
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Ünye - Şile Bilgidoğa · Kadın Futbol Süper Ligi

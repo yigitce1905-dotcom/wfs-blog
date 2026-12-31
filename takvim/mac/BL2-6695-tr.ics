@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-bl2-6695-fc-carl-zeiss-jena-fc-ingolstadt-04@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:FC Carl Zeiss Jena - FC Ingolstadt 04 · 2. Frauen-Bundesliga
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-bl2-6695-turbine-potsdam-fc-carl-zeiss-jena@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Turbine Potsdam - FC Carl Zeiss Jena · 2. Frauen-Bundesliga

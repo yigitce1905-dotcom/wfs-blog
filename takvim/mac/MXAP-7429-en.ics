@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-club-deportivo-toluca-club-america@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Club Deportivo Toluca - Club América · Liga MX Femenil
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-club-deportivo-guadalajara-club-deportivo-toluca@wome
  nfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Club Deportivo Guadalajara - Club Deportivo Toluca · Liga MX Femen
@@ -53,8 +53,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-club-deportivo-toluca-atlante-fc@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Club Deportivo Toluca - Atlante FC · Liga MX Femenil
@@ -74,8 +74,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-pumas-unam-club-deportivo-toluca@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Pumas UNAM - Club Deportivo Toluca · Liga MX Femenil
@@ -95,8 +95,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-club-leon-club-deportivo-toluca@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Club León - Club Deportivo Toluca · Liga MX Femenil
@@ -116,8 +116,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-club-deportivo-toluca-cruz-azul@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Club Deportivo Toluca - Cruz Azul · Liga MX Femenil
@@ -137,8 +137,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-tigres-de-la-uanl-club-deportivo-toluca@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Tigres de la UANL - Club Deportivo Toluca · Liga MX Femenil
@@ -159,8 +159,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-club-deportivo-toluca-gallos-blancos-de-queretaro@wom
  enfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Club Deportivo Toluca - Gallos Blancos de Querétaro · Liga MX Fem
@@ -183,8 +183,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-club-deportivo-toluca-club-necaxa@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Club Deportivo Toluca - Club Necaxa · Liga MX Femenil
@@ -204,8 +204,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-club-puebla-club-deportivo-toluca@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Club Puebla - Club Deportivo Toluca · Liga MX Femenil
@@ -225,8 +225,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-santos-laguna-club-deportivo-toluca@womenfootballscou
  ting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Santos Laguna - Club Deportivo Toluca · Liga MX Femenil
@@ -246,8 +246,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-club-deportivo-toluca-club-atletico-de-san-luis@women
  footballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Club Deportivo Toluca - Club Atlético de San Luis · Liga MX Femen
@@ -270,8 +270,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-fc-juarez-club-deportivo-toluca@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:FC Juárez - Club Deportivo Toluca · Liga MX Femenil
@@ -291,8 +291,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-7429-club-deportivo-toluca-rayados-de-monterrey@womenfootb
  allscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Club Deportivo Toluca - Rayados de Monterrey · Liga MX Femenil

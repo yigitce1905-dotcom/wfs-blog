@@ -10,8 +10,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-fc-badalona-women-deportivo-alaves-gloriosas@womenfoo
  tballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:FC Badalona Women - Deportivo Alavés Gloriosas · Liga F
@@ -32,8 +32,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-madrid-cff@womenfootballsc
  outing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Deportivo Alavés Gloriosas - Madrid CFF · Liga F
@@ -53,8 +53,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-granada-cf-deportivo-alaves-gloriosas@womenfootballsc
  outing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Granada CF - Deportivo Alavés Gloriosas · Liga F
@@ -74,8 +74,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-club-atletico-de-madrid@wo
  menfootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deportivo Alavés Gloriosas - Club Atlético de Madrid · Liga F
@@ -97,8 +97,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-valencia-cf-deportivo-alaves-gloriosas@womenfootballs
  couting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Valencia CF - Deportivo Alavés Gloriosas · Liga F
@@ -118,8 +118,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-rcd-espanyol-barcelona@wom
  enfootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Deportivo Alavés Gloriosas - RCD Espanyol Barcelona · Liga F
@@ -141,8 +141,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-cd-tenerife-femenino@women
  footballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Deportivo Alavés Gloriosas - CD Tenerife Femenino · Liga F
@@ -164,8 +164,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-fc-barcelona-deportivo-alaves-gloriosas@womenfootball
  scouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:FC Barcelona - Deportivo Alavés Gloriosas · Liga F
@@ -185,8 +185,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-logrono-united@womenfootba
  llscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Deportivo Alavés Gloriosas - Logroño United · Liga F
@@ -207,8 +207,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-sd-eibar-deportivo-alaves-gloriosas@womenfootballscou
  ting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:SD Eibar - Deportivo Alavés Gloriosas · Liga F
@@ -228,8 +228,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-rc-deportivo-a-coruna@wome
  nfootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Deportivo Alavés Gloriosas - RC Deportivo A Coruña · Liga F
@@ -251,8 +251,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-real-sociedad-deportivo-alaves-gloriosas@womenfootbal
  lscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Real Sociedad - Deportivo Alavés Gloriosas · Liga F
@@ -272,8 +272,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-athletic-bilbao@womenfootb
  allscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Deportivo Alavés Gloriosas - Athletic Bilbao · Liga F
@@ -294,8 +294,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-sevilla-fc-deportivo-alaves-gloriosas@womenfootballsc
  outing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Sevilla FC - Deportivo Alavés Gloriosas · Liga F
@@ -315,8 +315,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-deportivo-alaves-gloriosas-fc-badalona-women@womenfoo
  tballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:Deportivo Alavés Gloriosas - FC Badalona Women · Liga F
@@ -337,8 +337,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-7089-real-madrid-deportivo-alaves-gloriosas@womenfootballs
  couting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Real Madrid - Deportivo Alavés Gloriosas · Liga F

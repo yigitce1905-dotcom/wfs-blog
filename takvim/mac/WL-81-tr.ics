@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-wl-81-central-coast-mariners-melbourne-city@womenfootballscouti
  ng.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Central Coast Mariners - Melbourne City · A-League Women
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-81-wellington-phoenix-fc-central-coast-mariners@womenfootbal
  lscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Wellington Phoenix FC - Central Coast Mariners · A-League Women
@@ -52,8 +52,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-81-melbourne-victory-central-coast-mariners@womenfootballsco
  uting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Melbourne Victory - Central Coast Mariners · A-League Women
@@ -73,8 +73,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-81-central-coast-mariners-western-sydney-wanderers@womenfoot
  ballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Central Coast Mariners - Western Sydney Wanderers · A-League Women
@@ -95,8 +95,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-81-canberra-united-central-coast-mariners@womenfootballscout
  ing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Canberra United - Central Coast Mariners · A-League Women
@@ -116,8 +116,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-wl-81-central-coast-mariners-newcastle-jets@womenfootballscouti
  ng.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Central Coast Mariners - Newcastle Jets · A-League Women

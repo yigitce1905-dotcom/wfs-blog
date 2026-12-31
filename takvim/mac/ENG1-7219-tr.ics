@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-london-city-lionesses-west-ham-united@womenfootballsc
  outing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:London City Lionesses - West Ham United · Women's Super League
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-everton-fc-london-city-lionesses@womenfootballscoutin
  g.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Everton FC - London City Lionesses · Women's Super League
@@ -51,8 +51,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-london-city-lionesses-arsenal-fc@womenfootballscoutin
  g.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:London City Lionesses - Arsenal FC · Women's Super League
@@ -72,8 +72,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-manchester-united-london-city-lionesses@womenfootball
  scouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Manchester United - London City Lionesses · Women's Super League
@@ -93,8 +93,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-crystal-palace-london-city-lionesses@womenfootballsco
  uting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Crystal Palace - London City Lionesses · Women's Super League
@@ -114,8 +114,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-london-city-lionesses-chelsea-fc@womenfootballscoutin
  g.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:London City Lionesses - Chelsea FC · Women's Super League
@@ -135,8 +135,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-london-city-lionesses-liverpool-fc@womenfootballscout
  ing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:London City Lionesses - Liverpool FC · Women's Super League
@@ -156,8 +156,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-brighton-hove-albion-london-city-lionesses@womenfootb
  allscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Brighton & Hove Albion - London City Lionesses · Women's Super Lea
@@ -179,8 +179,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-birmingham-city-london-city-lionesses@womenfootballsc
  outing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Birmingham City - London City Lionesses · Women's Super League
@@ -200,8 +200,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-london-city-lionesses-charlton-athletic@womenfootball
  scouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:London City Lionesses - Charlton Athletic · Women's Super League
@@ -221,8 +221,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-london-city-lionesses-tottenham-hotspur@womenfootball
  scouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:London City Lionesses - Tottenham Hotspur · Women's Super League
@@ -242,8 +242,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-manchester-city-london-city-lionesses@womenfootballsc
  outing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Manchester City - London City Lionesses · Women's Super League
@@ -263,8 +263,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng1-7219-london-city-lionesses-aston-villa@womenfootballscouti
  ng.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:London City Lionesses - Aston Villa · Women's Super League

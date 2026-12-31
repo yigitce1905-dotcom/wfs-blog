@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-slz-4401-zfk-masinac-red-star-belgrade@womenfootballscouting.co
  m
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:ŽFK Mašinac - Red Star Belgrade · Super Liga Žene
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-slz-4401-red-star-belgrade-zfk-radnicki-1923-kragujevac@womenfo
  otballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Red Star Belgrade - ŽFK Radnički 1923 Kragujevac · Super Liga Ž
@@ -54,8 +54,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-slz-4401-zfk-spartak-subotica-red-star-belgrade@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:ŽFK Spartak Subotica - Red Star Belgrade · Super Liga Žene

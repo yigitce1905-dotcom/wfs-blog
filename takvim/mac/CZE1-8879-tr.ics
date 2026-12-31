@@ -3,26 +3,70 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Baník Ostrava maçları (WFS)
+X-WR-CALNAME:FC Baník Ostrava maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wfs-mac-cze1-8879-lokomotiva-brno-banik-ostrava@womenfootballscouting.c
- om
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+UID:wfs-mac-cze1-8879-lokomotiva-brno-fc-banik-ostrava@womenfootballscoutin
+ g.com
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Lokomotiva Brno - Baník Ostrava · 1. liga žen
-DESCRIPTION:1. liga žen\, lig sayfası:\nhttps://womenfootballscouting.com
- /?lig=CZE1&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footba
- ll Scouting
-URL:https://womenfootballscouting.com/?lig=CZE1&dil=TR&ref=takvim
+SUMMARY:Lokomotiva Brno - FC Baník Ostrava · 1. liga žen
+DESCRIPTION:Rakip raporu\, Lokomotiva Brno:\nhttps://womenfootballscouting.
+ com/?lig=CZE1&bolum=rakip&takim=Lokomotiva%20Brno&karsi=FC%20Ban%C3%ADk%20
+ Ostrava&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verile
+ rle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=Lokomotiv
+ a%20Brno&karsi=FC%20Ban%C3%ADk%20Ostrava&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
-DESCRIPTION:Lokomotiva Brno - Baník Ostrava
+DESCRIPTION:Lokomotiva Brno - FC Baník Ostrava
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-cze1-8879-fc-banik-ostrava-sparta-praha@womenfootballscouting.c
+ om
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:FC Baník Ostrava - Sparta Praha · 1. liga žen
+DESCRIPTION:Rakip raporu\, Sparta Praha:\nhttps://womenfootballscouting.com
+ /?lig=CZE1&bolum=rakip&takim=Sparta%20Praha&karsi=FC%20Ban%C3%ADk%20Ostrav
+ a&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle ge
+ lir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=Sparta%20
+ Praha&karsi=FC%20Ban%C3%ADk%20Ostrava&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Baník Ostrava - Sparta Praha
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-cze1-8879-fc-slovan-liberec-fc-banik-ostrava@womenfootballscout
+ ing.com
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:FC Slovan Liberec - FC Baník Ostrava · 1. liga žen
+DESCRIPTION:Rakip raporu\, FC Slovan Liberec:\nhttps://womenfootballscoutin
+ g.com/?lig=CZE1&bolum=rakip&takim=FC%20Slovan%20Liberec&karsi=FC%20Ban%C3%
+ ADk%20Ostrava&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor so
+ n verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=FC%20Slov
+ an%20Liberec&karsi=FC%20Ban%C3%ADk%20Ostrava&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:FC Slovan Liberec - FC Baník Ostrava
 END:VALARM
 END:VEVENT
 END:VCALENDAR

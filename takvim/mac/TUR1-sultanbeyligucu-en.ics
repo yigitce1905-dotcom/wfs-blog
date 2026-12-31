@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-sultanbeyli-gucu-kayserispor@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Sultanbeyli Gücü - Kayserispor · Turkish Women's Super League
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-unye-sultanbeyli-gucu@womenfootballscoutin
  g.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Ünye - Sultanbeyli Gücü · Turkish Women's Super League
@@ -51,8 +51,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-sultanbeyli-gucu-bakirkoy-yenimahalle@wome
  nfootballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Sultanbeyli Gücü - Bakırköy Yenimahalle · Turkish Women's Supe
@@ -73,8 +73,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-galatasaray-sultanbeyli-gucu@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Galatasaray - Sultanbeyli Gücü · Turkish Women's Super League
@@ -94,8 +94,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-sultanbeyli-gucu-trabzonspor@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Sultanbeyli Gücü - Trabzonspor · Turkish Women's Super League
@@ -115,8 +115,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-hakkarigucu-sultanbeyli-gucu@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Hakkarigücü - Sultanbeyli Gücü · Turkish Women's Super League
@@ -136,8 +136,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-sultanbeyli-gucu-abb-fomget@womenfootballs
  couting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Sultanbeyli Gücü - ABB Fomget · Turkish Women's Super League
@@ -157,8 +157,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-sultanbeyli-gucu-1207-antalya@womenfootbal
  lscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Sultanbeyli Gücü - 1207 Antalya · Turkish Women's Super League
@@ -178,8 +178,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-amed-sportif-sultanbeyli-gucu@womenfootbal
  lscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Amed Sportif - Sultanbeyli Gücü · Turkish Women's Super League
@@ -199,8 +199,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-sultanbeyli-gucu-besiktas@womenfootballsco
  uting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Sultanbeyli Gücü - Beşiktaş · Turkish Women's Super League
@@ -220,8 +220,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-sile-bilgidoga-sultanbeyli-gucu@womenfootb
  allscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Şile Bilgidoğa - Sultanbeyli Gücü · Turkish Women's Super Leag
@@ -242,8 +242,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-sultanbeyli-gucu-yuksekovaspor@womenfootba
  llscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Sultanbeyli Gücü - Yüksekovaspor · Turkish Women's Super League
@@ -263,8 +263,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-giresun-sanayi-sultanbeyli-gucu@womenfootb
  allscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Giresun Sanayi - Sultanbeyli Gücü · Turkish Women's Super League
@@ -284,8 +284,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-sultanbeyli-gucu-haymana@womenfootballscou
  ting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Sultanbeyli Gücü - Haymana · Turkish Women's Super League
@@ -305,8 +305,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-sultanbeyligucu-fenerbahce-sultanbeyli-gucu@womenfootballs
  couting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Fenerbahçe - Sultanbeyli Gücü · Turkish Women's Super League

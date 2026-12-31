@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-sui1-157-grasshopper-club-zurich-fc-aarau@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Grasshopper Club Zürich - FC Aarau · AXA Women's Super League
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-sui1-157-fc-zurich-grasshopper-club-zurich@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:FC Zürich - Grasshopper Club Zürich · AXA Women's Super League
@@ -51,8 +51,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-sui1-157-fc-luzern-grasshopper-club-zurich@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:FC Luzern - Grasshopper Club Zürich · AXA Women's Super League
@@ -72,8 +72,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-sui1-157-grasshopper-club-zurich-bsc-young-boys@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Grasshopper Club Zürich - BSC Young Boys · AXA Women's Super Leag
@@ -94,8 +94,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-sui1-157-servette-fccf-grasshopper-club-zurich@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Servette FCCF - Grasshopper Club Zürich · AXA Women's Super Leagu

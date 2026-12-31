@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-jef-united-chiba-tokyo-verdy-beleza@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:JEF United Chiba - Tokyo Verdy Beleza · WE League
@@ -28,8 +28,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-tokyo-verdy-beleza-ac-nagano-parceiro@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Tokyo Verdy Beleza - AC Nagano Parceiro · WE League
@@ -49,8 +49,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-as-elfen-saitama-tokyo-verdy-beleza@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:AS Elfen Saitama - Tokyo Verdy Beleza · WE League
@@ -68,8 +68,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-tokyo-verdy-beleza-urawa-reds@womenfootballscouting.co
  m
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Tokyo Verdy Beleza - Urawa Reds · WE League
@@ -89,8 +89,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-inac-kobe-leonessa-tokyo-verdy-beleza@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:INAC Kobe Leonessa - Tokyo Verdy Beleza · WE League
@@ -110,8 +110,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-cerezo-osaka-tokyo-verdy-beleza@womenfootballscouting.
  com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Cerezo Osaka - Tokyo Verdy Beleza · WE League
@@ -129,8 +129,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-tokyo-verdy-beleza-mynavi-sendai@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Tokyo Verdy Beleza - Mynavi Sendai · WE League
@@ -148,8 +148,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-albirex-niigata-tokyo-verdy-beleza@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Albirex Niigata - Tokyo Verdy Beleza · WE League
@@ -167,8 +167,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-rb-omiya-ardija-women-tokyo-verdy-beleza@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:RB Omiya Ardija Women - Tokyo Verdy Beleza · WE League
@@ -186,8 +186,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-tokyo-verdy-beleza-sanfrecce-hiroshima-regina@womenfoo
  tballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Tokyo Verdy Beleza - Sanfrecce Hiroshima Regina · WE League
@@ -205,8 +205,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-243-tokyo-verdy-beleza-nojima-stella-kanagawa@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Tokyo Verdy Beleza - Nojima Stella Kanagawa · WE League

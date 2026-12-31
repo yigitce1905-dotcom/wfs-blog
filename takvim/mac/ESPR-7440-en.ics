@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-atletico-madrid-b-real-union-de-tenerife@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Atlético Madrid B - Real Unión de Tenerife · Primera Federación
@@ -32,8 +32,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-athletic-bilbao-ii-atletico-madrid-b@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Athletic Bilbao II - Atlético Madrid B · Primera Federación
@@ -54,8 +54,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-atletico-madrid-b-real-sociedad-b@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Atlético Madrid B - Real Sociedad B · Primera Federación
@@ -76,8 +76,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-levante-ud-atletico-madrid-b@womenfootballscouting.co
  m
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Levante UD - Atlético Madrid B · Primera Federación
@@ -97,8 +97,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-atletico-madrid-b-real-madrid-b@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Atlético Madrid B - Real Madrid B · Primera Federación
@@ -118,8 +118,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-villarreal-cf-atletico-madrid-b@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Villarreal CF - Atlético Madrid B · Primera Federación
@@ -139,8 +139,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-atletico-madrid-b-sport-extremadura@womenfootballscou
  ting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Atlético Madrid B - Sport Extremadura · Primera Federación
@@ -161,8 +161,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-real-union-de-tenerife-atletico-madrid-b@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Real Unión de Tenerife - Atlético Madrid B · Primera Federación
@@ -184,8 +184,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-atletico-madrid-b-athletic-bilbao-ii@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Atlético Madrid B - Athletic Bilbao II · Primera Federación
@@ -206,8 +206,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-cd-tenerife-femenino-b-atletico-madrid-b@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:CD Tenerife Femenino B - Atlético Madrid B · Primera Federación
@@ -228,8 +228,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-fc-barcelona-ii-atletico-madrid-b@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:FC Barcelona II - Atlético Madrid B · Primera Federación
@@ -250,8 +250,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-atletico-madrid-b-ca-osasuna@womenfootballscouting.co
  m
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Atlético Madrid B - CA Osasuna · Primera Federación
@@ -271,8 +271,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-cd-alba-femenino-atletico-madrid-b@womenfootballscout
  ing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CD Alba Femenino - Atlético Madrid B · Primera Federación
@@ -293,8 +293,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-atletico-madrid-b-cp-cacereno@womenfootballscouting.c
  om
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Atlético Madrid B - CP Cacereño · Primera Federación
@@ -313,8 +313,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-espr-7440-alhama-cf-atletico-madrid-b@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Alhama CF - Atlético Madrid B · Primera Federación

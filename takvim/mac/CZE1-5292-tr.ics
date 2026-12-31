@@ -3,26 +3,70 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:1. FC Slovácko maçları (WFS)
+X-WR-CALNAME:1. FC Slovácko maçları ve rakip raporları (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-cze1-5292-prague-raptors-fc-1-fc-slovacko@womenfootballscouting
  .com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Prague Raptors FC - 1. FC Slovácko · 1. liga žen
-DESCRIPTION:1. liga žen\, lig sayfası:\nhttps://womenfootballscouting.com
- /?lig=CZE1&dil=TR&ref=takvim\n\nMaç günü değişebilir.\nWomen's Footba
- ll Scouting
-URL:https://womenfootballscouting.com/?lig=CZE1&dil=TR&ref=takvim
+DESCRIPTION:Rakip raporu\, Prague Raptors FC:\nhttps://womenfootballscoutin
+ g.com/?lig=CZE1&bolum=rakip&takim=Prague%20Raptors%20FC&karsi=1.%20FC%20Sl
+ ov%C3%A1cko&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son ve
+ rilerle gelir. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=Prague%20
+ Raptors%20FC&karsi=1.%20FC%20Slov%C3%A1cko&dil=TR&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
 DESCRIPTION:Prague Raptors FC - 1. FC Slovácko
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-cze1-5292-slavia-praha-1-fc-slovacko@womenfootballscouting.com
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Slavia Praha - 1. FC Slovácko · 1. liga žen
+DESCRIPTION:Rakip raporu\, Slavia Praha:\nhttps://womenfootballscouting.com
+ /?lig=CZE1&bolum=rakip&takim=Slavia%20Praha&karsi=1.%20FC%20Slov%C3%A1cko&
+ dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapor son verilerle geli
+ r. Maç günü değişebilir.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=Slavia%20
+ Praha&karsi=1.%20FC%20Slov%C3%A1cko&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Slavia Praha - 1. FC Slovácko
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-cze1-5292-1-fc-slovacko-fc-viktoria-plzen@womenfootballscouting
+ .com
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:1. FC Slovácko - FC Viktoria Plzeň · 1. liga žen
+DESCRIPTION:Rakip raporu\, FC Viktoria Plzeň:\nhttps://womenfootballscouti
+ ng.com/?lig=CZE1&bolum=rakip&takim=FC%20Viktoria%20Plze%C5%88&karsi=1.%20F
+ C%20Slov%C3%A1cko&dil=TR&ref=takvim\n\nLinki maçtan önce açın\, rapo
+ r son verilerle gelir. Maç günü değişebilir.\nWomen's Football Scouti
+ ng
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=FC%20Vikt
+ oria%20Plze%C5%88&karsi=1.%20FC%20Slov%C3%A1cko&dil=TR&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:1. FC Slovácko - FC Viktoria Plzeň
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-club-atletico-de-madrid-rcd-espanyol-barcelona@womenf
  ootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Club Atlético de Madrid - RCD Espanyol Barcelona · Liga F
@@ -32,8 +32,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-logrono-united-club-atletico-de-madrid@womenfootballs
  couting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Logroño United - Club Atlético de Madrid · Liga F
@@ -54,8 +54,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-club-atletico-de-madrid-fc-barcelona@womenfootballsco
  uting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Club Atlético de Madrid - FC Barcelona · Liga F
@@ -75,8 +75,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-deportivo-alaves-gloriosas-club-atletico-de-madrid@wo
  menfootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deportivo Alavés Gloriosas - Club Atlético de Madrid · Liga F
@@ -98,8 +98,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-club-atletico-de-madrid-rc-deportivo-a-coruna@womenfo
  otballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Club Atlético de Madrid - RC Deportivo A Coruña · Liga F
@@ -121,8 +121,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-club-atletico-de-madrid-real-madrid@womenfootballscou
  ting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Club Atlético de Madrid - Real Madrid · Liga F
@@ -142,8 +142,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-madrid-cff-club-atletico-de-madrid@womenfootballscout
  ing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Madrid CFF - Club Atlético de Madrid · Liga F
@@ -163,8 +163,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-club-atletico-de-madrid-real-sociedad@womenfootballsc
  outing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Club Atlético de Madrid - Real Sociedad · Liga F
@@ -184,8 +184,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-cd-tenerife-femenino-club-atletico-de-madrid@womenfoo
  tballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:CD Tenerife Femenino - Club Atlético de Madrid · Liga F
@@ -206,8 +206,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-club-atletico-de-madrid-granada-cf@womenfootballscout
  ing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Club Atlético de Madrid - Granada CF · Liga F
@@ -227,8 +227,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-rcd-espanyol-barcelona-club-atletico-de-madrid@womenf
  ootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:RCD Espanyol Barcelona - Club Atlético de Madrid · Liga F
@@ -250,8 +250,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-club-atletico-de-madrid-sd-eibar@womenfootballscoutin
  g.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Club Atlético de Madrid - SD Eibar · Liga F
@@ -271,8 +271,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-club-atletico-de-madrid-sevilla-fc@womenfootballscout
  ing.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Club Atlético de Madrid - Sevilla FC · Liga F
@@ -292,8 +292,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-fc-badalona-women-club-atletico-de-madrid@womenfootba
  llscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:FC Badalona Women - Club Atlético de Madrid · Liga F
@@ -314,8 +314,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-club-atletico-de-madrid-athletic-bilbao@womenfootball
  scouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:Club Atlético de Madrid - Athletic Bilbao · Liga F
@@ -335,8 +335,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-esp1-1129-valencia-cf-club-atletico-de-madrid@womenfootballscou
  ting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Valencia CF - Club Atlético de Madrid · Liga F

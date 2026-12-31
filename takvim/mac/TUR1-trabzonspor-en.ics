@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-trabzonspor-galatasaray@womenfootballscouting.
  com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Trabzonspor - Galatasaray · Turkish Women's Super League
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-bakirkoy-yenimahalle-trabzonspor@womenfootball
  scouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Bakırköy Yenimahalle - Trabzonspor · Turkish Women's Super Leagu
@@ -52,8 +52,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-trabzonspor-hakkarigucu@womenfootballscouting.
  com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Trabzonspor - Hakkarigücü · Turkish Women's Super League
@@ -73,8 +73,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-trabzonspor-abb-fomget@womenfootballscouting.c
  om
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Trabzonspor - ABB Fomget · Turkish Women's Super League
@@ -94,8 +94,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-sultanbeyli-gucu-trabzonspor@womenfootballscou
  ting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Sultanbeyli Gücü - Trabzonspor · Turkish Women's Super League
@@ -114,8 +114,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-trabzonspor-haymana@womenfootballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Trabzonspor - Haymana · Turkish Women's Super League
@@ -135,8 +135,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-1207-antalya-trabzonspor@womenfootballscouting
  .com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:1207 Antalya - Trabzonspor · Turkish Women's Super League
@@ -156,8 +156,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-trabzonspor-amed-sportif@womenfootballscouting
  .com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Trabzonspor - Amed Sportif · Turkish Women's Super League
@@ -176,8 +176,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-besiktas-trabzonspor@womenfootballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Beşiktaş - Trabzonspor · Turkish Women's Super League
@@ -197,8 +197,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-trabzonspor-sile-bilgidoga@womenfootballscouti
  ng.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Trabzonspor - Şile Bilgidoğa · Turkish Women's Super League
@@ -218,8 +218,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-yuksekovaspor-trabzonspor@womenfootballscoutin
  g.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Yüksekovaspor - Trabzonspor · Turkish Women's Super League
@@ -238,8 +238,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-trabzonspor-unye@womenfootballscouting.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Trabzonspor - Ünye · Turkish Women's Super League
@@ -259,8 +259,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-fenerbahce-trabzonspor@womenfootballscouting.c
  om
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Fenerbahçe - Trabzonspor · Turkish Women's Super League
@@ -280,8 +280,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-trabzonspor-giresun-sanayi@womenfootballscouti
  ng.com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Trabzonspor - Giresun Sanayi · Turkish Women's Super League
@@ -301,8 +301,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-tur1-trabzonspor-kayserispor-trabzonspor@womenfootballscouting.
  com
-DTSTAMP:20261224T000000Z
-SEQUENCE:23
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Kayserispor - Trabzonspor · Turkish Women's Super League

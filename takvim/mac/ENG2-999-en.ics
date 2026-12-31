@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-ipswich-town-newcastle-united@womenfootballscouting.co
  m
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Ipswich Town - Newcastle United · Women's Super League 2
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-newcastle-united-southampton-fc@womenfootballscouting.
  com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Newcastle United - Southampton FC · Women's Super League 2
@@ -51,8 +51,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-wolverhampton-wanderers-newcastle-united@womenfootball
  scouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Wolverhampton Wanderers - Newcastle United · Women's Super Leagu
@@ -74,8 +74,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-leicester-city-newcastle-united@womenfootballscouting.
  com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Leicester City - Newcastle United · Women's Super League 2
@@ -95,8 +95,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-newcastle-united-nottingham-forest@womenfootballscouti
  ng.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Newcastle United - Nottingham Forest · Women's Super League 2
@@ -116,8 +116,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-southampton-fc-newcastle-united@womenfootballscouting.
  com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Southampton FC - Newcastle United · Women's Super League 2
@@ -137,8 +137,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-newcastle-united-durham-women-fc@womenfootballscouting
  .com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Newcastle United - Durham Women FC · Women's Super League 2
@@ -158,8 +158,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-sheffield-united-newcastle-united@womenfootballscoutin
  g.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Sheffield United - Newcastle United · Women's Super League 2
@@ -179,8 +179,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-newcastle-united-sunderland-afc@womenfootballscouting.
  com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Newcastle United - Sunderland AFC · Women's Super League 2
@@ -199,8 +199,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-watford-fc-newcastle-united@womenfootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Watford FC - Newcastle United · Women's Super League 2
@@ -220,8 +220,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-newcastle-united-ipswich-town@womenfootballscouting.co
  m
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Newcastle United - Ipswich Town · Women's Super League 2
@@ -240,8 +240,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-burnley-fc-newcastle-united@womenfootballscouting.com
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Burnley FC - Newcastle United · Women's Super League 2
@@ -261,8 +261,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-eng2-999-newcastle-united-bristol-city@womenfootballscouting.co
  m
-DTSTAMP:20261229T000000Z
-SEQUENCE:28
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Newcastle United - Bristol City · Women's Super League 2

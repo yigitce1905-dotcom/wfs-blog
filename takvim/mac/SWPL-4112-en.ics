@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-swpl-4112-heart-of-midlothian-ladies-spartans-lfc@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Heart of Midlothian Ladies - Spartans LFC · SWPL 1
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-swpl-4112-partick-thistle-wfc-heart-of-midlothian-ladies@womenf
  ootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Partick Thistle WFC - Heart of Midlothian Ladies · SWPL 1
@@ -52,8 +52,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-swpl-4112-heart-of-midlothian-ladies-celtic-ladies@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Heart of Midlothian Ladies - Celtic Ladies · SWPL 1
@@ -74,8 +74,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-swpl-4112-heart-of-midlothian-ladies-motherwell-lfc@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Heart of Midlothian Ladies - Motherwell LFC · SWPL 1
@@ -96,8 +96,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-swpl-4112-aberdeen-lfc-heart-of-midlothian-ladies@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Aberdeen LFC - Heart of Midlothian Ladies · SWPL 1

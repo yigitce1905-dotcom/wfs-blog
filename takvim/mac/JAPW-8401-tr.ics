@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-sanfrecce-hiroshima-regina-urawa-reds@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Sanfrecce Hiroshima Regina - Urawa Reds · WE League
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-sanfrecce-hiroshima-regina-cerezo-osaka@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Sanfrecce Hiroshima Regina - Cerezo Osaka · WE League
@@ -49,8 +49,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-rb-omiya-ardija-women-sanfrecce-hiroshima-regina@wome
  nfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:RB Omiya Ardija Women - Sanfrecce Hiroshima Regina · WE League
@@ -68,8 +68,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-sanfrecce-hiroshima-regina-albirex-niigata@womenfootb
  allscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Sanfrecce Hiroshima Regina - Albirex Niigata · WE League
@@ -87,8 +87,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-mynavi-sendai-sanfrecce-hiroshima-regina@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Mynavi Sendai - Sanfrecce Hiroshima Regina · WE League
@@ -106,8 +106,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-jef-united-chiba-sanfrecce-hiroshima-regina@womenfoot
  ballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:JEF United Chiba - Sanfrecce Hiroshima Regina · WE League
@@ -125,8 +125,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-sanfrecce-hiroshima-regina-inac-kobe-leonessa@womenfo
  otballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Sanfrecce Hiroshima Regina - INAC Kobe Leonessa · WE League
@@ -146,8 +146,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-ac-nagano-parceiro-sanfrecce-hiroshima-regina@womenfo
  otballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:AC Nagano Parceiro - Sanfrecce Hiroshima Regina · WE League
@@ -167,8 +167,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-nojima-stella-kanagawa-sanfrecce-hiroshima-regina@wom
  enfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Nojima Stella Kanagawa - Sanfrecce Hiroshima Regina · WE League
@@ -186,8 +186,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-tokyo-verdy-beleza-sanfrecce-hiroshima-regina@womenfo
  otballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Tokyo Verdy Beleza - Sanfrecce Hiroshima Regina · WE League
@@ -205,8 +205,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-8401-sanfrecce-hiroshima-regina-as-elfen-saitama@womenfoot
  ballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Sanfrecce Hiroshima Regina - AS Elfen Saitama · WE League

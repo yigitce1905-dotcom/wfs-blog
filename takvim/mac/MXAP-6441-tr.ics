@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-leon-club-deportivo-guadalajara@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Club León - Club Deportivo Guadalajara · Liga MX Femenil
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-deportivo-guadalajara-club-deportivo-toluca@wome
  nfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Club Deportivo Guadalajara - Club Deportivo Toluca · Liga MX Femen
@@ -53,8 +53,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-santos-laguna-club-deportivo-guadalajara@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Santos Laguna - Club Deportivo Guadalajara · Liga MX Femenil
@@ -74,8 +74,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-necaxa-club-deportivo-guadalajara@womenfootballs
  couting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Club Necaxa - Club Deportivo Guadalajara · Liga MX Femenil
@@ -95,8 +95,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-deportivo-guadalajara-cf-pachuca@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Club Deportivo Guadalajara - CF Pachuca · Liga MX Femenil
@@ -116,8 +116,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-deportivo-guadalajara-xolos-tijuana@womenfootbal
  lscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Club Deportivo Guadalajara - Xolos Tijuana · Liga MX Femenil
@@ -137,8 +137,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-pumas-unam-club-deportivo-guadalajara@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Pumas UNAM - Club Deportivo Guadalajara · Liga MX Femenil
@@ -158,8 +158,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-atletico-de-san-luis-club-deportivo-guadalajara@
  womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Club Atlético de San Luis - Club Deportivo Guadalajara · Liga M
@@ -182,8 +182,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-deportivo-guadalajara-cruz-azul@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Club Deportivo Guadalajara - Cruz Azul · Liga MX Femenil
@@ -203,8 +203,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-tigres-de-la-uanl-club-deportivo-guadalajara@womenfoo
  tballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Tigres de la UANL - Club Deportivo Guadalajara · Liga MX Femenil
@@ -225,8 +225,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-deportivo-guadalajara-club-puebla@womenfootballs
  couting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Club Deportivo Guadalajara - Club Puebla · Liga MX Femenil
@@ -246,8 +246,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-deportivo-guadalajara-atlante-fc@womenfootballsc
  outing.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Club Deportivo Guadalajara - Atlante FC · Liga MX Femenil
@@ -267,8 +267,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-america-club-deportivo-guadalajara@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Club América - Club Deportivo Guadalajara · Liga MX Femenil
@@ -288,8 +288,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-mxap-6441-club-deportivo-guadalajara-atlas-guadalajara@womenfoo
  tballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Club Deportivo Guadalajara - Atlas Guadalajara · Liga MX Femenil

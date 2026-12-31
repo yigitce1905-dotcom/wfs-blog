@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-a1-1471-skn-st-polten-frauen-first-vienna-fc-1894@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:SKN St. Pölten Frauen - First Vienna FC 1894 · ÖFB Frauen-Bundes
@@ -32,8 +32,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-a1-1471-spg-fc-sudburgenland-tsv-hartberg-skn-st-polten-frauen@
  womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SPG FC Südburgenland/TSV Hartberg - SKN St. Pölten Frauen · ÖF
@@ -56,8 +56,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-a1-1471-spg-union-kleinmunchen-blau-weis-linz-skn-st-polten-fra
  uen@womenfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SPG Union Kleinmünchen/Blau-Weiß Linz - SKN St. Pölten Fraue
@@ -81,8 +81,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-a1-1471-sk-sturm-graz-skn-st-polten-frauen@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:SK Sturm Graz - SKN St. Pölten Frauen · ÖFB Frauen-Bundesliga

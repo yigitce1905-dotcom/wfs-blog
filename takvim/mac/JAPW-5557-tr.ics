@@ -9,8 +9,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-nojima-stella-kanagawa-mynavi-sendai@womenfootballsco
  uting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Nojima Stella Kanagawa - Mynavi Sendai · WE League
@@ -28,8 +28,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-rb-omiya-ardija-women-nojima-stella-kanagawa@womenfoo
  tballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:RB Omiya Ardija Women - Nojima Stella Kanagawa · WE League
@@ -47,8 +47,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-nojima-stella-kanagawa-ac-nagano-parceiro@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Nojima Stella Kanagawa - AC Nagano Parceiro · WE League
@@ -68,8 +68,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-as-elfen-saitama-nojima-stella-kanagawa@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:AS Elfen Saitama - Nojima Stella Kanagawa · WE League
@@ -87,8 +87,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-nojima-stella-kanagawa-cerezo-osaka@womenfootballscou
  ting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Nojima Stella Kanagawa - Cerezo Osaka · WE League
@@ -106,8 +106,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-nojima-stella-kanagawa-urawa-reds@womenfootballscouti
  ng.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Nojima Stella Kanagawa - Urawa Reds · WE League
@@ -127,8 +127,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-albirex-niigata-nojima-stella-kanagawa@womenfootballs
  couting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Albirex Niigata - Nojima Stella Kanagawa · WE League
@@ -146,8 +146,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-inac-kobe-leonessa-nojima-stella-kanagawa@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:INAC Kobe Leonessa - Nojima Stella Kanagawa · WE League
@@ -167,8 +167,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-nojima-stella-kanagawa-sanfrecce-hiroshima-regina@wom
  enfootballscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Nojima Stella Kanagawa - Sanfrecce Hiroshima Regina · WE League
@@ -186,8 +186,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-nojima-stella-kanagawa-jef-united-chiba@womenfootball
  scouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Nojima Stella Kanagawa - JEF United Chiba · WE League
@@ -205,8 +205,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wfs-mac-japw-5557-tokyo-verdy-beleza-nojima-stella-kanagawa@womenfootba
  llscouting.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Tokyo Verdy Beleza - Nojima Stella Kanagawa · WE League

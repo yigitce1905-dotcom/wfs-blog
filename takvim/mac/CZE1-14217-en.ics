@@ -3,26 +3,70 @@ VERSION:2.0
 PRODID:-//Women's Football Scouting//Club matches//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Prague Raptors FC matches (WFS)
+X-WR-CALNAME:Prague Raptors FC matches and opponent reports (WFS)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wfs-mac-cze1-14217-prague-raptors-fc-1-fc-slovacko@womenfootballscoutin
  g.com
-DTSTAMP:20261226T000000Z
-SEQUENCE:25
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Prague Raptors FC - 1. FC Slovácko · 1. liga žen
-DESCRIPTION:1. liga žen\, league page:\nhttps://womenfootballscouting.com/
- ?lig=CZE1&dil=EN&ref=takvim\n\nThe match day may change.\nWomen's Footbal
- l Scouting
-URL:https://womenfootballscouting.com/?lig=CZE1&dil=EN&ref=takvim
+DESCRIPTION:Opponent report\, 1. FC Slovácko:\nhttps://womenfootballscouti
+ ng.com/?lig=CZE1&bolum=rakip&takim=1.%20FC%20Slov%C3%A1cko&karsi=Prague%20
+ Raptors%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you g
+ et the latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=1.%20FC%2
+ 0Slov%C3%A1cko&karsi=Prague%20Raptors%20FC&dil=EN&ref=takvim
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT14H
 DESCRIPTION:Prague Raptors FC - 1. FC Slovácko
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-cze1-14217-lokomotiva-brno-prague-raptors-fc@womenfootballscout
+ ing.com
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Lokomotiva Brno - Prague Raptors FC · 1. liga žen
+DESCRIPTION:Opponent report\, Lokomotiva Brno:\nhttps://womenfootballscouti
+ ng.com/?lig=CZE1&bolum=rakip&takim=Lokomotiva%20Brno&karsi=Prague%20Raptor
+ s%20FC&dil=EN&ref=takvim\n\nOpen the link before the match and you get th
+ e latest data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=Lokomotiv
+ a%20Brno&karsi=Prague%20Raptors%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Lokomotiva Brno - Prague Raptors FC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfs-mac-cze1-14217-prague-raptors-fc-slavia-praha@womenfootballscouting
+ .com
+DTSTAMP:20261230T000000Z
+SEQUENCE:29
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Prague Raptors FC - Slavia Praha · 1. liga žen
+DESCRIPTION:Opponent report\, Slavia Praha:\nhttps://womenfootballscouting.
+ com/?lig=CZE1&bolum=rakip&takim=Slavia%20Praha&karsi=Prague%20Raptors%20FC
+ &dil=EN&ref=takvim\n\nOpen the link before the match and you get the lates
+ t data. The match day may change.\nWomen's Football Scouting
+URL:https://womenfootballscouting.com/?lig=CZE1&bolum=rakip&takim=Slavia%20
+ Praha&karsi=Prague%20Raptors%20FC&dil=EN&ref=takvim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT14H
+DESCRIPTION:Prague Raptors FC - Slavia Praha
 END:VALARM
 END:VEVENT
 END:VCALENDAR
