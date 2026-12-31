@@ -1,7 +1,38 @@
 {
- "guncelleme": "2026-12-30",
+ "guncelleme": "2026-12-31",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "buyuk-maclarda-kim-gol-atiyor",
+   "tarih": "2026-12-31",
+   "okuma": 5,
+   "en": true,
+   "renk": [
+    "#fb923c",
+    "#3ddc97"
+   ],
+   "kick": {
+    "tr": "BÜYÜK MAÇLAR",
+    "en": "BIG MATCHES"
+   },
+   "baslik": {
+    "tr": "Büyük maçlarda kim gol atıyor? 23 ligin cevabı",
+    "en": "Who scores in the big matches? The answer from 23 leagues"
+   },
+   "ozet": {
+    "tr": "Bu sezonun gollerini ikiye ayırdık: üst sıradaki takımlara atılanlar ve ötekiler. Büyük maçların golcüleri burada.",
+    "en": "We split this season's goals in two: those against the top teams and all the others. Here are the scorers of the big matches."
+   },
+   "kart": {
+    "tr": "Aynı sayıda gol, aynı şeyi anlatmıyor. 23 ligde üst sıradaki takımlara en çok kimin gol attığına baktık.",
+    "en": "The same number of goals can tell a different story. We looked at who scores most against the top teams in 23 leagues."
+   },
+   "ek": {
+    "tr": "lig lig golcü tablosuyla",
+    "en": "with a table of scorers, league by league"
+   },
+   "webp": true
+  },
   {
    "slug": "nwsl-free-agents-2027",
    "tarih": "2026-12-30",
