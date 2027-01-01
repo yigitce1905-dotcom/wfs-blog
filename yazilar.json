@@ -1,7 +1,38 @@
 {
- "guncelleme": "2026-12-31",
+ "guncelleme": "2027-01-01",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "top-scorers-out-of-contract-2027",
+   "tarih": "2027-01-01",
+   "okuma": 5,
+   "en": true,
+   "renk": [
+    "#60a5fa",
+    "#fbbf24"
+   ],
+   "kick": {
+    "tr": "SÖZLEŞMELER",
+    "en": "CONTRACTS"
+   },
+   "baslik": {
+    "tr": "Fransa ve Almanya liglerinin en golcü oyuncularının sözleşmesi bu yaz bitiyor",
+    "en": "The top scorers in France and Germany are out of contract this summer"
+   },
+   "ozet": {
+    "tr": "Hegerberg, Peddemors, Bühl, Hemp ve 8 golcü daha: sözleşmeleri 2027 yazında bitiyor. Kulüpler onlarla ne zaman anlaşabilir, ülke ülke anlattık.",
+    "en": "Hegerberg, Peddemors, Bühl, Hemp and 8 more leading scorers have contracts that end in summer 2027. Here is when clubs may sign them, country by country."
+   },
+   "kart": {
+    "tr": "On iki golcünün sözleşmesi bu yaz bitiyor. Hangi kurala göre, ne zaman anlaşabilirsiniz?",
+    "en": "Twelve leading scorers are out of contract this summer. When can you sign them, and under which rule?"
+   },
+   "ek": {
+    "tr": "Almanya, Fransa, İngiltere ve İtalya'nın kurallarıyla",
+    "en": "with the rules in Germany, France, England and Italy"
+   },
+   "webp": true
+  },
   {
    "slug": "buyuk-maclarda-kim-gol-atiyor",
    "tarih": "2026-12-31",
@@ -419,12 +450,12 @@
     "en": "TRANSFER RULES"
    },
    "baslik": {
-    "tr": "FIFA'nın %5 kuralı 1 Ocak'ta başlıyor. Kadın futbolunda kimi ilgilendiriyor?",
-    "en": "FIFA's 5% rule starts on 1 January. Who will it affect in women's football?"
+    "tr": "FIFA'nın %5 kuralı yürürlükte. Kadın futbolunda kimi ilgilendiriyor?",
+    "en": "FIFA's 5% rule is in force. Who does it affect in women's football?"
    },
    "ozet": {
-    "tr": "FIFA'nın %5 kuralı 1 Ocak 2027 tarihinde yürürlüğe giriyor. Yurt dışına satılan oyuncunun sabit bonservis bedelinden alacağı payı örneklerle hesapladık, kadın futbolundaki 2.440 uluslararası transferin kaç tanesinde bedel olduğuna baktık.",
-    "en": "FIFA's 5% rule comes into force on 1 January 2027. We work out what a player sold abroad would get from the fixed fee, and how many of the 2,440 international transfers in women's football involved a fee at all."
+    "tr": "FIFA'nın %5 kuralı 1 Ocak 2027 tarihinden beri yürürlükte. Yurt dışına satılan oyuncunun sabit bonservis bedelinden alacağı payı örneklerle hesapladık, kadın futbolundaki 2.440 uluslararası transferin kaç tanesinde bedel olduğuna baktık.",
+    "en": "FIFA's 5% rule has been in force since 1 January 2027. We work out what a player sold abroad would get from the fixed fee, and how many of the 2,440 international transfers in women's football involved a fee at all."
    },
    "kart": {
     "tr": "Yurt dışına satılan oyuncuya sabit bonservis bedelinden %5 pay. Hangi sözleşmeler sayılıyor, oyuncunun eline ne geçiyor?",
