@@ -3,6 +3,37 @@
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
   {
+   "slug": "womens-football-transfers-january-2027",
+   "tarih": "2027-01-01",
+   "okuma": 3,
+   "en": true,
+   "renk": [
+    "#3ddc97",
+    "#60a5fa"
+   ],
+   "kick": {
+    "tr": "TRANSFERLER",
+    "en": "TRANSFERS"
+   },
+   "baslik": {
+    "tr": "Kadın futbolunda Ocak 2027 transferleri: Kim nereye gitti?",
+    "en": "Women's football transfers, January 2027: who moved where?"
+   },
+   "ozet": {
+    "tr": "Lig lig, kulüp kulüp ocak transferleri: kim geldi, kim gitti, kim kiralandı. Birkaç günde bir tazeleniyor.",
+    "en": "January transfers league by league and club by club: who came, who left and who went on loan. Refreshed every few days."
+   },
+   "kart": {
+    "tr": "Liginizi seçin, bu kış hangi kulübün kimi aldığını ve kimi verdiğini görün.",
+    "en": "Pick your league and see who each club has signed and lost this winter."
+   },
+   "ek": {
+    "tr": "birkaç günde bir tazeleniyor",
+    "en": "refreshed every few days"
+   },
+   "webp": true
+  },
+  {
    "slug": "top-scorers-out-of-contract-2027",
    "tarih": "2027-01-01",
    "okuma": 5,
