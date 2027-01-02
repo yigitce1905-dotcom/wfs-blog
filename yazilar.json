@@ -1,7 +1,38 @@
 {
- "guncelleme": "2027-01-01",
+ "guncelleme": "2027-01-02",
  "alan": "https://blog.womenfootballscouting.com",
  "yazilar": [
+  {
+   "slug": "kadin-futbolunda-maclari-kac-kisi-izliyor",
+   "tarih": "2027-01-02",
+   "okuma": 3,
+   "en": true,
+   "renk": [
+    "#c4b5fd",
+    "#ec4899"
+   ],
+   "kick": {
+    "tr": "TRİBÜN",
+    "en": "IN THE STANDS"
+   },
+   "baslik": {
+    "tr": "Kadın futbolunda maçları kaç kişi izliyor? 16 ligin tribünü",
+    "en": "How many people watch women's football? The crowds in 16 leagues"
+   },
+   "ozet": {
+    "tr": "Meksika'da 74 bin, Ünye'de 1.500 kişi. Bu sezonun seyirci sayılarını topladık, lig lig karşılaştırdık.",
+    "en": "74,000 in Mexico, 1,500 in Ünye. We collected this season's attendance figures and compared the leagues."
+   },
+   "kart": {
+    "tr": "Büyük finaller on binleri çekiyor. Peki sıradan bir lig maçına kaç kişi gidiyor? 16 ligi yan yana koyduk.",
+    "en": "Big finals draw tens of thousands. But how many go to an ordinary league match? We put 16 leagues side by side."
+   },
+   "ek": {
+    "tr": "16 ligin sıralamasıyla",
+    "en": "with a ranking of 16 leagues"
+   },
+   "webp": true
+  },
   {
    "slug": "womens-football-transfers-january-2027",
    "tarih": "2027-01-01",
